@@ -152,6 +152,73 @@ Biarkan panjangnya mengikuti bahan.
 terakhir, pengecualian selalu di tengah. Susunan yang selalu sama membuat pembaca berhenti membaca
 karena sudah tahu bentuknya.
 
+## Pola lanjutan: varian yang lebih halus
+
+Enam pola berikut adalah bentuk yang lebih sukar dikenali daripada pola di atas, karena permukaannya
+tidak mencolok. Semuanya ditemukan pada naskah berbahasa Indonesia, bukan terjemahan dari daftar pola
+berbahasa Inggris.
+
+**20. Kontras yang dilemahkan.** "Bukan berarti", "bukan lantas", "bukan serta-merta", "tidak
+lantas berarti". Ini keluarga pola 3 dan 17 dengan permukaan yang lebih halus, dan karena itu paling
+sering lolos. Fungsinya sama: menyingkirkan kemungkinan yang tidak pernah diklaim.
+
+Perlakuan sama dengan pola 17: periksa apakah penyingkiran alternatifnya ditunjukkan atau hanya
+dinyatakan. "Bukan berarti pertumbuhan melambat, tetapi kualitasnya menurun" hanya sah bila ada bukti
+kedua sisi.
+
+**21. Sisa obrolan.** "Berikut adalah", "Semoga membantu", "Dapat kami sampaikan", "Sebagai
+penutup", "Perlu kami tegaskan", "Demikian disampaikan". Kalimat pembuka atau penutup yang menyapa
+pembaca, bukan menyampaikan isi. Naskah SHP berdiri sendiri dan tidak sedang berbicara kepada siapa
+pun.
+
+Pembuka "Dapat kami sampaikan bahwa" adalah bentuk paling sering pada naskah pemerintahan, dan ia
+selalu dapat diganti dengan langsung menyebut isinya.
+
+**22. Kewenangan pinjaman.** "Para ahli", "sejumlah pengamat", "berbagai kajian", "berbagai
+penelitian menunjukkan", "menurut sumber yang berkompeten". Nama atau kewenangan dipakai sebagai
+ganti apa yang sebenarnya dikatakan.
+
+Pada naskah pengawasan, pola ini muncul sebagai "berbagai kajian menunjukkan" tanpa menyebut kajian
+mana. Bila sumbernya diketahui, sebutkan. Bila tidak, hapus klaimnya. Satu sumber yang disebut lebih
+kuat daripada lima yang tidak.
+
+**23. Ucapan yang terdengar dalam.** "Pada hakikatnya", "sesungguhnya", "sejatinya", "yang
+sebenarnya menjadi persoalan adalah", "inti dari persoalan ini". Kalimat yang menyatakan sedang
+membuka kedalaman, padahal tidak menambah fakta. Ganti dengan klaim yang dapat diuji.
+
+**24. Tempelan -kan dan -nya yang menggelembungkan.** "Mencerminkan bahwa", "menggambarkan
+bahwa", "menandakan bahwa", "yang menunjukkan bahwa" sebagai ekor pada kalimat yang sudah selesai.
+
+Bentuk ini menempelkan penafsiran pada fakta tanpa menyatakan penafsirannya. "Jumlah entri naik
+setiap tahun, yang menunjukkan bahwa pemutakhiran hanya menambah" memuat dua hal sekaligus: fakta dan
+tafsir, dengan tafsirnya disamarkan sebagai kelanjutan fakta. Pisahkan: "Jumlah entri naik setiap
+tahun. Pemutakhiran hanya menambah dan tidak pernah menghapus."
+
+Pemakaian yang sah: "menunjukkan bahwa" ketika subjeknya benar-benar angka dan yang menyusul adalah
+simpulan yang sudah dibuktikan di tempat lain. Contoh sah: "Angka pengabulan 61% menunjukkan bahwa
+sanggahan yang masuk umumnya benar." Di sini angkanya sendiri yang menjadi bukti.
+
+**25. Judul bagian diulang pada kalimat pertama.** Judul bagian sudah menyatakan temuan, lalu kalimat
+pertama paragraf mengulanginya sebelum sampai pada isi.
+
+Bentuk yang dilarang adalah **pengulangan telanjang**: kalimat pertama hanya mengulang judul dengan
+kata lain dan tidak membawa apa pun yang belum ada di judul. Bentuk paling sering: judul "Kanal
+Sanggahan Belum Menjadi Jalur Koreksi", lalu kalimat pertama berbunyi "Kanal sanggahan belum menjadi
+jalur koreksi yang berjalan." Kalimat itu hilang tanpa kerugian.
+
+Bentuk yang sah adalah **klaim yang menyatu dengan buktinya**. Bila kalimat pertama mengulang klaim
+sekaligus membawa angka, nama, atau fakta yang tidak ada di judul, ia bukan pengulangan melainkan
+klaim yang dibuktikan pada kalimat yang sama. Contoh sah: judul "Tumpang tindih Manfaat Tidak
+Mengikuti Tingkat Kebutuhan", lalu kalimat pertama "Sebagian besar penerima menerima lebih dari satu
+program: 1.892 rumah tangga atau 43,8% menerima dua program atau lebih."
+
+Uji: apakah kalimat pertama memuat angka, nama, atau fakta yang tidak ada di judul? Bila ya,
+pertahankan. Bila tidak, hapus kalimat itu dan mulai dari isi.
+
+Bentuk ini muncul secara alami karena judul wajib berupa temuan dan kalimat pertama wajib memuat
+klaim. Keduanya bertemu di titik yang sama. Yang membedakan pengulangan dari penegasan adalah apakah
+bukti ikut hadir.
+
 ## Yang tidak boleh disentuh
 
 - Angka, satuan, periode, penyebut, cakupan. Jangan dibulatkan atau disederhanakan.
@@ -166,7 +233,7 @@ karena sudah tahu bentuknya.
 
 ## Pemeriksaan mekanis
 
-Delapan hal ini di luar soal gaya, tetapi paling sering lolos dan paling mudah diperiksa.
+Sembilan hal ini di luar soal gaya, tetapi paling sering lolos dan paling mudah diperiksa.
 
 1. **Rekonsiliasi angka.** Angka yang muncul lebih dari sekali harus sama, atau selisihnya
    dijelaskan. Periksa juga konsistensi satuan dan jumlah digit.
@@ -217,6 +284,8 @@ Delapan hal ini di luar soal gaya, tetapi paling sering lolos dan paling mudah d
 16. Apakah ada bentuk yang sah secara kaidah tetapi tidak lazim dipakai, sehingga terasa aneh?
 17. Apakah setiap kalimat pertama satuan argumen menyatakan sesuatu yang dapat dibantah, termasuk
     ketika klaim itu dibawa angka?
+18. Apakah ada kontras yang dilemahkan (pola 20), sisa obrolan (21), kewenangan pinjaman (22), ucapan
+    yang terdengar dalam (23), tempelan penafsiran (24), atau judul bagian yang diulang (25)?
 
 ## Audit contoh di dalam skill
 

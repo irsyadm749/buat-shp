@@ -1,5 +1,52 @@
 # Riwayat Versi
 
+## 1.0.2
+
+Melengkapi cakupan pola bahasa dan memisahkan ketergantungan pada skill humanizer.
+
+### Enam pola lanjutan
+
+Cakupan sebelumnya dibandingkan dengan skill humanizer dan ditemukan enam sub-pola yang belum
+terdokumentasi. Semuanya khas Indonesia, bukan terjemahan daftar berbahasa Inggris:
+
+- Pola 20, kontras yang dilemahkan: "bukan berarti", "bukan lantas", "bukan serta-merta".
+- Pola 21, sisa obrolan: "Berikut adalah", "Semoga membantu", "Dapat kami sampaikan".
+- Pola 22, kewenangan pinjaman: "para ahli", "sejumlah pengamat", "berbagai kajian".
+- Pola 23, ucapan yang terdengar dalam: "pada hakikatnya", "sesungguhnya".
+- Pola 24, tempelan penafsiran: "mencerminkan bahwa", "yang menunjukkan bahwa" sebagai ekor.
+- Pola 25, judul bagian diulang pada kalimat pertama.
+
+Jumlah pola menjadi 25. Daftar periksa akhir menjadi 18 butir.
+
+### Pola 25 diperhalus setelah diuji
+
+Uji otomatis pada kedua naskah menemukan tiga benang yang kalimat pertamanya mengulang judul.
+Setelah diperiksa, ketiganya bukan pengulangan: kalimat itu mengulang klaim sekaligus membawa
+angka yang tidak ada di judul. Aturan diperhalus untuk membedakan pengulangan telanjang dari klaim
+yang dibuktikan pada kalimat yang sama. Ujinya: apakah kalimat pertama memuat angka, nama, atau
+fakta yang tidak ada di judul.
+
+### Satu perbaikan pada naskah uji
+
+Pola 24 ditemukan pada naskah uji iterasi 4: "sarana yang dibangun 2024 juga termasuk yang gagal,
+yang menunjukkan bahwa kesegaran konstruksi tidak menggantikan perawatan berulang". Fakta dan
+tafsir dipisahkan menjadi dua kalimat.
+
+### Hubungan dengan humanizer
+
+Setelah versi ini, skill tidak bergantung pada humanizer untuk apa pun. Humanizer tetap dapat
+dipakai terpisah, tetapi tidak pada naskah SHP: dua polanya, §9 dan §23, memerintahkan memangkas
+lindung nilai dan pernyataan batas pengetahuan, sedangkan pada SHP keduanya adalah isi.
+
+### Hasil uji
+
+| Ukuran | Iterasi 4 | Uji 2 | Acuan |
+|---|---|---|---|
+| Rata-rata kata/kalimat | 20,2 | 19,5 | 17,4 dan 19,5 |
+| >25 kata per 1000 | 13,0 | 10,9 | 11,1 dan 13,2 |
+| >35 kata per 1000 | 2,9 | 3,4 | 3,1 dan 5,8 |
+| Mubazir per 1000 | 3,7 | 2,5 | 8,5 dan 7,9 |
+
 ## 1.0.1
 
 Perbaikan dari uji pada bahan kedua: bantuan sosial, 32 temuan, berbentuk matriks.
