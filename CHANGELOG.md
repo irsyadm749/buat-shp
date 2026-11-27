@@ -1,5 +1,47 @@
 # Riwayat Versi
 
+## 1.0.1
+
+Perbaikan dari uji pada bahan kedua: bantuan sosial, 32 temuan, berbentuk matriks.
+
+### Penjaga prosa terpotong
+
+Temuan uji: bahan naratif menghasilkan 20,4 kata per kalimat, sedangkan bahan matriks 32 temuan
+menghasilkan 17,6 dengan 8,2 kalimat panjang per 1000 kata, di bawah kedua dokumen acuan. Bentuk
+bahan menular ke naskah meski tidak pernah diperintahkan.
+
+Ditambahkan ambang terukur pada `references/prosa.md`: rata-rata kata per kalimat minimal 17,
+kalimat di atas 25 kata minimal 10 per 1000, di atas 35 kata minimal 2 per 1000, diukur pada badan
+naskah tanpa rekomendasi. Cara memperbaiki: gabungkan kalimat yang berhubungan, jangan menambah
+hiasan. Ditambahkan tiga tanda peringatan sebelum pengukuran, semuanya bentuk matriks yang berpindah
+ke prosa.
+
+### Hubungan kausal memperkuat pemisahan benang
+
+Aturan sebelumnya menyebut rekomendasi sebagai penentu pemisahan. Ditambahkan: bila satu benang
+menerangkan mengapa benang lain terjadi, keduanya dipertahankan terpisah, karena benang yang
+menerangkan menajamkan diagnosis benang yang diterangkan.
+
+### Bahan multitopik tidak ditulis di naskah
+
+Sebelumnya naskah memuat paragraf penutup yang menyatakan bahwa suatu topik berada di luar lingkup.
+Aturannya diubah: sampaikan kepada pengguna, jangan tulis di naskah. Pembaca tidak berkepentingan atas
+isi bahan mentah, dan paragraf semacam itu memindahkan beban administratif kepadanya.
+
+### Hasil uji
+
+| Ukuran | Uji 1 | Uji 2 | Acuan |
+||---|---|---|---|
+| Rata-rata kata/kalimat | 20,3 | 20,5 | 17,4 dan 19,5 |
+| >25 kata per 1000 | 13,0 | 11,5 | 11,1 dan 13,2 |
+| >35 kata per 1000 | 2,9 | 3,2 | 3,1 dan 5,8 |
+| Mubazir per 1000 | 3,7 | 2,5 | 8,5 dan 7,9 |
+
+Pada uji 2, ambang kata mubazir dan ambang prosa terpotong keduanya melanggar pada penulisan pertama,
+lalu lulus setelah satu lintasan perbaikan. Keduanya bekerja sebagai pemicu pemeriksaan, bukan target
+gaya.
+
+
 ## 1.0.0
 
 Versi pertama. Skill disusun dari nol, bukan turunan dari `buat-policy-brief`.

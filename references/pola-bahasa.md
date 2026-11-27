@@ -166,7 +166,7 @@ karena sudah tahu bentuknya.
 
 ## Pemeriksaan mekanis
 
-Enam hal ini di luar soal gaya, tetapi paling sering lolos dan paling mudah diperiksa.
+Delapan hal ini di luar soal gaya, tetapi paling sering lolos dan paling mudah diperiksa.
 
 1. **Rekonsiliasi angka.** Angka yang muncul lebih dari sekali harus sama, atau selisihnya
    dijelaskan. Periksa juga konsistensi satuan dan jumlah digit.
@@ -186,6 +186,10 @@ Enam hal ini di luar soal gaya, tetapi paling sering lolos dan paling mudah dipe
 8. **Kelaziman bentuk.** Di antara bentuk yang sah secara kaidah, pilih yang lazim pada naskah
    sejenis. Bila satu bentuk lolos kaidah tetapi terasa aneh, ubah konstruksinya, jangan paksakan
    katanya.
+9. **Prosa terpotong.** Ukur badan naskah tanpa rekomendasi. Rata-rata kata per kalimat minimal 17,
+   kalimat di atas 25 kata minimal 10 per 1000, dan di atas 35 kata minimal 2 per 1000. Bila di bawah
+   ambang, gabungkan kalimat yang berhubungan. Ambang dan cara memperbaikinya pada [prosa](prosa.md).
+   Pemeriksaan ini wajib bila bahan berbentuk matriks temuan, karena bentuk bahan menular ke naskah.
 
 ## Periksa sebelum menyerahkan
 

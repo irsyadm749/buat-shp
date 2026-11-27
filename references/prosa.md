@@ -155,6 +155,66 @@ Tiga hal yang paling sering lolos pada naskah pengawasan:
 2. Pasangan aktif dan pasif tidak sepadan (ditindaklanjutkan, diperbaikan).
 3. Bentuk yang sah secara kaidah tetapi tidak lazim dipakai, sehingga terasa aneh.
 
+## Penjaga prosa terpotong
+
+Bahan berbentuk matriks menularkan bentuknya ke naskah. Matriks temuan berisi pernyataan pendek satu
+klausa, dan penulis yang membaca bahan itu berjam-jam akan menulis dengan irama yang sama, meski
+skill ini tidak pernah memerintahkannya.
+
+Ini bukan dugaan. Pada uji skill, bahan naratif menghasilkan 20,4 kata per kalimat, sedangkan bahan
+matriks 32 temuan menghasilkan 17,6 kata per kalimat dengan 8,2 kalimat panjang per 1000 kata, di
+bawah kedua dokumen acuan. Setelah satu lintasan penggabungan kalimat, angkanya menjadi 19,5 dan 10,8.
+
+### Ambang
+
+Ukur badan naskah, tanpa bagian rekomendasi. Bila salah satu di bawah ambang, naskah terpotong dan
+perlu digabungkan.
+
+| Ukuran | Ambang minimum | Acuan dokumen |
+|---|---|---|
+| Rata-rata kata per kalimat | 17 | 17,4 dan 19,5 |
+| Kalimat di atas 25 kata per 1000 kata | 10 | 11,1 dan 13,2 |
+| Kalimat di atas 35 kata per 1000 kata | 2 | 3,1 dan 5,8 |
+
+Ambang ini bukan target gaya. Ia pemicu pemeriksaan, sama seperti ambang kata mubazir.
+
+### Cara memperbaiki
+
+**Gabungkan kalimat yang berhubungan, jangan menambah hiasan.** Kalimat pendek berurutan yang menyatakan
+sebab, akibat, syarat, atau hasil dari kalimat sebelumnya adalah satu gagasan yang dipecah. Satukan.
+
+Bentuk yang perlu digabung, dengan contoh dari uji:
+
+> Terpotong: Ketepatan waktu penyaluran tercatat 78,4% termin sesuai jadwal. Angka ini mengukur
+> ketaatan jadwal dan tidak mengukur apakah manfaat sampai pada waktu yang dibutuhkan penerima.
+>
+> Digabung: Ketepatan waktu penyaluran tercatat 78,4% termin sesuai jadwal, tetapi angka itu mengukur
+> ketaatan jadwal dan tidak mengukur apakah manfaat sampai pada waktu yang dibutuhkan penerima.
+
+> Terpotong: Kapasitas verifikasi tidak memadai. Tersedia 412 pendamping untuk 1.284.000 rumah tangga,
+> rasio 1:3.117. Standar yang dirujuk 1:400 sampai 1:600.
+>
+> Digabung: Kapasitas verifikasi tidak memadai: tersedia 412 pendamping untuk 1.284.000 rumah tangga,
+> rasio 1:3.117, sedangkan standar yang dirujuk 1:400 sampai 1:600.
+
+Tiga cara menyambung yang dipakai pada contoh di atas: titik dua untuk membuka rincian, kata sambung
+pertentangan untuk klaim yang dibatasi, dan anak kalimat untuk keterangan pembanding.
+
+**Yang tidak boleh dilakukan:** menambah kata hiasan, memperpanjang dengan sinonim, atau menyisipkan
+keterangan yang tidak ada di bahan. Kalimat menjadi panjang tanpa bertambah isinya, dan itu
+mengembalikan masalah kemubaziran yang baru saja dibersihkan.
+
+### Tanda peringatan sebelum mengukur
+
+Naskah kemungkinan terpotong bila tiga hal ini muncul:
+
+1. Banyak paragraf dibuka dengan kalimat pendek berdiri sendiri, lalu rinciannya menyusul sebagai
+   kalimat terpisah.
+2. Beberapa kalimat berurutan memiliki subjek yang sama dan hanya satu klausa.
+3. Setiap angka menempati kalimatnya sendiri.
+
+Ketiganya adalah bentuk matriks yang berpindah ke prosa.
+
 ## Bahasa efektif
 
 Definisi yang dipakai: **efektif berarti tidak ada kata yang dapat dihapus tanpa mengubah makna.**
