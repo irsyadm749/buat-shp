@@ -1,0 +1,147 @@
+# susun-shp
+
+Skill untuk menyusun **Sintesa Hasil Pengawasan (SHP)** dari bahan pengawasan: LHP, matriks temuan,
+laporan evaluasi, atau data pendukung lain.
+
+Yang membedakannya dari template naskah: **struktur bab diturunkan dari bahan, bukan dari kerangka
+baku.** Skill ini tidak menyediakan daftar bab yang harus diisi. Ia menginventaris satuan pernyataan
+dari bahan, mengelompokkannya menjadi benang argumen, lalu menulis Ringkasan Eksekutif dan Rekomendasi
+Strategis dari benang yang sudah terbentuk.
+
+## Masalah yang dijawab
+
+Naskah sintesa yang buruk hampir selalu gagal pada hal yang sama: ia menjadi ringkasan berbab dari
+laporan sumber, bukan sintesa. Bab laporan disalin, setiap temuan dilaporkan, dan pembaca tetap tidak
+tahu apa yang sebenarnya terjadi.
+
+Skill ini memaksa tiga hal sebelum satu kalimat ditulis:
+
+1. Bahan dipecah menjadi satuan yang dapat diuji, bukan diringkas.
+2. Benang argumen dibentuk dari kondisi dan sebab, bukan dari susunan bab laporan.
+3. Setiap benang memuat penalaran: mengapa bukti itu membuktikan klaim, bukan hanya angkanya.
+
+## Bentuk keluaran
+
+```
+SINTESA HASIL PENGAWASAN (SHP)
+[Judul]
+
+Ringkasan Eksekutif
+
+1. [Judul benang]
+2. [Judul benang]
+n. [Judul benang]
+
+Rekomendasi Strategis
+```
+
+Empat unsur itu baku. Jumlah, judul, dan isi bagian bernomor diturunkan dari bahan. Bahan yang
+mengangkat tata kelola menghasilkan benang tata kelola; bahan yang tidak menyinggungnya tidak akan
+memilikinya.
+
+Tidak menghasilkan blok tanda tangan, halaman nota dinas, atau blok metadata. Naskah berhenti pada
+butir rekomendasi terakhir.
+
+## Pasang
+
+Skill berupa folder. Salin folder ini ke direktori skill yang dibaca perkakas Anda, atau letakkan di
+mana pun lalu tunjuk foldernya saat meminta bantuan.
+
+Tiga syarat yang menentukan pengenalan:
+
+- nama folder `susun-shp` sama persis dengan nilai `name:` pada frontmatter `SKILL.md`;
+- berkas `SKILL.md` berada di akar folder;
+- tautan rujukan memakai jalur relatif terhadap folder itu.
+
+Bila perkakas memindai folder skill saat mulai, mulai ulang aplikasi setelah menyalin. Skill juga dapat
+dipakai tanpa perkakas sama sekali: buka `SKILL.md` dan ikuti isinya.
+
+## Pakai
+
+Sebutkan pekerjaannya, lampirkan bahannya.
+
+```
+Susun SHP dari laporan-laporan ini. Judulnya: Evaluasi Kesiapan Layanan Air Minum di
+Kabupaten X Tahun 2025.
+```
+
+```
+Buat sintesa hasil pengawasan dari matriks temuan yang saya lampirkan. Judulnya saya
+serahkan pada usulan Anda.
+```
+
+Skill akan menanyakan tiga hal saja: judul, perlu referensi online atau tidak, dan aktor rekomendasi
+bila bahan tidak menunjukkan siapa yang berwenang. Judul tidak pernah dikarang.
+
+## Isi repo
+
+```
+SKILL.md                            instruksi utama untuk agen
+PANDUAN.md                          panduan penggunaan untuk manusia
+CHANGELOG.md                        riwayat versi, hasil uji, dan catatan cacat
+references/
+  prosa.md                          gerbang register, alur AREL, kalimat deduktif,
+                                    bahasa efektif, transisi, penempatan
+  verba.md                          prinsip verba: afiks, ketransitifan, kelaziman bentuk
+  mesin-benang.md                   inventaris pointer, pembentukan benang, urutan, aturan tabel
+  bukti-dan-keyakinan.md            tingkat keyakinan, konflik sumber, referensi online
+  mutu-argumen.md                   tiga belas penyaring dan contoh kegagalan
+  pola-bahasa.md                    daftar pembersihan, pola tingkat bagian, uji pembaca
+examples/
+  bahan-contoh.md                   masukan contoh (karangan)
+  shp-contoh.md                     keluaran dari masukan itu
+```
+
+## Prinsip yang ditanam
+
+**Struktur turun dari bahan.** Tiga lapis: inventaris pointer, pembentukan benang, urutan sebab-akibat.
+Penentu pemisahan benang adalah rekomendasi, bukan kemiripan sebab.
+
+**Satu pertanyaan diagnostik.** SHP tidak meminta pembaca memilih di antara opsi. Yang dijawabnya: apa
+yang sebenarnya terjadi, mengapa, dan seberapa kuat buktinya. Satu pertanyaan menyatukan seluruh bagian.
+
+**AREL dengan reasoning wajib.** Assertion, Reasoning, Evidence, Link, ditambah pengecualian dan batas.
+Reasoning menjawab mengapa bukti membuktikan klaim, berbeda dari mekanisme yang menjawab mengapa
+keadaan itu terjadi. Ketika slot reasoning kosong, penulis mengisinya dengan pembanding "bukan X,
+melainkan Y" karena kontras dapat diproduksi tanpa bukti.
+
+**Enam aturan isi yang tidak ditawar.** Antara lain: uji program terhadap tujuannya sendiri, laporkan
+bukti yang membalik klaim, pisahkan kepatuhan penggunaan dari tercapainya manfaat, nyatakan batas
+evaluasi secara terbuka, sebutkan penyebut, jangan mengarang.
+
+**Bahasa analitis formal, bukan bahasa pendek.** Kepadatan dan kalimat beranak kalimat dipertahankan.
+Daftar periksa dipakai untuk membuang kalimat yang tidak menambah fakta, bukan untuk memendekkan naskah.
+
+## Hasil uji
+
+Diuji pada bahan karangan: pengelolaan sarana air minum perdesaan, 14 temuan, 3 kasus pembalik, 5
+pernyataan batas. Bahan dipilih karena berbeda dari SHP acuan, untuk menguji apakah struktur benar-benar
+turun dari bahan.
+
+Hasil: enam benang, tidak satu pun menyalin kerangka SHP acuan. Dua bab pada SHP acuan hilang sebagai
+bab, dan isinya masuk sebagai mekanisme di dalam benang.
+
+Irama kalimat dibandingkan dua SHP acuan:
+
+| Berkas | Rata-rata kata/kalimat | >25 kata per 1000 | Mubazir per 1000 |
+|---|---|---|---|
+| SHP acuan 1 | 17,4 | 11,1 | 8,5 |
+| SHP acuan 2 | 19,5 | 13,2 | 7,9 |
+| Hasil skill | 20,3 | 13,0 | 3,7 |
+
+Yang belum diuji: bahan nyata, dan topik di luar sarana publik seperti pengadaan barang/jasa, dana
+desa, atau keuangan daerah.
+
+## Rujukan kaidah bahasa
+
+- Badan Pengembangan dan Pembinaan Bahasa, *Seri Penyuluhan Bahasa Indonesia: Bentuk dan Pilihan Kata*,
+  Mustakim dkk., 2025, ISBN 978-634-00-2064-9.
+- Badan Bahasa, *Seri Penyuluhan Bahasa Indonesia: Kalimat*.
+- I D. K. T. A. Laksanti, "Verba Berafiks Me(N)- dan Ber- dalam Bahasa Indonesia", *Deskripsi Bahasa*,
+  Universitas Gadjah Mada, 2023.
+- "Verba Berpreposisi dalam Bahasa Indonesia", *Diksi*, Universitas Negeri Yogyakarta.
+- KBBI sebagai acuan kelaziman dan contoh pemakaian.
+
+## Lisensi
+
+MIT. Lihat [LICENSE](LICENSE).

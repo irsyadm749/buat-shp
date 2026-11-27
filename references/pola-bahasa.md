@@ -1,0 +1,269 @@
+# Pola bahasa: analitis, bukan birokratis
+
+Dipakai pada sapuan terakhir, dan hanya setelah [prosa](prosa.md) dijalankan. Tujuannya membuang
+kalimat yang tidak menambah fakta. Tujuannya bukan memendekkan naskah formal dan bukan membuat naskah
+terdengar luwes.
+
+Baca gerbang register pada [prosa](prosa.md) lebih dahulu. Prosa analitis formal memang padat dan
+beranak kalimat; kepadatan itu disengaja dan dipertahankan.
+
+## Yang dimaksud bahasa analitis
+
+Enam ciri ini dapat diperiksa, bukan soal selera.
+
+**Klaim di depan.** Kalimat pertama paragraf menyatakan hal yang disimpulkan. Latar belakang
+menyusul hanya bila memang diperlukan untuk memahami klaim.
+
+> Birokratis: Adapun terkait dengan pelaksanaan pembinaan sarana, dapat disampaikan bahwa terdapat
+> beberapa hal yang perlu menjadi perhatian bersama.
+>
+> Analitis: Dari 1.102 kelompok pengelola yang dibentuk, 359 sudah tidak aktif pada akhir 2025.
+
+**Angka membawa pembanding atau ambang.** Angka tanpa pembanding tidak memberi tahu apa pun.
+
+> Tanpa pembanding: realisasi penyaluran mencapai 560.541.480 kg.
+>
+> Dengan pembanding: realisasi 560.541.480 kg atau 67,70% dari target 828.000.000 kg.
+
+**Satu gagasan per paragraf.** Bila paragraf memuat dua gagasan yang tidak berhubungan, pecah.
+
+**Pelaku jelas.** Kalimat aktif dengan subjek yang dapat disebut. Bila pelakunya memang tidak
+diketahui, tulis bahwa tidak diketahui, jangan sembunyikan di balik bentuk pasif.
+
+> Menyembunyikan: telah dilakukan upaya perbaikan terhadap mekanisme penyaluran.
+>
+> Menyatakan: kabupaten memperbaiki mekanisme penyaluran pada 2025, tetapi data penerima belum
+> diperbarui.
+
+**Nominalisasi dikurangi.** Rangkaian kata benda abstrak diganti tindakan yang dapat dibayangkan.
+
+> Nominalisasi: penguatan koordinasi dan optimalisasi pemanfaatan sarana prasarana logistik.
+>
+> Tindakan: pemerintah daerah belum menetapkan siapa yang memelihara lumbung pangan setelah
+> aset diserahkan.
+
+**Penilaian dinyatakan, bukan disamarkan.** Kalimat yang bermaksud menilai tetapi memakai bentuk
+deskriptif membingungkan pembaca.
+
+## Penyakit khas naskah Indonesia formal
+
+Daftar ini disusun untuk naskah pengawasan berbahasa Indonesia. Sebagian besar berasal dari pola
+umum tulisan mesin, diterjemahkan ke kebiasaan birokrasi Indonesia.
+
+### Cukup sekali lihat
+
+**1. Pembuka upacara dan penanda panggung.** Dua register, satu fungsi: mengumumkan bahwa sesuatu akan
+disampaikan, bukan menyampaikannya. Tidak menambah fakta. Mulai dari kondisinya.
+
+Register formal: "Dalam rangka", "Adapun terkait dengan", "Sebagaimana kita ketahui", "Dalam
+konteks", "Sehubungan dengan hal tersebut di atas", "Perlu kiranya disampaikan bahwa".
+
+Register santai: "Rantainya berjalan begini", "Rantainya berjalan sebagai berikut", "Alurnya seperti
+ini", "Mari kita lihat", "Berikut ini", "Dapat digambarkan bahwa", "Perlu diketahui bahwa".
+
+Register santai paling sering lolos karena daftar contoh yang biasa dipakai seluruhnya formal,
+padahal fungsinya identik. Keduanya diperiksa dengan pertanyaan yang sama: **dapatkah kalimat ini
+dihapus tanpa kehilangan isi?** Bila ya, hapus.
+
+Bentuk lain yang termasuk keluarga ini: kalimat yang menceritakan keadaan normal sebelum sampai pada
+penyimpangan ("Sarana dibangun, dioperasikan, lalu pekerjaan berakhir"). Pembaca tidak memperoleh
+langkah baru dari kalimat itu, dan diagnosis seharusnya masuk di titik penyimpangan.
+
+**2. Penutup yang mengulang.** "Dengan demikian dapat disimpulkan bahwa..." yang isinya
+mengulang kalimat sebelumnya dengan kata lain. Simpulan harus menambah tingkat abstraksi, bukan
+mengulang.
+
+**3. Pembanding bukan-X-tetapi-Y.** "Bukan hanya soal anggaran, tetapi juga soal koordinasi."
+Sebutkan keduanya langsung, atau pilih yang benar-benar menjadi sebab.
+
+**4. Penggelembungan.** "Sangat krusial", "memegang peranan penting", "menjadi fondasi utama",
+"prasyarat kunci", "tantangan serius" pada fakta biasa. Ganti dengan akibat yang terukur.
+
+**5. Deret tiga yang dipaksakan.** Tiga sifat, tiga komponen, tiga tantangan yang dirangkai
+agar terdengar lengkap. Periksa apakah tiap butir menambah hal berbeda. Bila tidak, potong.
+
+**6. Klaim tanpa penyebut.** "Sebagian besar", "beberapa daerah", "cukup signifikan", "masih
+rendah". Ganti angka, atau hapus.
+
+**7. Meta-dokumen.** "Tabel di bawah ini menunjukkan", "sebagaimana diuraikan pada bagian
+sebelumnya", "pada bagian ini akan dibahas". Pembaca melihat tabelnya. Satu keterangan tata
+letak boleh, satu kali, bila memang tidak dapat disimpulkan dari tampilan.
+
+**8. Label tebal di awal paragraf.** "**Keputusan yang diminta.**" atau "**Temuan.**" mengubah
+naskah menjadi daftar isian dan memutus alur. Tulis sebagai kalimat.
+
+### Perlu ditemani pola lain
+
+**9. Kata pengisi.** "Merupakan" yang dapat diganti "adalah" atau dihilangkan; "bertujuan untuk"
+menjadi "untuk"; "dalam rangka" menjadi "untuk"; "diharapkan dapat" dihapus; "sebagaimana
+mestinya", "secara optimal", "semaksimal mungkin", "secara berkelanjutan" tanpa isi;
+"mendukung" tanpa objek; "berbagai" tanpa daftar.
+
+**10. Pembuka seragam.** Setiap paragraf dibuka dengan "Selain itu", "Namun demikian", "Seiring dengan",
+"Secara keseluruhan", "Kemudian". Satu kemunculan bukan masalah. Enam kali dalam sepuluh
+halaman adalah pola.
+
+**11. Rantai "yang" lebih dari dua** dalam satu kalimat. Pecah kalimatnya.
+
+**12. Anafora struktural.** Beberapa paragraf berurutan dibuka dengan kerangka sama, misalnya
+"Variabel X menunjukkan bahwa" untuk setiap variabel. Ubah pembukaannya, atau jadikan tabel bila
+isinya memang sejajar.
+
+**13. Campur bahasa yang tidak disengaja.** Istilah asing yang sudah lazim dipakai bidangnya
+(outcome, dashboard, supply chain) tidak perlu diterjemahkan. Kata Inggris yang menyelip di
+tengah kalimat Indonesia tanpa alasan perlu diganti.
+
+**14. Tanda pisah panjang.** Jarang dipakai pada naskah Indonesia formal. Bila muncul, ganti
+dengan koma, titik dua, atau titik.
+
+## Pola tingkat bagian: penyebab utama rasa mekanis
+
+Pola tingkat kalimat mudah terlihat dan mudah dibersihkan. Yang membuat naskah terasa mekanis
+justru pola tingkat bagian, dan itu paling sering lolos karena setiap kalimat terlihat benar saat
+dibaca sendiri.
+
+**15. Bentuk bagian yang seragam.** Semua bagian dibuka dengan cara sama, disusun dengan urutan
+unsur sama, dan ditutup dengan cara sama. Uji dengan membaca hanya kalimat pertama setiap bagian,
+lalu hanya kalimat terakhir setiap bagian. Bila berpola, ubah.
+
+**16. Penutup yang mengulang setelah setiap bagian.** Ini pola paling kuat menurut pengalaman
+humanizer, dan paling sering muncul pada naskah pengawasan. Bentuknya bermacam: "Dari data dan
+informasi di atas dapat disimpulkan bahwa...", "Dengan demikian, ...", atau kalimat yang
+mengulang klaim pembuka dengan kata lain. Satu kali boleh. Setelah setiap bagian, itu hiasan.
+
+Gejala ini sering diwarisi dari laporan sumber. Bila laporan yang menjadi bahan menutup setiap
+subbagian dengan kalimat semacam itu, jangan meniru polanya. Penutup hanya perlu ada bila ia
+menambah tingkat abstraksi, bukan mengulang.
+
+**17. Pembanding bukan-X-melainkan-Y.** Bentuk ini mencakup satu keluarga, bukan satu string:
+"bukan X, melainkan Y", "tidak X, tetapi Y", "tidak hanya X, tetapi juga Y", "bukan sekadar X",
+"alih-alih X, Y", dan bentuk terbelah dua kalimat ("Persoalannya bukan pada X. Persoalannya pada
+Y."). Bentuk terakhir paling berbahaya karena tidak tertangkap hitungan kata.
+
+Yang diperiksa bukan jumlahnya, tetapi **apakah penyingkiran alternatifnya ditunjukkan atau hanya
+dinyatakan.** Bila bukti yang menyingkirkan alternatif itu ada di dekatnya, bentuk ini boleh dipakai.
+Bila tidak ada, susun ulang menurut [prosa](prosa.md) bagian "Menunjukkan, bukan menyangkal".
+
+**18. Panjang bagian yang disamakan.** Bagian dengan bahan sedikit ditulis sepanjang bagian dengan
+bahan banyak karena rasa seimbang. Ini membuat bagian tipis berisi pengulangan dan penggelembungan.
+Biarkan panjangnya mengikuti bahan.
+
+**19. Letak bukti yang selalu sama.** Angka selalu di paragraf kedua, simpulan selalu di paragraf
+terakhir, pengecualian selalu di tengah. Susunan yang selalu sama membuat pembaca berhenti membaca
+karena sudah tahu bentuknya.
+
+## Yang tidak boleh disentuh
+
+- Angka, satuan, periode, penyebut, cakupan. Jangan dibulatkan atau disederhanakan.
+- Nama lembaga, jabatan, singkatan resmi, nomor peraturan. Tulis persis.
+- Kutipan dan dasar hukum.
+- **Penanda keyakinan dan pernyataan ketidakpastian.** "Indikasi", "belum dapat disimpulkan",
+  "perlu diuji", "tidak dievaluasi karena", "berasal dari laporan yang belum diaudit". Semua ini
+  adalah isi, bukan lindung nilai yang perlu dipangkas. Penyuntingan bahasa yang menghapusnya
+  membuat naskah lebih enak dibaca tetapi menyesatkan, dan itu kerusakan yang lebih berat
+  daripada kalimat kaku.
+- Kepadatan kalimat pada naskah formal, selama isinya meneruskan argumen.
+
+## Pemeriksaan mekanis
+
+Enam hal ini di luar soal gaya, tetapi paling sering lolos dan paling mudah diperiksa.
+
+1. **Rekonsiliasi angka.** Angka yang muncul lebih dari sekali harus sama, atau selisihnya
+   dijelaskan. Periksa juga konsistensi satuan dan jumlah digit.
+2. **Tahun.** Periksa setiap tahun pada narasi, tabel, dan sitasi. Salah tahun adalah kesalahan
+   yang paling merusak kredibilitas dan paling mudah terjadi saat menyalin.
+3. **Salah ketik.** Baca ulang khusus untuk kata terpotong, huruf hilang, dan nama lembaga yang
+   salah eja. Naskah yang baik dapat gugur karena satu kata yang salah.
+4. **Rujukan tabel, gambar, dan lampiran.** Pastikan setiap nomor yang disebut benar-benar ada
+   dan berurutan.
+5. **Konsistensi istilah.** Satu program dengan dua nama membuat pembaca mengira ada dua program.
+6. **Kata mubazir.** Hitung kemunculan seluruh daftar tertutup pada [prosa](prosa.md). Ambangnya lima
+   per 1000 kata. Di atas ambang itu, bersihkan sampai di bawahnya. Ini satu-satunya pemeriksaan yang
+   memakai hitungan, dan hitungannya bukan soal selera.
+7. **Ketepatan verba.** Tiga hal yang diperiksa: bentuk pasif pada subjek abstrak, pasangan
+   aktif-pasif yang sepadan, dan kelaziman bentuk. Rincian dan tabelnya pada [verba](verba.md).
+   Kesalahan verba lolos paling mudah karena kalimatnya tetap terbaca lancar.
+8. **Kelaziman bentuk.** Di antara bentuk yang sah secara kaidah, pilih yang lazim pada naskah
+   sejenis. Bila satu bentuk lolos kaidah tetapi terasa aneh, ubah konstruksinya, jangan paksakan
+   katanya.
+
+## Periksa sebelum menyerahkan
+
+1. Apakah ada kalimat yang dapat dihapus tanpa menghilangkan fakta?
+2. Apakah setiap paragraf dibuka dengan klaim, bukan dengan pengantar?
+3. Apakah setiap angka disertai maknanya bagi pembaca?
+4. Apakah masih ada kata dari daftar di atas yang muncul lebih dari sekali?
+5. Apakah penanda keyakinan dan pernyataan batas masih utuh?
+6. Apakah setiap butir rekomendasi masih terbaca sebagai tindakan yang dapat dilakukan?
+7. Apakah ada penutup yang mengulang klaim di bagian yang sama? Bila ya, hapus.
+8. Apakah bentuk antarbagian seragam? Baca kalimat pertama setiap bagian secara berurutan, lalu
+   kalimat terakhirnya. Bila berpola, variasikan.
+9. Apakah setiap paragraf tersambung ke paragraf sebelumnya lewat salah satu dari tiga jenis
+   transisi pada [prosa](prosa.md)?
+10. Apakah ada kalimat yang menyangkal penggolongan atau menyingkirkan alternatif tanpa menunjukkan
+    buktinya?
+11. Apakah setiap satuan argumen memuat keempat unsur AREL, termasuk reasoning? Periksa terutama
+    benang yang kontrasnya terasa kuat: di situlah reasoning paling sering hilang.
+12. Apakah kata mubazir pada daftar tertutup masih di atas lima per 1000 kata?
+13. Apakah ada kalimat yang hanya mengumumkan akan menjelaskan sesuatu, termasuk yang memakai
+    register santai seperti "berjalan begini" atau "alurnya seperti ini"?
+14. Bila ada narasi mekanisme, apakah ia lolos keempat uji pada [prosa](prosa.md)?
+15. Apakah ada verba pasif yang dipasangkan pada subjek abstrak, atau pasangan afiks yang tidak
+    sepadan? Periksa dengan [verba](verba.md).
+16. Apakah ada bentuk yang sah secara kaidah tetapi tidak lazim dipakai, sehingga terasa aneh?
+17. Apakah setiap kalimat pertama satuan argumen menyatakan sesuatu yang dapat dibantah, termasuk
+    ketika klaim itu dibawa angka?
+
+## Audit contoh di dalam skill
+
+Contoh mengalahkan larangan. Penulis yang mengikuti skill ini menyerap bentuk dari contoh jauh lebih
+cepat daripada dari daftar pola. Karena itu **setiap contoh di dalam skill wajib diaudit terhadap
+seluruh aturan pada berkas ini dan pada [prosa](prosa.md) sebelum dipakai.**
+
+Ini bukan kehati-hatian teoretis. Dua kali contoh pada skill ini melanggar aturannya sendiri: satu
+contoh memakai "bukan usianya, melainkan", dan satu contoh paragraf mekanisme dibuka dengan penanda
+panggung lalu menceritakan keadaan normal. Keduanya ditemukan pembaca, bukan penulisnya.
+
+Prosedur audit, dijalankan pada setiap contoh:
+
+1. Jalankan seluruh daftar pola pada berkas ini terhadap contoh itu, satu per satu.
+2. Jalankan empat uji narasi mekanisme pada [prosa](prosa.md) bila contohnya berbentuk mekanisme.
+3. Jalankan uji "dapatkah kalimat ini dihapus tanpa kehilangan isi" pada setiap kalimat.
+4. Periksa apakah contoh memuat kata dari daftar tertutup kata mubazir.
+5. Periksa apakah register contoh sesuai gerbang register, yaitu analitis formal yang padat. Contoh
+yang terlalu santai sama salahnya dengan contoh yang terlalu kaku.
+
+Bila satu contoh gagal, perbaiki contohnya, jangan melonggarkan aturannya. Contoh yang gagal tetapi
+dibiarkan akan mengajarkan pelanggaran kepada setiap pembaca berikutnya.
+
+### Yang tidak ikut diaudit
+
+Audit berlaku pada **contoh**, bukan pada teks aturan. Tiga hal ini dikecualikan dan tidak dihitung:
+
+- Kata yang dikutip sebagai butir daftar, misalnya seluruh isi daftar tertutup kata mubazir dan semua
+  contoh bentuk yang dihindari. Kata itu muncul justru karena sedang dilarang.
+- Ungkapan yang menjadi satu kesatuan makna, misalnya "apa adanya" dan "seadanya". Kata "adanya" di
+  dalamnya bukan kata mubazir.
+- Kata yang menjadi bagian nama resmi, istilah teknis, atau kutipan peraturan.
+
+Pengecualian ini perlu ditulis karena mengukur berkas aturan dengan alat yang dibuat dari aturan itu
+sendiri akan selalu menghasilkan angka tinggi yang menyesatkan. Pada pengukuran pertama, `prosa.md`
+menghasilkan 15,8 per 1000 kata, tiga kali ambang yang ia tetapkan sendiri. Setelah diperiksa, hanya
+dua yang merupakan pemakaian nyata, dan keduanya diperbaiki. Sisanya kutipan.
+
+## Uji pembaca
+
+Sepuluh butir di atas diperiksa dari sisi penulis. Satu uji terakhir diperiksa dari sisi pembaca, dan
+ini yang menentukan apakah naskah berguna.
+
+Setelah membaca sekali, pembaca harus dapat menyebut tanpa membuka ulang:
+
+1. Apa yang sebenarnya terjadi, dinyatakan dalam satu kalimat.
+2. Mengapa itu terjadi, sampai akarnya.
+3. Seberapa kuat buktinya, dan pada cakupan mana ia berlaku.
+4. Apa yang tidak dapat disimpulkan dari naskah ini.
+5. Siapa yang harus bertindak, dan apa yang harus ia lakukan.
+
+Bila salah satu tidak dapat disebut, bagian yang memuatnya perlu ditulis ulang. Perhatikan bahwa uji
+ini tidak menanyakan pilihan mana yang diambil. SHP bukan naskah pemilihan opsi; yang dituntut dari
+pembaca adalah pemahaman dan tindak lanjut, bukan keputusan di antara alternatif.

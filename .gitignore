@@ -1,0 +1,21 @@
+# Berkas sistem dan editor
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# Keluaran sementara
+*.tmp
+*.bak
+*.orig
+__pycache__/
+node_modules/
+
+# Berkas hasil konversi
+*.docx
+*.pdf
