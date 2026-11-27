@@ -1,5 +1,5 @@
 ---
-name: susun-shp
+name: buat-shp
 description: |
   Susun Sintesa Hasil Pengawasan (SHP) BPKP dari laporan pengawasan, LHP, matriks
   temuan, atau data pendukung lain. Struktur bab diturunkan dari bahan, bukan dari

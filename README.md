@@ -1,4 +1,4 @@
-# susun-shp
+# buat-shp
 
 Skill untuk menyusun **Sintesa Hasil Pengawasan (SHP)** dari bahan pengawasan: LHP, matriks temuan,
 laporan evaluasi, atau data pendukung lain.
@@ -49,7 +49,7 @@ mana pun lalu tunjuk foldernya saat meminta bantuan.
 
 Tiga syarat yang menentukan pengenalan:
 
-- nama folder `susun-shp` sama persis dengan nilai `name:` pada frontmatter `SKILL.md`;
+- nama folder `buat-shp` sama persis dengan nilai `name:` pada frontmatter `SKILL.md`;
 - berkas `SKILL.md` berada di akar folder;
 - tautan rujukan memakai jalur relatif terhadap folder itu.
 
