@@ -143,6 +143,28 @@ Posisi klaim tetap di depan, tetapi **wujud permukaannya** boleh berbeda: angka,
 perbandingan, atau titik dua yang membuka rincian. Yang dilarang adalah lima bagian yang dibuka dengan
 pola kalimat yang sama, bukan klaim yang datang lebih awal.
 
+## Deskriptif, evaluatif, dan normatif
+
+Naskah pengawasan wajib menilai. Yang perlu dijaga bukan ada-tidaknya penilaian, melainkan apakah
+penilaian itu menyebut tolok ukurnya.
+
+| Jenis | Isi | Contoh | Boleh di badan argumen |
+|---|---|---|---|
+| Deskriptif | keadaan yang didukung bukti | 412 dari 1.284 sarana berstatus aset desa | ya, selalu |
+| Evaluatif | penyimpangan dari kriteria yang disebut | prosedur menetapkan persetujuan berjenjang, dan 3 dari 12 kontrak tanpa persetujuan itu | ya, justru wajib |
+| Normatif | keharusan atau penilaian tanpa kriteria | pengendalian masih lemah; perlu diperbaiki | tidak |
+
+Perbedaan antara evaluatif dan normatif bukan pada nada, melainkan pada **ada-tidaknya kriteria**.
+Kalimat evaluatif dapat dibantah dengan menunjukkan bahwa kriterianya berbeda; kalimat normatif hanya
+dapat dibantah dengan pendapat lain, dan itu bukan pembantahan.
+
+Karena itu, bila satu penilaian terasa perlu tetapi kriterianya belum ada, ada dua jalan yang sama
+sahnya: sebutkan kriterianya, atau turunkan kalimatnya menjadi keadaan yang dapat diperiksa. Yang
+tidak boleh adalah membiarkan penilaian tanpa keduanya.
+
+Rincian polanya, termasuk kata pembatas dan kata keharusan, pada [pola bahasa](pola-bahasa.md) pola 26
+sampai 28.
+
 ## Ketepatan verba
 
 Prinsip penggunaan verba, termasuk afiks, ketransitifan, dan kelaziman bentuk, diatur pada berkas

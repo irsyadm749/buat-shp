@@ -155,9 +155,23 @@ mengapa bukti ini cukup untuk menyimpulkan klaim.
 paling menjelaskan. Deret angka lengkap jangan disebar dalam kalimat berulang-ulang; jadikan tabel
 bila memang lebih jelas sebagai tabel.
 
-**L. Kaitan ke depan.** Menunjuk ke asersi berikutnya, ke tesis benang, atau ke tindakan yang menjadi
-kewenangan pihak tertentu. **Jangan mengulang klaim pembuka dengan kata lain.** Kaitan yang mengulang
-klaim adalah penutup hiasan; hapus.
+**L. Kaitan ke depan.** Menunjuk ke asersi berikutnya, ke tesis benang, atau ke implikasi yang timbul
+dari keadaan. **Jangan mengulang klaim pembuka dengan kata lain.** Kaitan yang mengulang klaim adalah
+penutup hiasan; hapus.
+
+**Kaitan ke depan menunjuk implikasi, bukan tindakan.** Ini pembedaan yang paling sering dilanggar.
+Menuliskan tindakan yang perlu diambil di akhir benang terasa seperti kaitan ke depan, tetapi ia
+memindahkan isi bagian rekomendasi ke badan argumen, dan pembaca kehilangan alasannya karena akibat
+belum dinyatakan.
+
+> Tindakan, keliru di badan argumen: Fungsi dan mutu perlu dilaporkan sebagai dua ukuran terpisah.
+>
+> Implikasi: Selama keduanya dilaporkan sebagai satu status, sarana yang mengalirkan air tidak layak
+> tetap terhitung sebagai capaian.
+
+Bentuk pertama dapat dipindahkan apa adanya ke bagian rekomendasi. Bentuk kedua tidak dapat, karena ia
+menyatakan akibat. Bila satu kalimat dapat dipindahkan ke rekomendasi tanpa perubahan, ia bukan kaitan
+ke depan melainkan rekomendasi yang salah tempat.
 
 Unsur ini sebelumnya disebut simpulan lokal. Namanya diganti karena nama lama mengundang pengulangan,
 sedangkan kaitan ke depan memaksa paragraf menunjuk ke luar dirinya.

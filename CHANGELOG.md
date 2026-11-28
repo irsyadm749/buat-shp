@@ -1,5 +1,85 @@
 # Riwayat Versi
 
+## 1.0.3
+
+Tiga pola normatif dan penegasan kaitan ke depan. Dirumuskan dari riset panduan penulisan
+akademik, manual audit pemerintah, dan standar pemeriksaan Indonesia.
+
+### Temuan: bukan dua kategori, tetapi tiga
+
+Pola sebelumnya hanya membedakan deskriptif dan normatif. Riset menunjukkan pembedaan itu kurang.
+Yang benar tiga:
+
+- Deskriptif, menyatakan keadaan yang didukung bukti. Selalu boleh.
+- Evaluatif, menyatakan penyimpangan dari kriteria yang disebut. Boleh, dan justru wajib dalam
+  pengawasan.
+- Normatif, keharusan atau penilaian tanpa kriteria. Tidak boleh di badan argumen.
+
+Bedanya bukan ada-tidaknya penilaian, melainkan ada-tidaknya kriteria. Panduan penulisan ilmiah
+Universitas Bern menyatakan penilaian ilmiah justru diwajibkan asalkan berdasar data dan kriteria
+yang dinyatakan. Kalau semua penilaian dilarang, SHP kehilangan fungsinya.
+
+### Pola baru
+
+- Pola 26, penilaian tanpa kriteria. Uji: sebutkan tolok ukurnya, atau ganti dengan keadaan yang
+  dapat diperiksa.
+- Pola 27, kata pembatas yang menyelipkan penilaian: baru, hanya, masih, semata, sekadar.
+- Pola 28, keharusan di badan argumen: perlu, harus, seharusnya, semestinya, hendaknya, diharapkan.
+
+### Pembedaan yang dipertajam setelah diuji
+
+Versi pertama pola 27 dan 28 menandai terlalu banyak pemakaian sah. Setelah diuji pada dua naskah,
+tiga pembedaan ditambahkan:
+
+1. Kata pembatas sebelum angka adalah penilaian kuantitas dan dilarang tanpa kriteria. Kata pembatas
+   sebelum kata kerja atau cakupan adalah penanda batas dan sah: pengujian hanya mencakup
+   parameter mikrobiologi; verifikasi hanya dapat dilakukan atas rumah tangga yang menyanggah.
+2. "belum" yang diikuti penilaian mutu dilarang (belum optimal, belum memadai). "belum" yang
+   diikuti keadaan atau kemampuan dibiarkan (belum memiliki peraturan desa, belum dapat
+   disimpulkan, belum cukup untuk menyimpulkan).
+3. "harus" dan "seharusnya" yang menyatakan keniscayaan logis adalah bentuk reasoning yang baik dan
+   sah. Ujinya: dapatkah kalimat itu dipindahkan apa adanya ke bagian rekomendasi? Bila ya, ia
+   keharusan tindakan yang salah tempat.
+
+Ditambahkan juga pengecualian: judul benang dan kalimat topik Ringkasan Eksekutif memang berupa
+penilaian, dan keduanya dikecualikan. Tanpa pengecualian ini setiap judul benang melanggar aturannya
+sendiri, dan aturan yang melanggar dirinya sendiri akan diabaikan seluruhnya.
+
+### Kaitan ke depan menunjuk implikasi, bukan tindakan
+
+Ini akar masalahnya. Aturan kaitan ke depan pada mesin benang dimaksudkan analitis, tetapi dalam
+praktik paling mudah ditulis sebagai "perlu dilakukan X", sehingga aturan skill sendiri mendorong
+kalimat preskriptif masuk ke badan argumen.
+
+Aturan dipertegas: bila satu kalimat dapat dipindahkan ke bagian rekomendasi tanpa perubahan, ia
+bukan kaitan ke depan melainkan rekomendasi yang salah tempat.
+
+### Sumber yang dipakai
+
+| Sumber | Status | Dipakai untuk |
+|---|---|---|
+| Miami University, Howe Center, Descriptive vs Normative Statements | Panduan universitas | Definisi dasar |
+| University of York, Objective and impersonal language | Panduan universitas | Bahasa judgemental |
+| Universitat Bern, Principles of Scientific Writing | Panduan pascasarjana | Penilaian wajib berbasis data dan kriteria |
+| NZ Ministry of Health, Audit Report Writing Guide | Panduan audit pemerintah | Kata pembatas yang menyelipkan penilaian |
+| Provincial BC, Audit Manual Ch.7 | Manual audit pemerintah | Hindari simpulan di tempat bukti |
+| SPKN 2017 dan PBPK 1/2026 | Standar resmi Indonesia | Unsur temuan: kondisi, kriteria, akibat, sebab |
+
+Ditolak: portal berita, blog pengajaran, dan situs template audit komersial.
+
+### Hasil uji
+
+| Naskah | Tandaan sebelum perbaikan | Setelah perbaikan |
+|---|---|---|
+| Iterasi 4 | 9 | 6, semuanya keniscayaan logis atau judul benang |
+| Uji 2 | 5 | 0 |
+
+Total 9 pelanggaran nyata ditemukan dan diperbaiki: empat pada iterasi 4, lima pada uji 2. Semuanya
+berupa kata pembatas sebelum angka, atau keharusan tindakan di badan argumen.
+
+Alat pemeriksa baru `alat/normatif.js` memisahkan tandaan menjadi dua tingkat: PERIKSA dan sah.
+Alat ini pemeriksa awal, bukan penentu; penilaian akhir tetap pada manusia.
+
 ## 1.0.2
 
 Melengkapi cakupan pola bahasa dan memisahkan ketergantungan pada skill humanizer.

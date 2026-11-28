@@ -219,6 +219,123 @@ Bentuk ini muncul secara alami karena judul wajib berupa temuan dan kalimat pert
 klaim. Keduanya bertemu di titik yang sama. Yang membedakan pengulangan dari penegasan adalah apakah
 bukti ikut hadir.
 
+## Pola normatif: penilaian yang tidak berdiri sendiri
+
+Tiga pola berikut mengatur satu persoalan yang sama: **penilaian yang tidak menyebut kriterianya.**
+
+Dasarnya bukan larangan menilai. Naskah pengawasan justru wajib menilai, dan penilaian yang sah adalah
+penilaian terhadap kriteria yang disebut. Yang dilarang adalah penilaian yang tidak menyebut apa yang
+dijadikan tolok ukur, karena pembaca tidak dapat memeriksanya.
+
+Bedakan tiga hal:
+
+| Jenis | Isi | Boleh di badan argumen? |
+|---|---|---|
+| Deskriptif | keadaan yang didukung bukti | ya, selalu |
+| Evaluatif | penyimpangan dari kriteria yang disebut | ya, justru wajib |
+| Normatif | keharusan atau penilaian tanpa kriteria | tidak |
+
+**26. Penilaian tanpa kriteria.** Kalimat yang menyatakan sesuatu kurang, lemah, belum memadai, atau
+perlu diperbaiki, tanpa menyebut pembanding atau tolok ukurnya.
+
+> Tanpa kriteria: Pengendalian internal atas pengadaan masih lemah.
+>
+> Dengan kriteria: Prosedur pengadaan menetapkan persetujuan berjenjang sebelum kontrak, dan 3 dari
+> 12 kontrak sampel ditandatangani tanpa persetujuan itu.
+
+Bentuk tanpa kriteria mengundang perdebatan, karena pembaca dapat menjawab bahwa menurut ukurannya
+sendiri keadaan itu sudah cukup. Bentuk dengan kriteria tidak dapat dibantah dengan cara yang sama.
+
+Uji: **sebutkan tolok ukurnya.** Bila tidak dapat disebut, ganti penilaian itu dengan keadaan yang
+dapat diperiksa.
+
+**Dua tempat yang dikecualikan.**
+
+Judul benang dan kalimat topik pada Ringkasan Eksekutif memang berupa penilaian, dan itu disengaja.
+Judul benang wajib menyatakan temuan, dan Ringkasan Eksekutif wajib menyatakan aspek yang dibahas
+sebelum buktinya. Keduanya dikecualikan dari pola ini.
+
+Yang diperiksa adalah **badan benang**: kalimat-kalimat yang menyampaikan bukti dan penalaran. Di sana
+penilaian harus disertai kriteria, atau diganti dengan keadaan yang dapat diperiksa.
+
+Batas ini penting karena tanpa-nya setiap judul benang akan melanggar aturannya sendiri, dan aturan
+yang melanggar dirinya sendiri akan diabaikan seluruhnya.
+
+**27. Kata pembatas yang menyelipkan penilaian.** "Baru", "hanya", "masih", "belum", "semata",
+"sekadar" pada pernyataan faktual.
+
+Kata-kata ini menyatakan bahwa keadaan seharusnya berbeda, tanpa menyebut atas dasar apa. Panduan
+penulisan laporan audit menyebut bentuk Inggrisnya, kata "only", sebagai penilaian tersirat tentang
+tingkat keseriusan, dan menyarankan menghapusnya.
+
+**Pembedaan yang menentukan: kata pembatas sebelum angka, dan sebelum kata kerja atau cakupan.**
+
+Sebelum angka, kata pembatas menyatakan bahwa jumlahnya terlalu kecil atau terlalu besar. Itu penilaian,
+dan tanpa kriteria ia tidak dapat diperiksa.
+
+> Menyelipkan penilaian: Hingga akhir 2025 baru 412 dari 1.284 sarana berstatus aset desa.
+>
+> Faktual: Hingga akhir 2025 sebanyak 412 dari 1.284 sarana berstatus aset desa, sedangkan 872 sarana
+> tercatat sebagai aset kabupaten.
+
+Sebelum kata kerja atau cakupan, kata pembatas menyatakan batas, bukan penilaian, dan itu sah.
+
+> Sah: pengujian hanya mencakup parameter mikrobiologi; verifikasi hanya dapat dilakukan atas rumah
+> tangga yang menyanggah; usulan disusun hanya dari hasil musyawarah desa; kabupaten hanya menguji pada
+> saat serah terima.
+
+Keempatnya menjawab "sebatas apa", bukan "apakah cukup". Pembaca dapat memeriksanya tanpa perlu
+tolok ukur, karena batasnya dinyatakan.
+
+**Pembedaan pada "belum".**
+
+Yang dilarang hanya bentuk yang diikuti penilaian mutu:
+
+> Dilarang: belum optimal, belum memadai, belum efektif, belum sepenuhnya tercapai, belum berjalan
+> sebagaimana mestinya, belum tertangani dengan baik.
+
+Yang dibiarkan adalah bentuk yang diikuti keadaan atau kemampuan yang dapat diperiksa:
+
+> Dibiarkan: belum memiliki peraturan desa tentang tarif; belum menyampaikan laporan biaya; belum
+> memiliki petugas tetap; belum dapat disimpulkan; belum dapat dipertanggungjawabkan; belum cukup untuk
+> menyimpulkan hubungan sebab-akibat.
+
+Bentuk kedua menyatakan keadaan atau batas kemampuan, dan pembaca dapat membuktikan atau membantahnya
+sendiri. Perbedaan ini yang menentukan, bukan kata "belum" itu sendiri.
+
+**28. Keharusan di badan argumen.** "Perlu", "harus", "seharusnya", "semestinya", "hendaknya",
+"diharapkan", "perlunya", "sudah saatnya".
+
+Di bagian rekomendasi, kata-kata ini wajar dan diperlukan. Di badan argumen, ia menandakan bahwa
+simpulan belum ditulis: penulis berhenti pada keharusan karena belum merumuskan akibat.
+
+> Keharusan: Fungsi dan mutu perlu dilaporkan sebagai dua ukuran terpisah.
+>
+> Akibat: Selama keduanya dilaporkan sebagai satu status, sarana yang mengalirkan air tidak layak
+> tetap terhitung sebagai capaian.
+
+Bentuk kedua menyatakan apa yang timbul dari keadaan, dan itu yang menjadi dasar rekomendasi. Bentuk
+pertama melompat langsung ke tindakan, sehingga pembaca tidak tahu mengapa tindakan itu diperlukan.
+
+**Pembedaan pada "harus" dan "seharusnya" dalam penalaran.**
+
+Kata yang sama dapat menyatakan keharusan tindakan atau keniscayaan logis. Yang kedua sah, dan justru
+merupakan bentuk reasoning yang baik.
+
+> Keniscayaan logis, sah: Dua ukuran yang mengukur hal yang sama seharusnya bergerak searah; keduanya
+> di sini bergerak berlawanan, sehingga keduanya mengukur hal berbeda.
+>
+> Keniscayaan logis, sah: Karena penjelasan yang bersifat lokal tidak dapat menerangkan pola yang
+> seragam, faktor penentunya harus berlaku pada semua sarana.
+
+**Uji yang dipakai: dapatkah kalimat itu dipindahkan apa adanya ke bagian rekomendasi?**
+
+Bila ya, ia keharusan tindakan yang salah tempat. Bila tidak, ia keniscayaan logis yang sah. Uji ini
+sama dengan uji pada kaitan ke depan di [mesin benang](mesin-benang.md).
+
+Batasnya pada **bagian rekomendasi**, bukan pada berkasnya. Kata preskriptif pada butir rekomendasi
+tidak dihitung sebagai pelanggaran.
+
 ## Yang tidak boleh disentuh
 
 - Angka, satuan, periode, penyebut, cakupan. Jangan dibulatkan atau disederhanakan.
@@ -286,6 +403,13 @@ Sembilan hal ini di luar soal gaya, tetapi paling sering lolos dan paling mudah 
     ketika klaim itu dibawa angka?
 18. Apakah ada kontras yang dilemahkan (pola 20), sisa obrolan (21), kewenangan pinjaman (22), ucapan
     yang terdengar dalam (23), tempelan penafsiran (24), atau judul bagian yang diulang (25)?
+19. Apakah ada penilaian tanpa kriteria di badan argumen (pola 26)? Sebutkan tolok ukur setiap
+    penilaian, atau ganti dengan keadaan yang dapat diperiksa.
+20. Apakah ada kata pembatas yang menyelipkan penilaian (pola 27): baru, hanya, masih, belum,
+    semata, sekadar? Periksa khusus "belum": yang diikuti penilaian dilarang, yang diikuti fakta
+    yang dapat diperiksa dibiarkan.
+21. Apakah ada kata keharusan di luar bagian rekomendasi (pola 28): perlu, harus, seharusnya,
+    semestinya, hendaknya, diharapkan? Ganti dengan akibat yang timbul dari keadaan.
 
 ## Audit contoh di dalam skill
 
