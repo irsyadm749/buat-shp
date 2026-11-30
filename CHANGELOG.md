@@ -1,5 +1,103 @@
 # Riwayat Versi
 
+## 1.1.0
+
+Pola rujukan, aturan tabel lintas benang, dan verifikasi asal angka. Dirumuskan dari satu pekerjaan
+SHP nyata pada sebuah BUMN karya berjangka lima tahun, setelah naskah versi sebelumnya dinyatakan
+mekanis dan memutus konteks oleh penggunanya.
+
+### Temuan: naskah benar per kalimat, tetapi memutus konteks antarparagraf
+
+Naskah uji memenuhi hampir seluruh aturan versi 1.0.3: rata-rata 21,8 kata per kalimat, kata mubazir
+3,9 per 1000, nol pola kontras. Yang gagal adalah hal yang tidak diukur aturan mana pun: setiap
+paragraf dibuka dengan kata tunjuk yang menggantikan objek yang baru disebut paragraf sebelumnya.
+
+> Ketiadaan itu tidak berasal dari batas kosakata dokumen.
+
+Kalimat itu benar, pendek, dan tidak dapat dibaca sendiri. Pada naskah 40 halaman dengan tabel di
+antara paragraf, pembaca harus naik satu paragraf setiap kali. Dua puluh tujuh pembuka paragraf pada
+naskah uji diperiksa dan diperbaiki atas temuan ini.
+
+### Pola baru
+
+- **Pola 29, rujukan tidak langsung yang memutus konteks.** Uji: tutup paragraf sebelumnya, lalu baca
+  paragraf ini. Bila objeknya tidak dapat disebut, ganti kata tunjuk dengan nama objeknya.
+- **Pola 30, sebutan umum yang menggantikan nama pihak, unit, atau dokumen.** "Perusahaan", "asesor",
+  "unit pengawasan", "laporan tersebut" diganti nama. Dokumen disebut beserta penerbitnya.
+- **Pola 31, sebab-akibat yang diselipkan sebagai keterangan.** "Karena itu" ambigu: dapat berarti
+  "oleh sebab itu" dan dapat berarti "karena hal itu". Arahnya wajib ditulis eksplisit, dan bentuknya
+  mengikuti sifat kalimat: "menyebabkan" untuk akibat, "disebabkan oleh" untuk sebab, "menunjukkan
+  bahwa" untuk simpulan.
+
+### Temuan tambahan: tiga arah sebab-akibat yang tertukar
+
+Pada naskah uji ditemukan sebelas pemakaian "karena itu", dan setelah dipilah ternyata terbelah dua
+arah: enam menerangkan akibat, lima menerangkan sebab. Frasa yang sama dipakai untuk arah berlawanan,
+sehingga pembaca tidak dapat memastikan yang mana.
+
+Satu temuan lanjutan yang lebih halus: tidak semua kalimat itu benar-benar kausal. Sebagian adalah
+simpulan atau penalaran. Memaksakan "menyebabkan" pada kalimat semacam itu menghasilkan kalimat yang
+salah bentuk, misalnya "Hal ini menyebabkan penurunan kinerja telah terdeteksi", padahal mendeteksi
+bukan akibat. Karena itu pola 31 menyediakan tiga bentuk, bukan satu, dan ketiganya tidak boleh
+diseragamkan.
+
+Ditetapkan juga bentuk baku **"disebabkan oleh"**, bukan "disebabkan karena", karena keduanya
+sama-sama menandai sebab sehingga pemakaian bersama adalah pemborosan.
+
+Batas "karena itu" dipertajam: boleh dipakai hanya bila arah sebab-akibatnya sudah jelas dari kalimat
+sebelumnya. Bila kalimat sebelumnya dipisahkan tabel, atau memuat lebih dari satu keadaan, arahnya
+tidak lagi terbaca dan bentuk eksplisit wajib dipakai.
+
+### Aturan isi ketujuh
+
+**Sebut nama pihak.** Aturan ini ditambahkan pada daftar yang tidak ditawar, karena penamaan bukan
+soal gaya: pihak yang akan dimintai pertanggungjawaban harus dapat dikenali dari kalimatnya. Jabatan
+pada rekomendasi wajib memakai jabatan yang ada pada dokumen objek, bukan jabatan yang wajar menurut
+struktur umum, karena jabatan yang dikarang membuat rekomendasi tidak dapat disampaikan.
+
+### Pengecualian pada bahasa efektif
+
+Tanpa pengecualian, aturan bahasa efektif dipakai untuk membatalkan pola 29 dan 30. Ditambahkan bagian
+"Kejelasan rujukan mendahului keringkasan": penggantian kata tunjuk dengan nama objek yang menambah
+lima sampai sepuluh kata bukan kemubaziran. Yang diukur tetap daftar tertutup kata mubazir, bukan
+pengulangan nama pihak.
+
+Pada naskah uji, rata-rata kata per kalimat naik dari 21,8 pada naskah mentah menjadi 24,2 setelah
+seluruh perbaikan diterapkan, dan itu disengaja.
+
+### Tabel: dipindai untuk seluruh benang
+
+Versi sebelumnya hanya mengatur kapan tabel boleh dipakai. Yang kurang adalah kewajiban memeriksa.
+Ditambahkan: setelah semua benang selesai, periksa setiap benang dengan satu pertanyaan, adakah deret
+angka yang lebih cepat dibaca sebagai tabel. Syaratnya longgar, yaitu tiga nilai atau lebih pada satu
+dimensi pembanding.
+
+Pada naskah uji, jumlah tabel naik dari 6 pada empat benang pertama menjadi 17 pada seluruh sebelas
+benang. Efek sampingnya sesuai harapan: badan naskah berhenti membaca angka dan mulai menjelaskan
+artinya.
+
+Ditambahkan juga peringatan bahwa tabel tidak menggantikan penalaran. Benang yang seluruh isinya
+menjadi tabel berarti argumennya belum ditulis.
+
+### Verifikasi asal angka
+
+Ditemukan kesalahan yang bertahan pada dua versi naskah: deret skor tata kelola disusun dari dua
+instrumen berbeda, dan angka pertama deret itu sebenarnya milik instrumen yang lain. Kekeliruan itu
+lolos karena kedua instrumen kebetulan menghasilkan angka berdekatan.
+
+Ditambahkan pada [bukti dan keyakinan](references/bukti-dan-keyakinan.md) sebagai butir kelima
+normalisasi: **instrumen dan tahun buku**. Ujinya, untuk setiap deret angka lintas tahun sebutkan nama
+instrumen, penerbit, dan tahun buku yang dinilai. Bila ketiganya tidak dapat disebut, deret itu belum
+boleh dipakai.
+
+Sebab kedua yang ditemukan: laporan penilaian berjudul tahun X dapat menilai tahun buku X-1. Bila
+judul dipakai sebagai penanda tahun, seluruh deret bergeser satu tahun tanpa ada angka yang salah.
+
+### Pemeriksaan lintas bagian bertambah dua
+
+Dari empat menjadi enam: **rujukan antarparagraf** dan **asal angka**. Jumlah penyaring tetap tiga
+belas, karena keduanya bukan penyaring argumen melainkan pemeriksaan menyeluruh atas naskah.
+
 ## 1.0.3
 
 Tiga pola normatif dan penegasan kaitan ke depan. Dirumuskan dari riset panduan penulisan

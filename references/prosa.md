@@ -248,6 +248,26 @@ dua belas kata dengan dua kata mubazir bukan kalimat efektif.
 Peringatan: bahasa efektif hampir selalu salah diajarkan sebagai pemendekan. Bila ditafsirkan begitu,
 ia membatalkan gerbang register di atas dan mengembalikan naskah menjadi terpotong-potong.
 
+### Kejelasan rujukan mendahului keringkasan
+
+Satu pengecualian perlu ditulis, karena tanpa pengecualian ini aturan efektif akan dipakai untuk
+membatalkan pola 29 dan 30 pada [pola bahasa](pola-bahasa.md).
+
+Bila penggantian satu kata tunjuk dengan nama objeknya menambah lima sampai sepuluh kata, tambahan itu
+**bukan kemubaziran**. Yang diukur sebagai kemubaziran adalah daftar tertutup di bawah, bukan
+pengulangan nama pihak. Naskah pengawasan dibaca berpindah-pindah, dan setiap pengulangan nama yang
+menggantikan kata tunjuk memindahkan satu langkah tafsir dari pembaca ke penulis.
+
+Bandingkan:
+
+> Pendek tetapi memutus: Ketiadaan itu tidak berasal dari batas kosakata dokumen.
+>
+> Lebih panjang dan bersambung: Risiko kecurangan tidak tercantum dalam Pedoman dan Prosedur Sistem
+> Manajemen Risiko bukan karena kosakata kedua dokumen itu terbatas.
+
+Bentuk kedua memakai sembilan kata lebih banyak dan tetap kalimat efektif, karena tidak ada satu kata
+pun di dalamnya yang dapat dihapus tanpa menghilangkan isi.
+
 ### Daftar tertutup kata mubazir
 
 Kata dan frasa berikut dihitung, bukan dinilai dengan rasa. Setiap kemunculan diperiksa: bila
@@ -371,6 +391,10 @@ Yang menerangkan hubungan adalah isi kalimat pertama paragraf berikutnya.
 
 Uji: ambil kalimat pertama setiap paragraf dan sebutkan hubungannya dengan paragraf sebelumnya. Bila
 ada paragraf yang hubungannya tidak dapat disebut, paragraf itu belum tersambung, meski isinya benar.
+
+Satu syarat tambahan: **kalimat pertama itu harus menyebut objek yang dibahas, bukan kata tunjuk.**
+Paragraf yang dibuka "Ketiadaan itu" atau "Penyebabnya terletak pada" menerangkan hubungan secara
+logis tetapi memutus konteks secara harfiah. Aturannya pada pola 29.
 
 ## Penempatan, bukan sekadar larangan
 

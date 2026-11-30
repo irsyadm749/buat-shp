@@ -87,7 +87,7 @@ references/
   mesin-benang.md                 inventaris pointer, pembentukan benang, urutan, aturan tabel
   bukti-dan-keyakinan.md          tingkat keyakinan, konflik sumber, referensi online
   mutu-argumen.md                 tiga belas penyaring dan contoh kegagalan
-  pola-bahasa.md                  daftar pembersihan, pola tingkat bagian, uji pembaca
+  pola-bahasa.md                  pembersihan, pola tingkat bagian, pola rujukan dan arah, uji pembaca
 ```
 
 ## Yang tidak dihasilkan

@@ -7,7 +7,7 @@ description: |
   menulis Ringkasan Eksekutif dan Rekomendasi Strategis. Pakai saat pengguna menyebut
   SHP, sintesa hasil pengawasan, sintesis temuan, atau meminta banyak temuan
   pengawasan digabung menjadi satu naskah sintesa.
-version: 1.0.3
+version: 1.1.0
 ---
 
 # Menyusun Sintesa Hasil Pengawasan
@@ -185,7 +185,7 @@ benang tertentu.
 
 ### Langkah 7. Uji mutu argumen
 
-Jalankan tiga belas penyaring pada [mutu argumen](references/mutu-argumen.md) beserta empat
+Jalankan tiga belas penyaring pada [mutu argumen](references/mutu-argumen.md) beserta enam
 pemeriksaan lintas bagian. Perbaiki, jangan hanya menandai.
 
 Lakukan ini sebelum menyentuh prosa. Memperbaiki kalimat pada argumen yang masih cacat hanya
@@ -207,6 +207,16 @@ kalimat, lalu ulangi pada tingkat bagian: baca hanya kalimat pertama setiap bena
 lalu hanya kalimat terakhirnya. Rasa mekanis hampir selalu berasal dari lintasan kedua ini, bukan
 dari pilihan kata.
 
+**Periksa juga rujukan antarparagraf.** Baca setiap paragraf dengan menutup paragraf sebelumnya, lalu
+tanyakan apakah pembaca dapat menyebut apa yang dibahas. Paragraf yang dibuka dengan "Ketiadaan itu",
+"Hal tersebut", "Penyebabnya", atau "Kedua kelompok" memutus konteks meskipun kalimatnya benar, dan
+harus dibuka ulang dengan menyebut objeknya. Aturannya pada pola 29 dan 30.
+
+**Periksa arah sebab-akibat.** "Karena itu" yang diselipkan di tengah kalimat tidak menyatakan arah:
+ia dapat berarti "oleh sebab itu" maupun "karena hal itu". Tulis arahnya eksplisit, dan sesuaikan
+bentuknya dengan sifat kalimat: "menyebabkan" untuk akibat, "disebabkan oleh" untuk sebab,
+"menunjukkan bahwa" untuk simpulan. Jangan memakai "disebabkan karena". Aturannya pada pola 31.
+
 Pada lintasan kedua ini, periksa juga verba dengan [verba](references/verba.md). Tiga hal yang paling
 sering lolos: bentuk pasif pada subjek abstrak, pasangan afiks yang tidak sepadan, dan bentuk yang
 sah secara kaidah tetapi tidak lazim dipakai.
@@ -222,7 +232,7 @@ bagian yang memuatnya ditulis ulang.
 
 ## Aturan isi yang tidak ditawar
 
-Enam aturan ini berasal dari kesalahan yang paling sering muncul pada naskah sintesa.
+Tujuh aturan ini berasal dari kesalahan yang paling sering muncul pada naskah sintesa.
 
 1. **Uji program terhadap tujuannya sendiri.** Program yang bertujuan menurunkan harga tidak
    dinilai dari jumlah fasilitas yang dibangun. Program yang bertujuan menambah kapasitas tidak
@@ -238,6 +248,11 @@ Enam aturan ini berasal dari kesalahan yang paling sering muncul pada naskah sin
    dipakai.
 6. **Jangan mengarang.** Angka, nomor peraturan, nama pejabat, dan nomor halaman yang tidak ada
    di bahan tidak boleh ditulis. Bila perlu angka dan tidak tersedia, nyatakan tidak tersedia.
+7. **Sebut nama pihak.** Nama badan, unit, jabatan, dan dokumen ditulis apa adanya pada badan
+   naskah. Istilah umum seperti "perusahaan", "asesor", "unit pengawasan", atau "laporan tersebut"
+   tidak dipakai, karena pihak yang akan dimintai pertanggungjawaban harus dapat dikenali dari
+   kalimatnya. Dokumen disebut beserta penerbitnya. Jabatan yang dikarang membuat rekomendasi tidak
+   dapat disampaikan, jadi pakai jabatan yang benar-benar ada pada dokumen objek.
 
 ## Batas yang perlu dijaga
 
@@ -261,4 +276,5 @@ daftar tertutup kata mubazir, contoh prosa, tiga jenis transisi, tabel penempata
 - [bukti dan keyakinan](references/bukti-dan-keyakinan.md): tingkat keyakinan, penanganan
   konflik, data tambahan, referensi online, sitasi.
 - [mutu argumen](references/mutu-argumen.md): tiga belas penyaring dan contoh kegagalan.
-- [pola bahasa](references/pola-bahasa.md): daftar pembersihan, pola tingkat bagian, uji pembaca.
+- [pola bahasa](references/pola-bahasa.md): daftar pembersihan, pola tingkat bagian, pola rujukan
+  dan arah sebab-akibat (nama pihak, penyambungan paragraf, bentuk sebab-akibat eksplisit), uji pembaca.

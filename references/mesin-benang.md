@@ -224,6 +224,32 @@ Tabel tidak dipakai bila:
 Jangan menyalin tabel dari laporan sumber hanya karena tabel itu ada di sana. Salin bila ia
 menjawab pertanyaan yang dibahas benang.
 
+### Pindai seluruh benang, jangan hanya yang terasa perlu
+
+Setelah semua benang selesai, periksa setiap benang dengan satu pertanyaan: **adakah deret angka yang
+lebih cepat dibaca sebagai tabel?** Syaratnya longgar: tiga nilai atau lebih pada satu dimensi
+pembanding, misalnya lima tahun, empat unit, atau tiga skenario.
+
+Bentuk yang paling sering lolos adalah deret yang ditulis sebagai kalimat berurutan: "naik dari A pada
+2021 menjadi B, C, D, dan E pada 2025". Deret seperti itu memaksa pembaca menyusun tabel di kepalanya
+sendiri, dan pada naskah sintesa deret semacam itu biasanya muncul di setiap benang.
+
+Jenis deret yang paling sering layak menjadi tabel:
+
+| Isi | Bentuk tabel |
+|---|---|
+| Satu indikator pada lima periode | baris indikator, kolom tahun |
+| Beberapa indikator pada periode yang sama | baris indikator, kolom tahun |
+| Target dan realisasi | kolom target, realisasi, capaian |
+| Beberapa instrumen penilaian | baris instrumen, kolom tahun |
+| Kejadian dan nilainya | baris penyebab, kolom nilai dan porsi |
+| Dua keadaan yang dibandingkan | kolom keadaan pertama dan kedua |
+| Klasifikasi dan statusnya | baris butir, kolom status |
+
+**Tabel tidak menggantikan penalaran.** Setelah deret dipindahkan ke tabel, badan naskah tetap memuat
+klaim, alasan, dan akibatnya. Yang hilang hanya pembacaan angka. Benang yang seluruh isinya menjadi
+tabel berarti argumennya belum ditulis.
+
 ## 6. Kesalahan yang paling sering terjadi pada tahap ini
 
 **Benang dibentuk dari struktur laporan, bukan dari bahan.** Pembuat naskah mengikuti susunan

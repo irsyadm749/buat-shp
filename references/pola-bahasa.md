@@ -336,6 +336,117 @@ sama dengan uji pada kaitan ke depan di [mesin benang](mesin-benang.md).
 Batasnya pada **bagian rekomendasi**, bukan pada berkasnya. Kata preskriptif pada butir rekomendasi
 tidak dihitung sebagai pelanggaran.
 
+## Pola rujukan dan arah: yang samar harus dinyatakan
+
+Tiga pola berikut mengatur satu persoalan: **pembaca harus dapat menyebut apa yang dibahas, siapa yang
+membahasnya, dan apa yang menyebabkan apa, tanpa membuka paragraf sebelumnya atau berkas lain.** Pada
+naskah pengawasan, pembaca berpindah bagian, dan di antara dua paragraf sering terselip tabel. Kata
+tunjuk yang menggantikan objek, dan sebab-akibat yang diselipkan sebagai keterangan, memutus alur itu
+meskipun membuat kalimat lebih pendek.
+
+Pola 29 dan 30 berbeda dari pola 22. Pola 22 melarang kewenangan yang dipinjam sebagai pengganti isi.
+Pola 29 dan 30 mewajibkan pihak dan objek yang sudah diketahui namanya tetap disebut namanya. Pola 31
+mewajibkan arah hubungan sebab-akibat dinyatakan, bukan diserahkan kepada tafsir pembaca.
+
+**29. Rujukan tidak langsung yang memutus konteks.** Paragraf dibuka dengan kata tunjuk yang
+menggantikan objek yang baru disebut pada paragraf sebelumnya: "Ketiadaan itu", "Hal tersebut",
+"Penyebabnya terletak pada", "Kedua kelompok", "Dana itu", "Angka itu", "Kejadian serupa",
+"Terdapat satu perbaikan".
+
+> Memutus: ... tidak satu pun menyentuh risiko kecurangan.
+> Ketiadaan itu tidak berasal dari batas kosakata dokumen.
+>
+> Bersambung: ... tidak satu pun menyentuh risiko kecurangan.
+> Risiko kecurangan tidak tercantum dalam Pedoman dan Prosedur Sistem Manajemen Risiko bukan karena
+> kosakata kedua dokumen itu terbatas.
+
+Uji: **tutup paragraf sebelumnya, lalu baca paragraf ini.** Bila pembaca tidak dapat menyebut apa yang
+dibahas, rujukan itu memutus konteks. Uji kedua: kalimat itu harus dapat dipindahkan ke bagian lain
+tanpa kehilangan makna. Bila tidak dapat, ia bergantung pada konteks dan harus diperbaiki.
+
+Yang tetap sah: kata tunjuk yang objeknya berada pada kalimat yang sama ("prosedur itu tidak memuat
+..."). Penghubung "karena itu" dibahas pada pola 31.
+
+**30. Sebutan umum yang menggantikan nama pihak, unit, atau dokumen.** "Perusahaan", "BUMN",
+"asesor", "unit pengawasan", "pihak yang berwenang", "laporan tersebut", "dokumen itu", "berbagai
+pihak".
+
+Naskah pengawasan menyebut pihak yang akan dimintai pertanggungjawaban. Sebutan umum memindahkan
+pertanyaan "siapa" kepada pembaca, dan pada naskah sintesa pertanyaan itu tidak dapat dijawab dari
+naskahnya sendiri.
+
+> Umum: Menurut hasil penilaian asesor, peran itu belum tercantum.
+>
+> Bernama: Menurut rekomendasi Indonesian Institute for Corporate Directorship, peran peninjauan
+> struktur modal dan utang belum tercantum dalam Pedoman Dewan Komisaris WIKA.
+
+Aturan penamaan:
+
+- **Pihak.** Nama badan hukum pada penyebutan pertama beserta singkatannya, lalu singkatan itu.
+  "PT Wijaya Karya (Persero) Tbk (WIKA)", kemudian "WIKA".
+- **Unit.** Nama unit apa adanya, sesuai dokumen objek: "Divisi Risk Management & QHSE",
+  "Departemen Financial Audit", "Satuan Pengawasan Intern WIKA".
+- **Dokumen.** Nama dokumen beserta penerbitnya: "Pedoman Sistem Manajemen Risiko WIKA Rev.01-WM yang
+  diterbitkan Divisi Risk Management & QHSE".
+- **Jabatan.** Jabatan yang benar-benar ada pada dokumen objek, bukan jabatan yang wajar menurut
+  struktur umum. Jabatan yang dikarang membuat rekomendasi tidak dapat disampaikan.
+
+Pengecualian: nama resmi yang memang memuat kata umum ("Rencana Kerja dan Anggaran Perusahaan"),
+istilah teknis, dan kutipan peraturan.
+
+Batas pola ini: penamaan tidak boleh menambah fakta. Bila nama pihak tidak ada di bahan, tulis
+"pihak yang tidak disebut dalam bahan", jangan diisi dengan nama yang paling mungkin.
+
+**31. Sebab-akibat yang diselipkan sebagai keterangan.** "Karena itu" dipakai sebagai sisipan di
+tengah kalimat, sehingga arah sebab-akibatnya tidak terbaca. Frasa ini ambigu dalam bahasa Indonesia:
+ia dapat berarti "oleh sebab itu" (maju, menerangkan akibat) dan dapat berarti "karena hal itu"
+(mundur, menerangkan sebab). Pembaca tidak dapat memastikan yang mana, dan penulisnya sendiri sering
+tidak memutuskan.
+
+> Maju: Akuntabilitas kinerja keuangan pada periode ini karena itu tidak terwujud.
+>
+> Mundur: Skor yang naik karena itu mengukur kelengkapan dokumen.
+
+Kedua kalimat memakai frasa yang sama untuk arah yang berlawanan. Yang pertama menyimpulkan akibat,
+yang kedua menerangkan sebab, dan tidak ada penanda yang membedakannya selain tafsir pembaca.
+
+Perlakuan: **tulis arahnya secara eksplisit**, dan pilih bentuk yang sesuai sifat kalimatnya.
+
+| Sifat kalimat | Bentuk yang dipakai |
+|---|---|
+| Menerangkan akibat | "Hal ini menyebabkan ...", "Seluruh keadaan di atas menyebabkan ..." |
+| Menerangkan sebab | "... disebabkan oleh ...", "Hal ini disebabkan oleh ..." |
+| Menyimpulkan, bukan menyebabkan | "Hal ini menunjukkan bahwa ...", "... berarti ..." |
+
+Ketiga baris itu berbeda dan tidak boleh diseragamkan. Kalimat yang menyimpulkan tidak boleh memakai
+"menyebabkan", karena menyimpulkan bukan menyebabkan.
+
+> Salah bentuk: Hal ini menyebabkan penurunan kinerja telah terdeteksi tetapi tidak ditindaklanjuti.
+> (mendeteksi bukan akibat)
+>
+> Benar bentuk: Ketiga keadaan itu menunjukkan bahwa penurunan kinerja telah terdeteksi tetapi tidak
+ditindaklanjuti.
+
+**"Disebabkan oleh", bukan "disebabkan karena".** Keduanya sama-sama menandai sebab, sehingga
+pemakaian bersama adalah pemborosan. Bentuk baku menurut kaidah adalah "disebabkan oleh".
+
+**Kapan "karena itu" masih boleh.** Hanya bila arah sebab-akibatnya sudah jelas dari kalimat
+sebelumnya, sehingga pembaca tidak perlu memilih tafsir. Bila kalimat sebelumnya dipisahkan tabel,
+atau bila kalimat sebelumnya memuat lebih dari satu keadaan, arahnya tidak lagi jelas dan bentuk
+eksplisit wajib dipakai.
+
+> Boleh: Liabilitas turun 6,07%. Karena itu rasionya membaik. (arah tunggal dan jelas)
+>
+> Tidak boleh: ... tabel ... Kecukupan modal kerja karena itu bersifat nominal. (kalimat sebelumnya
+> berupa tabel, arahnya tidak terbaca)
+
+Uji: **hapus "karena itu", lalu tanya apakah pembaca masih tahu apa yang menyebabkan apa.** Bila
+tidak, ganti dengan bentuk eksplisit pada tabel di atas.
+
+Batas pola ini: penggantian menambah kata, dan itu disengaja. Satu kalimat yang menyebut sebab dan
+akibatnya secara terpisah lebih panjang daripada satu kalimat yang menyelipkan keduanya, dan
+panjangnya itu yang membuat arahnya terbaca.
+
 ## Yang tidak boleh disentuh
 
 - Angka, satuan, periode, penyebut, cakupan. Jangan dibulatkan atau disederhanakan.
@@ -410,6 +521,16 @@ Sembilan hal ini di luar soal gaya, tetapi paling sering lolos dan paling mudah 
     yang dapat diperiksa dibiarkan.
 21. Apakah ada kata keharusan di luar bagian rekomendasi (pola 28): perlu, harus, seharusnya,
     semestinya, hendaknya, diharapkan? Ganti dengan akibat yang timbul dari keadaan.
+22. Apakah setiap paragraf dapat dibaca sendiri (pola 29)? Tutup paragraf sebelumnya, lalu baca.
+    Bila objeknya tidak dapat disebut, ganti kata tunjuk dengan nama objeknya.
+23. Apakah setiap pihak, unit, jabatan, dan dokumen disebut namanya (pola 30)? Sebutan umum seperti
+    "perusahaan", "asesor", dan "laporan tersebut" tidak dipakai pada badan naskah.
+24. Apakah setiap deret angka lintas tahun menyebut instrumen, penerbit, dan tahun buku yang dinilai?
+    Bila dua angka dalam satu deret berasal dari instrumen berbeda, pisahkan deretnya.
+25. Apakah ada "karena itu" yang arahnya tidak terbaca (pola 31)? Hapus frasa itu, lalu tanya apakah
+    pembaca masih tahu apa yang menyebabkan apa. Bila tidak, tulis arahnya eksplisit: "menyebabkan"
+    untuk akibat, "disebabkan oleh" untuk sebab, "menunjukkan bahwa" untuk simpulan.
+26. Apakah ada "disebabkan karena"? Ganti dengan "disebabkan oleh".
 
 ## Audit contoh di dalam skill
 

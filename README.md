@@ -1,6 +1,6 @@
 # buat-shp
 
-**Versi 1.0.3.** Riwayat perubahan dan hasil uji ada pada [CHANGELOG](CHANGELOG.md).
+**Versi 1.1.0.** Riwayat perubahan dan hasil uji ada pada [CHANGELOG](CHANGELOG.md).
 
 Skill untuk menyusun **Sintesa Hasil Pengawasan (SHP)** dari bahan pengawasan: LHP, matriks temuan,
 laporan evaluasi, atau data pendukung lain.
@@ -88,7 +88,7 @@ references/
   mesin-benang.md                   inventaris pointer, pembentukan benang, urutan, aturan tabel
   bukti-dan-keyakinan.md            tingkat keyakinan, konflik sumber, referensi online
   mutu-argumen.md                   tiga belas penyaring dan contoh kegagalan
-  pola-bahasa.md                    daftar pembersihan, pola tingkat bagian, uji pembaca
+  pola-bahasa.md                    pembersihan, pola tingkat bagian, pola rujukan dan arah, uji pembaca
 examples/
   bahan-contoh.md                   masukan contoh (karangan)
   shp-contoh.md                     keluaran dari masukan itu

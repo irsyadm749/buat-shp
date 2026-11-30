@@ -29,6 +29,24 @@ berbeda:
   karena satu sudah audit dan satu belum.
 - **Satuan dan skala.** Ton dan ribu ton, persen dan persen poin, Rp dan Rp triliun.
 - **Cakupan entitas.** Satu angka untuk seluruh perusahaan, satu angka untuk satu segmen.
+- **Instrumen dan tahun buku.** Dua angka dapat menunjuk objek yang sama tetapi dihasilkan alat ukur
+  berbeda, atau dilaporkan menurut tahun yang berbeda dari tahun pada judul dokumennya.
+
+Butir terakhir perlu diuraikan karena paling sering lolos. Nama instrumen bukan hiasan: ia menentukan
+apakah dua angka boleh berdiri dalam satu deret.
+
+Contoh pertama, instrumen tertukar. Satu deret skor tata kelola disusun dari skor ASEAN Corporate
+Governance Scorecard, padahal angka pertama pada deret itu sebenarnya milik instrumen lain yang dipakai
+pada periode yang sama. Kekeliruan itu bertahan lama karena kedua instrumen kebetulan menghasilkan
+angka yang berdekatan, sehingga deretnya tampak wajar.
+
+Contoh kedua, tahun buku bergeser. Laporan penilaian berjudul tahun X dapat menilai tahun buku X-1.
+Bila judul dipakai sebagai penanda tahun, seluruh deret bergeser satu tahun tanpa ada angka yang salah.
+
+Uji: untuk setiap deret angka lintas tahun, sebutkan **nama instrumen, penerbit, dan tahun buku yang
+dinilai**. Bila ketiganya tidak dapat disebut, deret itu belum boleh dipakai. Bila satu titik pada deret
+hanya tersedia pada kertas kerja dan dokumen asalnya tidak ada, tulis demikian pada catatan, jangan
+diamkan.
 
 Contoh nyata: pada satu SHP, pendapatan 2025 muncul sebagai Rp3,93 triliun pada tabel laba rugi
 dan Rp3,77 triliun pada narasi dampak. Keduanya dapat benar karena cakupannya berbeda, tetapi
@@ -109,6 +127,7 @@ Sediakan bentuk baku agar penulis tidak menghindarinya:
 - "Kedua sumber menunjukkan angka berbeda; selisih tersebut belum dapat dijelaskan."
 - "Aspek ini tidak dievaluasi karena berada di luar kewenangan objek yang diperiksa."
 - "Angka ini berasal dari laporan manajemen yang belum diaudit."
+- "Angka ini diambil dari kertas kerja karena dokumen sumbernya tidak tersedia dalam arsip."
 - "Indikasi ini perlu diuji lebih lanjut pada periode berikutnya."
 
 Kalimat seperti ini adalah isi, bukan hiasan. Jangan dipangkas saat penyuntingan bahasa.

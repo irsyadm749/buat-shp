@@ -77,7 +77,7 @@ melakukan sesuatu membuat rekomendasi mati sejak ditulis.
 Ringkasan tidak boleh menjadi tempat pertama kali sebuah fakta muncul. Periksa setiap kalimat
 di Ringkasan dan cari padanannya di bagian bernomor.
 
-## Empat pemeriksaan lintas bagian
+## Enam pemeriksaan lintas bagian
 
 **Rekonsiliasi angka.** Angka yang sama yang muncul di dua tempat harus sama, atau perbedaannya
 dijelaskan. Periksa pendapatan, realisasi, jumlah unit, dan persentase yang muncul lebih dari
@@ -93,6 +93,15 @@ Satu program yang disebut dengan dua nama membuat pembaca mengira ada dua progra
 **Sisa penyuntingan.** Baca ulang khusus untuk salah ketik, tahun yang salah, satuan yang
 tertukar, dan rujukan tabel yang tidak ada. Naskah sintesa yang baik dapat gugur hanya karena
 tahun ditulis 2016 padahal 2026.
+
+**Rujukan antarparagraf.** Baca setiap paragraf dengan menutup paragraf sebelumnya. Bila objek yang
+dibahas tidak dapat disebut, paragraf itu memutus konteks dan harus dibuka ulang dengan menyebut
+objeknya. Uji yang sama berlaku untuk setiap kalimat pertama paragraf, karena pembaca berpindah bagian
+dan di antaranya terselip tabel.
+
+**Asal angka.** Untuk setiap deret angka lintas tahun, sebutkan nama instrumen, penerbit, dan tahun
+buku yang dinilai. Bila dua angka dalam satu deret berasal dari instrumen berbeda, pisahkan deretnya
+atau jelaskan perbedaannya. Deret yang asalnya tidak dapat disebut belum boleh dipakai.
 
 ## Empat contoh kegagalan, dan perbaikannya
 
