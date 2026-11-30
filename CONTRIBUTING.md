@@ -1,15 +1,16 @@
 # Berkontribusi
 
-Skill ini berupa teks. Tidak ada kode yang dijalankan, sehingga hampir semua perbaikan bersifat
-menyunting berkas Markdown.
+Skill ini hampir seluruhnya berupa teks. Satu-satunya kode adalah `scripts/uji-pola.py`, dan itu pun
+hanya menghitung bentuk permukaan.
 
 ## Alur
 
 1. Ubah berkas yang perlu diubah.
-2. Naikkan `version:` pada frontmatter `SKILL.md`.
-3. Catat perubahan pada `CHANGELOG.md`, termasuk **apa yang diuji dan bagaimana hasilnya**. Bedanya
+2. Jalankan `python scripts/uji-pola.py` pada berkas di `examples/`. Keempat angka harus nol.
+3. Naikkan `version:` pada frontmatter `SKILL.md`.
+4. Catat perubahan pada `CHANGELOG.md`, termasuk **apa yang diuji dan bagaimana hasilnya**. Bedanya
    "ditambahkan" dan "diuji" penting bagi pembaca berikutnya.
-4. Commit dengan pesan yang menjelaskan alasan perubahan, bukan hanya isinya.
+5. Commit dengan pesan yang menjelaskan alasan perubahan, bukan hanya isinya.
 
 ## Aturan yang berlaku untuk kontribusi
 
@@ -19,10 +20,11 @@ Berkas ini adalah skill untuk agen. Agen menyerap bentuk dari contoh lebih cepat
 aturan. Karena itu **setiap contoh yang ditambahkan harus lolos seluruh aturan pada skill ini.**
 
 Sebelum mengusulkan contoh baru, jalankan pemeriksaan pada `references/pola-bahasa.md`, bagian
-"Audit contoh di dalam skill".
+"Audit contoh di dalam skill", dan jalankan `scripts/uji-pola.py` pada berkas contoh itu.
 
-Ini bukan kehati-hatian teoretis. Tiga kali contoh pada skill ini melanggar aturannya sendiri, dan
-ketiganya ditemukan pembaca, bukan penulisnya.
+Ini bukan kehati-hatian teoretis. Beberapa contoh pada skill ini pernah melanggar aturannya sendiri,
+dan semuanya ditemukan pembaca atau skrip, bukan penulisnya. Skrip itu dibuat justru karena contoh yang
+melanggar paling sering lolos dari pemeriksaan mata.
 
 ### Jangan menambah kerangka bab
 

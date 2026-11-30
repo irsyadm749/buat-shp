@@ -1,6 +1,6 @@
 # buat-shp
 
-**Versi 1.1.0.** Riwayat perubahan dan hasil uji ada pada [CHANGELOG](CHANGELOG.md).
+**Versi 1.1.1.** Riwayat perubahan dan hasil uji ada pada [CHANGELOG](CHANGELOG.md).
 
 Skill untuk menyusun **Sintesa Hasil Pengawasan (SHP)** dari bahan pengawasan: LHP, matriks temuan,
 laporan evaluasi, atau data pendukung lain.
@@ -92,6 +92,8 @@ references/
 examples/
   bahan-contoh.md                   masukan contoh (karangan)
   shp-contoh.md                     keluaran dari masukan itu
+scripts/
+  uji-pola.py                       pemeriksa mekanis pola 29, 30, dan 31
 ```
 
 ## Prinsip yang ditanam

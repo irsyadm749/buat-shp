@@ -1,0 +1,180 @@
+#!/usr/bin/env python3
+"""Pemeriksa mekanis pola bahasa pada naskah sintesa.
+
+Menghitung empat hal yang paling sering lolos pada naskah sintesa, dan yang paling
+mudah diperiksa dengan mesin:
+
+1. Paragraf yang dibuka kata tunjuk tanpa menyebut objeknya (pola 29).
+2. Sebutan umum yang menggantikan nama pihak, unit, atau dokumen (pola 30).
+3. "karena itu" yang arah sebab-akibatnya tidak terbaca (pola 31).
+4. "disebabkan karena" yang tidak baku; bentuk bakunya "disebabkan oleh".
+
+Ketergantungan: pustaka standar Python 3.8 atau lebih baru. Tidak ada paket luar.
+
+    python scripts/uji-pola.py naskah.md
+
+Keluaran berupa satu baris berisi empat angka. Skrip keluar dengan kode 1 bila ada
+temuan, sehingga dapat dipakai pada pemeriksaan otomatis sebelum naskah diserahkan.
+
+Pilihan:
+
+    --batas JUDUL      judul bagian yang menandai awal rekomendasi; teks sesudahnya
+                       tidak diperiksa karena kata preskriptif di sana sah.
+                       Bawaannya "## Rekomendasi Strategis".
+    --kecualikan REGEX pola tambahan yang dikecualikan, misalnya nama resmi yang
+                       memang memuat kata umum. Dapat diulang.
+
+Skrip ini memeriksa bentuk permukaan, bukan mutu argumen. Naskah yang bersih pada
+keempat angka ini belum tentu baik, tetapi naskah yang kotor pada salah satunya
+pasti perlu disunting. Penyaring mutu argumen dan uji pembaca tetap dijalankan
+secara manual.
+"""
+
+from __future__ import annotations
+
+import argparse
+import re
+import sys
+
+# Pola 29: kata tunjuk yang membuka paragraf. Daftar terbuka, dan setiap penulis
+# menambah bentuknya sendiri. Yang diperiksa adalah posisi, bukan katanya.
+PEMBUKA_TUNJUK = re.compile(
+    r"^(Itu|Hal ini|Hal itu|Hal tersebut|Keadaan|Kondisi itu|Ketiadaan|Kejadian|"
+    r"Angka itu|Nilai itu|Skor itu|Dana itu|Dokumen itu|Laporan itu|Prosedur itu|"
+    r"Revisi itu|Keduanya|Ketiganya|Seluruhnya|Semuanya|Terdapat )",
+    re.IGNORECASE,
+)
+
+# Pola 30: sebutan umum. Daftar ini sengaja pendek dan dapat ditambah pengguna.
+# Huruf besar dan kecil sama-sama diperiksa, karena sebutan umum juga muncul pada
+# awal kalimat. Nama resmi disaring terpisah oleh nama_resmi().
+SEBUTAN_UMUM = re.compile(
+    r"\b(perusahaan|asesor|unit pengawasan|pihak yang berwenang|lembaga itu)\b",
+    re.IGNORECASE,
+)
+
+# Singkatan bentuk usaha yang lazim mendahului nama badan, dipakai oleh nama_resmi().
+SINGKATAN_BADAN = {"pt", "cv", "ud", "pd", "firma", "koperasi", "yayasan"}
+
+# Pola 31 dan bentuk tidak baku yang sefamili.
+ARAH_SAMAR = re.compile(r"\bkarena itu\b", re.IGNORECASE)
+BENTUK_SALAH = re.compile(r"\bdisebabkan karena\b", re.IGNORECASE)
+
+# Baris yang tidak diperiksa: judul, tabel, garis pemisah, dan penanda tebal.
+BUKAN_PROSA = ("#", "|", "---", "**")
+
+
+def baca_badan(teks: str, batas: str) -> str:
+    """Membuang bagian rekomendasi, karena kata preskriptif di sana sah."""
+    if batas and batas in teks:
+        return teks[: teks.index(batas)]
+    return teks
+
+
+def nama_resmi(teks: str, mulai: int, akhir: int) -> bool:
+    """Menandai sebutan umum yang sebenarnya bagian nama resmi.
+
+    Nama resmi dikenali dari bentuknya, bukan dari daftarnya: kata yang diperiksa
+    berhuruf besar, dan didahului sekurangnya dua kata berhuruf besar lain dalam
+    rentang dekat. Aturan ini diperlukan karena banyak nama dokumen resmi berakhir
+    dengan kata umum, dan kata itu tidak dapat dihindari tanpa mengubah nama.
+    """
+    potongan = teks[max(0, mulai - 40):mulai]
+    kata = potongan.split()
+    if not kata:
+        return False
+    sebelum = kata[-1].strip("(),;:").lower()
+    if sebelum in SINGKATAN_BADAN:
+        return True  # bentuk usaha mendahului nama badan
+    if len(kata) > 1:
+        kata = kata[1:]  # kata pertama dapat berupa awal kalimat, bukan bagian nama
+    besar = sum(1 for k in kata if k[:1].isupper())
+    diperiksa = teks[mulai:akhir]
+    return diperiksa[:1].isupper() and besar >= 2
+
+
+def hitung_pembuka_tunjuk(teks: str) -> int:
+    jumlah = 0
+    awal_paragraf = True
+    for baris in teks.splitlines():
+        isi = baris.strip()
+        if not isi:
+            awal_paragraf = True
+            continue
+        if isi.startswith(BUKAN_PROSA):
+            awal_paragraf = False
+            continue
+        if awal_paragraf and PEMBUKA_TUNJUK.match(isi):
+            jumlah += 1
+        awal_paragraf = False
+    return jumlah
+
+
+def hitung_sebutan_umum(badan: str, kecuali: list[re.Pattern]) -> int:
+    jumlah = 0
+    for temuan in SEBUTAN_UMUM.finditer(badan):
+        if nama_resmi(badan, temuan.start(), temuan.end()):
+            continue
+        if any(p.search(temuan.group(0)) for p in kecuali):
+            continue
+        jumlah += 1
+    return jumlah
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(
+        description="Periksa pola 29, 30, dan 31 pada naskah sintesa."
+    )
+    parser.add_argument("naskah", help="berkas Markdown yang diperiksa")
+    parser.add_argument(
+        "--batas",
+        default="## Rekomendasi Strategis",
+        help="judul bagian yang menandai awal rekomendasi",
+    )
+    parser.add_argument(
+        "--kecualikan",
+        action="append",
+        default=[],
+        metavar="REGEX",
+        help="pola tambahan yang tidak dihitung; dapat diulang",
+    )
+    args = parser.parse_args()
+
+    try:
+        with open(args.naskah, encoding="utf-8") as berkas:
+            teks = berkas.read()
+    except OSError as galat:
+        print(f"gagal membaca {args.naskah}: {galat}", file=sys.stderr)
+        return 2
+
+    badan = baca_badan(teks, args.batas)
+    kecuali = []
+    for pola in args.kecualikan:
+        try:
+            kecuali.append(re.compile(pola))
+        except re.error as galat:
+            print(f"pola kecualian tidak sah {pola!r}: {galat}", file=sys.stderr)
+            return 2
+
+    pembuka = hitung_pembuka_tunjuk(teks)
+    umum = hitung_sebutan_umum(badan, kecuali)
+    arah = len(ARAH_SAMAR.findall(badan))
+    salah = len(BENTUK_SALAH.findall(badan))
+
+    print(
+        f"pola29={pembuka}  pola30={umum}  "
+        f"karena_itu={arah}  disebabkan_karena={salah}"
+    )
+
+    if pembuka or umum or arah or salah:
+        print(
+            "temuan: perbaiki sebelum menyerahkan. "
+            "Aturan tiap pola pada references/pola-bahasa.md.",
+            file=sys.stderr,
+        )
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

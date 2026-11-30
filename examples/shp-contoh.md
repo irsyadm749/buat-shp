@@ -73,7 +73,7 @@ dalam radius 500 meter satu sama lain, sementara 39 desa belum memiliki satu pun
 sampai akhir 2025. Dalam anggaran yang sama, sebagian desa menerima tambahan yang tidak dibutuhkan dan
 sebagian lain tidak terlayani sama sekali.
 
-Keadaan itu dapat dipisahkan dari persoalan pagu. Sebanyak 7 dari 12 kabupaten membangun daftar usulan
+Penumpukan alokasi tidak berasal dari besarnya pagu. Sebanyak 7 dari 12 kabupaten membangun daftar usulan
 hanya dari hasil musyawarah desa, sementara basis data sarana tersimpan pada dinas pekerjaan umum dan
 tidak dibuka ke proses perencanaan desa. Lima kabupaten lain merujuk basis data itu dan tidak
 menunjukkan penumpukan, dengan pagu dan jumlah desa yang sebanding. Perbedaan hasil alokasi itu

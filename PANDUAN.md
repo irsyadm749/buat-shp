@@ -88,6 +88,8 @@ references/
   bukti-dan-keyakinan.md          tingkat keyakinan, konflik sumber, referensi online
   mutu-argumen.md                 tiga belas penyaring dan contoh kegagalan
   pola-bahasa.md                  pembersihan, pola tingkat bagian, pola rujukan dan arah, uji pembaca
+scripts/
+  uji-pola.py                     pemeriksa mekanis pola 29, 30, dan 31
 ```
 
 ## Yang tidak dihasilkan

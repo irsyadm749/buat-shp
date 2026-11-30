@@ -7,7 +7,7 @@ description: |
   menulis Ringkasan Eksekutif dan Rekomendasi Strategis. Pakai saat pengguna menyebut
   SHP, sintesa hasil pengawasan, sintesis temuan, atau meminta banyak temuan
   pengawasan digabung menjadi satu naskah sintesa.
-version: 1.1.0
+version: 1.1.1
 ---
 
 # Menyusun Sintesa Hasil Pengawasan
@@ -278,3 +278,17 @@ daftar tertutup kata mubazir, contoh prosa, tiga jenis transisi, tabel penempata
 - [mutu argumen](references/mutu-argumen.md): tiga belas penyaring dan contoh kegagalan.
 - [pola bahasa](references/pola-bahasa.md): daftar pembersihan, pola tingkat bagian, pola rujukan
   dan arah sebab-akibat (nama pihak, penyambungan paragraf, bentuk sebab-akibat eksplisit), uji pembaca.
+
+## Skrip
+
+- `scripts/uji-pola.py`: pemeriksa mekanis pola 29, 30, dan 31. Pustaka standar Python 3.8 atau lebih
+  baru, tanpa paket luar.
+
+  ```bash
+  python scripts/uji-pola.py naskah.md
+  ```
+
+  Keluaran satu baris berisi empat angka, dan kode keluar 1 bila ada temuan. Opsi `--batas` mengubah
+  judul yang menandai awal rekomendasi, dan `--kecualikan REGEX` menambah pola yang tidak dihitung.
+  Skrip ini memeriksa bentuk permukaan, bukan mutu argumen; tiga belas penyaring dan uji pembaca tetap
+  dijalankan manual.

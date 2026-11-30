@@ -353,12 +353,12 @@ menggantikan objek yang baru disebut pada paragraf sebelumnya: "Ketiadaan itu", 
 "Penyebabnya terletak pada", "Kedua kelompok", "Dana itu", "Angka itu", "Kejadian serupa",
 "Terdapat satu perbaikan".
 
-> Memutus: ... tidak satu pun menyentuh risiko kecurangan.
+> Memutus: ... tidak satu pun menyebut pengendalian kecurangan.
 > Ketiadaan itu tidak berasal dari batas kosakata dokumen.
 >
-> Bersambung: ... tidak satu pun menyentuh risiko kecurangan.
-> Risiko kecurangan tidak tercantum dalam Pedoman dan Prosedur Sistem Manajemen Risiko bukan karena
-> kosakata kedua dokumen itu terbatas.
+> Bersambung: ... tidak satu pun menyebut pengendalian kecurangan.
+> Pengendalian kecurangan tidak tercantum dalam prosedur itu bukan karena kosakata dokumennya
+> terbatas.
 
 Uji: **tutup paragraf sebelumnya, lalu baca paragraf ini.** Bila pembaca tidak dapat menyebut apa yang
 dibahas, rujukan itu memutus konteks. Uji kedua: kalimat itu harus dapat dipindahkan ke bagian lain
@@ -377,22 +377,23 @@ naskahnya sendiri.
 
 > Umum: Menurut hasil penilaian asesor, peran itu belum tercantum.
 >
-> Bernama: Menurut rekomendasi Indonesian Institute for Corporate Directorship, peran peninjauan
-> struktur modal dan utang belum tercantum dalam Pedoman Dewan Komisaris WIKA.
+> Bernama: Menurut rekomendasi lembaga penilai tata kelola, peran peninjauan struktur modal dan utang
+> belum tercantum dalam pedoman dewan komisaris perusahaan itu.
 
 Aturan penamaan:
 
-- **Pihak.** Nama badan hukum pada penyebutan pertama beserta singkatannya, lalu singkatan itu.
-  "PT Wijaya Karya (Persero) Tbk (WIKA)", kemudian "WIKA".
-- **Unit.** Nama unit apa adanya, sesuai dokumen objek: "Divisi Risk Management & QHSE",
-  "Departemen Financial Audit", "Satuan Pengawasan Intern WIKA".
-- **Dokumen.** Nama dokumen beserta penerbitnya: "Pedoman Sistem Manajemen Risiko WIKA Rev.01-WM yang
-  diterbitkan Divisi Risk Management & QHSE".
+- **Pihak.** Nama badan hukum pada penyebutan pertama beserta singkatannya, lalu singkatan itu. Contoh
+  bentuknya: nama lengkap badan hukum diikuti singkatan dalam tanda kurung, dan sesudah itu cukup
+  singkatannya.
+- **Unit.** Nama unit apa adanya, sesuai dokumen objek: nama divisi, nama departemen, atau nama satuan
+  kerja sebagaimana tertulis pada dokumen yang diperiksa.
+- **Dokumen.** Nama dokumen beserta penerbitnya: nomor dokumen, judul, revisi, dan unit yang
+  menerbitkannya.
 - **Jabatan.** Jabatan yang benar-benar ada pada dokumen objek, bukan jabatan yang wajar menurut
   struktur umum. Jabatan yang dikarang membuat rekomendasi tidak dapat disampaikan.
 
-Pengecualian: nama resmi yang memang memuat kata umum ("Rencana Kerja dan Anggaran Perusahaan"),
-istilah teknis, dan kutipan peraturan.
+Pengecualian: nama resmi yang memang memuat kata umum (nama dokumen resmi yang berakhir dengan kata
+"Perusahaan", misalnya), istilah teknis, dan kutipan peraturan.
 
 Batas pola ini: penamaan tidak boleh menambah fakta. Bila nama pihak tidak ada di bahan, tulis
 "pihak yang tidak disebut dalam bahan", jangan diisi dengan nama yang paling mungkin.
@@ -462,6 +463,12 @@ panjangnya itu yang membuat arahnya terbaca.
 ## Pemeriksaan mekanis
 
 Sembilan hal ini di luar soal gaya, tetapi paling sering lolos dan paling mudah diperiksa.
+
+Tiga di antaranya, yaitu pola 29, pola 30, dan pola 31, dapat diperiksa dengan mesin memakai
+`scripts/uji-pola.py`. Skrip itu menghitung paragraf yang dibuka kata tunjuk, sebutan umum yang
+menggantikan nama pihak, "karena itu" yang arahnya tidak terbaca, dan bentuk "disebabkan karena".
+Skrip mengeluarkan kode keluar 1 bila ada temuan, sehingga dapat dipakai sebagai penjaga sebelum
+naskah diserahkan. Pemeriksaan butir 1 sampai 6 dan butir 7 sampai 9 tetap dijalankan manual.
 
 1. **Rekonsiliasi angka.** Angka yang muncul lebih dari sekali harus sama, atau selisihnya
    dijelaskan. Periksa juga konsistensi satuan dan jumlah digit.
@@ -538,7 +545,7 @@ Contoh mengalahkan larangan. Penulis yang mengikuti skill ini menyerap bentuk da
 cepat daripada dari daftar pola. Karena itu **setiap contoh di dalam skill wajib diaudit terhadap
 seluruh aturan pada berkas ini dan pada [prosa](prosa.md) sebelum dipakai.**
 
-Ini bukan kehati-hatian teoretis. Dua kali contoh pada skill ini melanggar aturannya sendiri: satu
+Ini bukan kehati-hatian teoretis. Contoh pada skill ini pernah melanggar aturannya sendiri: satu
 contoh memakai "bukan usianya, melainkan", dan satu contoh paragraf mekanisme dibuka dengan penanda
 panggung lalu menceritakan keadaan normal. Keduanya ditemukan pembaca, bukan penulisnya.
 

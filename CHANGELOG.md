@@ -1,5 +1,54 @@
 # Riwayat Versi
 
+## 1.1.1
+
+Skrip pemeriksa mekanis, dan perbaikan satu contoh yang melanggar aturan sendiri.
+
+### Skrip `scripts/uji-pola.py`
+
+Tiga pola pada versi 1.1.0 sebelumnya hanya dapat diperiksa dengan mata. Sekarang ketiganya dapat
+dihitung mesin:
+
+| Pola | Yang dihitung |
+|---|---|
+| 29 | paragraf yang dibuka kata tunjuk tanpa menyebut objeknya |
+| 30 | sebutan umum yang menggantikan nama pihak, unit, atau dokumen |
+| 31 | "karena itu" yang arahnya tidak terbaca, dan bentuk tidak baku "disebabkan karena" |
+
+Skrip memakai pustaka standar Python saja, mengeluarkan satu baris berisi empat angka, dan keluar
+dengan kode 1 bila ada temuan, sehingga dapat dipakai sebagai penjaga sebelum naskah diserahkan.
+
+Dua keputusan yang perlu dicatat:
+
+**Sebutan umum diperiksa tanpa membedakan huruf besar dan kecil.** Versi pertama skrip hanya mengenali
+huruf kecil, sehingga "Perusahaan" pada awal kalimat lolos. Setelah diperbaiki, jumlah temuan pada
+naskah uji kembali sesuai dengan hitungan manual.
+
+**Nama resmi disaring dari bentuknya, bukan dari daftarnya.** Kata umum yang menjadi bagian nama tidak
+dihitung. Pengenalannya memakai dua tanda: kata yang diperiksa berhuruf besar dan didahului sekurangnya
+dua kata berhuruf besar lain, atau didahului singkatan bentuk usaha seperti PT, CV, atau UD. Cara ini
+membuat skrip tetap berlaku pada dokumen apa pun tanpa memuat daftar nama yang harus diperbarui.
+
+### Contoh di dalam skill yang melanggar aturannya sendiri
+
+Skrip menemukan satu paragraf pada `examples/shp-contoh.md` yang dibuka dengan "Keadaan itu" — pola 29.
+Contoh itu diperbaiki, bukan aturannya yang dilonggarkan, sesuai aturan audit contoh pada
+[pola bahasa](references/pola-bahasa.md).
+
+Ini bukan kejadian pertama pada skill ini: contoh yang gagal tetapi dibiarkan akan mengajarkan
+pelanggaran kepada setiap pembaca berikutnya. Karena itu skrip ini juga dijalankan pada berkas
+`examples/` sebelum versi diterbitkan.
+
+### Sanitasi contoh
+
+Contoh pada pola 29 dan 30 sebelumnya memuat nama badan, nama lembaga penilai, dan nama unit kerja dari
+satu objek tertentu. Skill ini dipakai lintas objek, sehingga contoh yang menyebut satu objek membuat
+pembaca mengira bentuk itu hanya berlaku bagi objek tersebut, dan membawa nama pihak yang tidak
+berkepentingan ke dalam naskah lain.
+
+Contoh itu diganti bentuk umum: peran pihak, unit, dan dokumen dijelaskan sebagai aturan penamaan tanpa
+menyebut nama. Aturan penamaannya tidak berubah.
+
 ## 1.1.0
 
 Pola rujukan, aturan tabel lintas benang, dan verifikasi asal angka. Dirumuskan dari satu pekerjaan
