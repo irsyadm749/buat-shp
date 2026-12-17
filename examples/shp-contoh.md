@@ -7,7 +7,7 @@
 Antara 2021 dan 2025 pemerintah membangun 1.284 sarana air minum di 214 desa pada 12 kabupaten dengan
 biaya Rp1,339 triliun. Sarana itu sebagian besar berdiri. Yang tidak tercapai adalah layanan: pada
 akhir 2025 hanya 877 sarana atau 68,3% berfungsi penuh, dan rumah tangga yang terhubung serta menerima
-air mencapai 71,2%, sementara laporan pelaksanaan mencatat 87,4%.
+air mencapai 71,2%, sementara laporan pelaksanaan menyebut 87,4%.
 
 Selisih 16,2 poin persen itu tidak berasal dari kesalahan hitung. Definisi akses yang dipakai adalah
 rumah tangga yang bertempat tinggal dalam radius 500 meter dari sarana, tanpa syarat sarana beroperasi.
@@ -32,7 +32,7 @@ rata-rata Rp2,1 juta per bulan per sarana berhadapan dengan pendapatan iuran Rp0
 hanya 38,6% rumah tangga membayar secara rutin dan 58 desa belum memiliki peraturan desa tentang tarif.
 Selisih itu timbul karena tarif ditetapkan sekali pada awal pembangunan dan tidak pernah ditinjau,
 sedangkan komponen biayanya bergerak. Satu kabupaten yang menetapkan tarif Rp12.000 dengan peraturan
-desa di seluruh desa sampel mencatat pemungutan 71,3% dan defisit Rp0,4 juta per bulan, sehingga pada
+desa di seluruh desa sampel mencapai pemungutan 71,3% dan defisit Rp0,4 juta per bulan, sehingga pada
 tarif yang ditinjau selisihnya tertutup pada tingkat kemampuan bayar yang wajar.
 
 Mutu air belum terjamin pada sarana yang dinyatakan berfungsi. Dari 386 sarana yang diuji, 72 atau
@@ -92,7 +92,7 @@ apakah sarana yang sudah dibangun berada pada sumber air yang layak.
 ## 2. Cakupan layanan yang dilaporkan lebih tinggi daripada layanan yang berfungsi
 
 Angka cakupan dalam dokumen pelaksanaan mengukur kedekatan rumah tangga terhadap sarana, bukan
-penerimaan air. Pada 2025 laporan mencatat cakupan 87,4% rumah tangga di desa sasaran, sedangkan
+penerimaan air. Pada 2025 laporan menyebut cakupan 87,4% rumah tangga di desa sasaran, sedangkan
 verifikasi atas sampel yang sama menemukan 71,2% rumah tangga terhubung dan menerima air. Pada periode
 yang sama, dari 1.284 sarana, 877 atau 68,3% berfungsi penuh, 276 atau 21,5% berfungsi sebagian, dan
 131 atau 10,2% tidak berfungsi.
@@ -155,7 +155,7 @@ ditutup oleh kedisiplinan menagih. Desa tanpa peraturan desa tarif juga tidak me
 sehingga pemungutan bergantung sepenuhnya pada kesediaan pengurus, dan pada sarana yang tidak memiliki
 petugas tetap tidak ada yang menagih sama sekali.
 
-Satu kabupaten mencatat tingkat pemungutan tertinggi 71,3% dengan tarif Rp12.000 per bulan dan
+Satu kabupaten memiliki tingkat pemungutan tertinggi 71,3% dengan tarif Rp12.000 per bulan dan
 peraturan desa di seluruh desa sampel. Defisit operasional di sana Rp0,4 juta per bulan per sarana,
 jauh lebih kecil daripada rata-rata. Pada tarif yang ditinjau dan dasar hukum yang lengkap, selisih
 antara pendapatan dan biaya tertutup pada tingkat kemampuan bayar yang wajar, dan keduanya tindakan

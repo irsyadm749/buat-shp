@@ -7,7 +7,7 @@ description: |
   menulis Ringkasan Eksekutif dan Rekomendasi Strategis. Pakai saat pengguna menyebut
   SHP, sintesa hasil pengawasan, sintesis temuan, atau meminta banyak temuan
   pengawasan digabung menjadi satu naskah sintesa.
-version: 1.1.1
+version: 1.2.0
 ---
 
 # Menyusun Sintesa Hasil Pengawasan
@@ -217,9 +217,14 @@ ia dapat berarti "oleh sebab itu" maupun "karena hal itu". Tulis arahnya eksplis
 bentuknya dengan sifat kalimat: "menyebabkan" untuk akibat, "disebabkan oleh" untuk sebab,
 "menunjukkan bahwa" untuk simpulan. Jangan memakai "disebabkan karena". Aturannya pada pola 31.
 
-Pada lintasan kedua ini, periksa juga verba dengan [verba](references/verba.md). Tiga hal yang paling
-sering lolos: bentuk pasif pada subjek abstrak, pasangan afiks yang tidak sepadan, dan bentuk yang
-sah secara kaidah tetapi tidak lazim dipakai.
+**Periksa verba atribusi.** "Mencatat" dan "mencatatkan" dipakai untuk mengatribusikan angka dan Fase
+temuan kepada entitas objek, seolah entitas itu yang menilai dirinya sendiri. Tulis keadaan entitasnya
+langsung: "PAM Jaya mencatat parameter eskalasi pada Fase 1" menjadi "Parameter eskalasi PAM Jaya
+berada pada Fase 1". Aturannya pada pola 32.
+
+Pada lintasan kedua ini, periksa juga verba dengan [verba](references/verba.md). Empat hal yang paling
+sering lolos: bentuk pasif pada subjek abstrak, pasangan afiks yang tidak sepadan, bentuk yang
+sah secara kaidah tetapi tidak lazim dipakai, dan verba atribusi yang menggeser pelaku penilaian.
 
 Periksa juga apakah prosa terpotong, dengan ambang pada [prosa](references/prosa.md). Pemeriksaan ini
 wajib bila bahan berbentuk matriks temuan: pernyataan pendek satu klausa pada matriks menular ke
@@ -277,18 +282,19 @@ daftar tertutup kata mubazir, contoh prosa, tiga jenis transisi, tabel penempata
   konflik, data tambahan, referensi online, sitasi.
 - [mutu argumen](references/mutu-argumen.md): tiga belas penyaring dan contoh kegagalan.
 - [pola bahasa](references/pola-bahasa.md): daftar pembersihan, pola tingkat bagian, pola rujukan
-  dan arah sebab-akibat (nama pihak, penyambungan paragraf, bentuk sebab-akibat eksplisit), uji pembaca.
+  dan arah sebab-akibat (nama pihak, penyambungan paragraf, bentuk sebab-akibat eksplisit), verba
+  atribusi, uji pembaca.
 
 ## Skrip
 
-- `scripts/uji-pola.py`: pemeriksa mekanis pola 29, 30, dan 31. Pustaka standar Python 3.8 atau lebih
-  baru, tanpa paket luar.
+- `scripts/uji-pola.py`: pemeriksa mekanis pola 29, 30, 31, dan 32. Pustaka standar Python 3.8 atau
+  lebih baru, tanpa paket luar.
 
   ```bash
   python scripts/uji-pola.py naskah.md
   ```
 
-  Keluaran satu baris berisi empat angka, dan kode keluar 1 bila ada temuan. Opsi `--batas` mengubah
+  Keluaran satu baris berisi lima angka, dan kode keluar 1 bila ada temuan. Opsi `--batas` mengubah
   judul yang menandai awal rekomendasi, dan `--kecualikan REGEX` menambah pola yang tidak dihitung.
   Skrip ini memeriksa bentuk permukaan, bukan mutu argumen; tiga belas penyaring dan uji pembaca tetap
   dijalankan manual.

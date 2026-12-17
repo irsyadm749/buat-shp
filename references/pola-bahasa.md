@@ -346,7 +346,8 @@ meskipun membuat kalimat lebih pendek.
 
 Pola 29 dan 30 berbeda dari pola 22. Pola 22 melarang kewenangan yang dipinjam sebagai pengganti isi.
 Pola 29 dan 30 mewajibkan pihak dan objek yang sudah diketahui namanya tetap disebut namanya. Pola 31
-mewajibkan arah hubungan sebab-akibat dinyatakan, bukan diserahkan kepada tafsir pembaca.
+mewajibkan arah hubungan sebab-akibat dinyatakan, bukan diserahkan kepada tafsir pembaca. Pola 32
+melarang verba atribusi yang menggeser pelaku penilaian dari penilai kepada entitas objek.
 
 **29. Rujukan tidak langsung yang memutus konteks.** Paragraf dibuka dengan kata tunjuk yang
 menggantikan objek yang baru disebut pada paragraf sebelumnya: "Ketiadaan itu", "Hal tersebut",
@@ -448,6 +449,31 @@ Batas pola ini: penggantian menambah kata, dan itu disengaja. Satu kalimat yang 
 akibatnya secara terpisah lebih panjang daripada satu kalimat yang menyelipkan keduanya, dan
 panjangnya itu yang membuat arahnya terbaca.
 
+**32. Verba atribusi yang menggeser pelaku penilaian.** "Mencatat" dan "mencatatkan" dipakai untuk
+mengatribusikan angka dan Fase temuan kepada entitas objek, seolah entitas itu yang mencatat
+penilaiannya sendiri. Pada naskah pengawasan, penilai adalah BPKP, sedangkan
+entitas objek hanya dinilai. Verba itu juga tidak lazim dalam penulisan laporan resmi: bahan sumber
+memakai "memuat", "menunjukkan", "melaporkan", dan "tercatat", bukan "mencatat".
+
+> Bergeser: PAM Jaya mencatat parameter eskalasi pada Fase 1.
+>
+> Langsung: Parameter eskalasi PAM Jaya berada pada Fase 1.
+>
+> Bergeser: JAKPRO mencatat 15 pegawai bersertifikat.
+>
+> Langsung: JAKPRO memiliki 15 pegawai bersertifikat.
+
+Perlakuan: **tulis keadaan entitas secara langsung**, tanpa verba atribusi yang menggeser pelaku.
+Pelaku yang benar-benar melakukan sesuatu tetap boleh disebut: "JIEP mengirim peringatan dini ke surel
+Risk Officer" adalah tindakan entitas, bukan atribusi penilaian. Bila asal angka perlu disebut, sebut
+dokumennya (nama, nomor, tanggal) atau gunakan "menunjukkan" dengan subjek angkanya.
+
+Uji: **hapus verba atribusinya, lalu tanya apakah kalimat masih menyatakan fakta yang sama.** Bila ya,
+verba itu tidak menambah isi dan penggeseran pelakunya harus dibuang.
+
+Batas pola ini: "mencatat" sebagai tindakan nyata entitas (mencatat transaksi, mencatat aset) tetap
+sah. Yang dilarang adalah pemakaiannya sebagai pengganti pernyataan langsung tentang hasil penilaian.
+
 ## Yang tidak boleh disentuh
 
 - Angka, satuan, periode, penyebut, cakupan. Jangan dibulatkan atau disederhanakan.
@@ -464,9 +490,10 @@ panjangnya itu yang membuat arahnya terbaca.
 
 Sembilan hal ini di luar soal gaya, tetapi paling sering lolos dan paling mudah diperiksa.
 
-Tiga di antaranya, yaitu pola 29, pola 30, dan pola 31, dapat diperiksa dengan mesin memakai
+Empat di antaranya, yaitu pola 29, pola 30, pola 31, dan pola 32, dapat diperiksa dengan mesin memakai
 `scripts/uji-pola.py`. Skrip itu menghitung paragraf yang dibuka kata tunjuk, sebutan umum yang
-menggantikan nama pihak, "karena itu" yang arahnya tidak terbaca, dan bentuk "disebabkan karena".
+menggantikan nama pihak, "karena itu" yang arahnya tidak terbaca, bentuk "disebabkan karena", dan
+verba atribusi "mencatat".
 Skrip mengeluarkan kode keluar 1 bila ada temuan, sehingga dapat dipakai sebagai penjaga sebelum
 naskah diserahkan. Pemeriksaan butir 1 sampai 6 dan butir 7 sampai 9 tetap dijalankan manual.
 
@@ -538,6 +565,8 @@ naskah diserahkan. Pemeriksaan butir 1 sampai 6 dan butir 7 sampai 9 tetap dijal
     pembaca masih tahu apa yang menyebabkan apa. Bila tidak, tulis arahnya eksplisit: "menyebabkan"
     untuk akibat, "disebabkan oleh" untuk sebab, "menunjukkan bahwa" untuk simpulan.
 26. Apakah ada "disebabkan karena"? Ganti dengan "disebabkan oleh".
+27. Apakah ada verba atribusi yang menggeser pelaku penilaian (pola 32): "mencatat" atau
+    "mencatatkan" untuk temuan penilai? Tulis keadaan entitasnya langsung.
 
 ## Audit contoh di dalam skill
 

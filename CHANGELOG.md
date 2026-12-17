@@ -1,5 +1,61 @@
 # Riwayat Versi
 
+## 1.2.0
+
+Pola 32: verba atribusi yang menggeser pelaku penilaian, dan pembersihan verba "mencatat" dari contoh.
+
+### Temuan: penggunaan "mencatat" yang tidak lazim dan menggeser pelaku
+
+Satu naskah SHP nyata atas lima BUMD memakai "mencatat" lima kali dalam 2.525 kata (2,0 per 1.000
+kata), lebih tinggi daripada contoh skill sendiri (1,7 per 1.000 kata). Bentuknya selalu sama: entitas
+objek dijadikan subjek yang "mencatat" angka atau Fase hasil evaluasi.
+
+> Bergeser: PAM Jaya mencatat parameter eskalasi pada Fase 1.
+>
+> Langsung: Parameter eskalasi PAM Jaya berada pada Fase 1.
+
+Pelakunya bergeser dari penilai (BPKP) kepada objek yang dinilai, seolah entitas itu mencatat
+penilaiannya sendiri. Verba itu juga tidak lazim pada laporan resmi: kelima dokumen bahan hanya memuat
+"mencatat" dua kali, sedangkan "memuat" 141 kali, "melaporkan" 27 kali, dan "menunjukkan" 25 kali.
+
+### Penyebab yang ditelusuri
+
+Pola ini bukan dari bahan, melainkan dari contoh di dalam skill. `references/prosa.md` memuat kalimat
+contoh "Satu kabupaten menetapkan tarif Rp12.000 dan mencatat pemungutan 71,3%" dua kali, dan
+`examples/shp-contoh.md` memakai "mencatat" empat kali. Contoh mengalahkan larangan, dan contoh itu
+lolos dari audit contoh yang diwajibkan skill ini sendiri.
+
+### Pola baru
+
+**32. Verba atribusi yang menggeser pelaku penilaian.** "Mencatat", "mencatatkan", dan "memperlihatkan"
+tidak dipakai untuk mengatribusikan angka atau Fase temuan kepada entitas objek. Tulis keadaan
+entitasnya langsung. Yang tetap sah: "mencatat" sebagai tindakan nyata entitas (mencatat transaksi),
+dan "melaporkan" untuk tindakan pelaporan yang benar-benar dilakukan entitas.
+
+Aturannya ditambahkan pada `references/pola-bahasa.md` (pola 32), `references/verba.md` (bagian 10),
+dan `SKILL.md` (lintasan kedua dan daftar berkas rujukan).
+
+### Skrip `scripts/uji-pola.py`
+
+Sekarang menghitung lima angka; angka kelima adalah `pola32`, jumlah kemunculan "mencatat" dan
+"mencatatkan" pada prosa badan naskah. Baris tabel, judul, dan bagian rekomendasi tidak dihitung.
+Kode keluar tetap 1 bila ada temuan.
+
+### Perbaikan contoh
+
+Empat kemunculan "mencatat" pada `examples/shp-contoh.md` dan dua pada `references/prosa.md` diganti
+bentuk yang menyatakan keadaan atau hasil langsung ("menyebut", "mencapai", "memiliki", "memperoleh").
+`examples/bahan-contoh.md` dibiarkan karena itu bahan mentah yang meniru dokumen sumber, bukan contoh
+prosa SHP.
+
+### Pengujian
+
+- `uji-pola.py` pada `examples/shp-contoh.md` dan `examples/bahan-contoh.md`: kelima angka nol, kode
+  keluar 0.
+- `uji-pola.py` pada naskah SHP sumber: `pola32=0` setelah lima kemunculan diperbaiki.
+- Uji positif: kalimat "PAM Jaya mencatat parameter eskalasi pada Fase 1. JAKPRO mencatatkan 15
+  pegawai." menghasilkan `pola32=2` dan kode keluar 1.
+
 ## 1.1.1
 
 Skrip pemeriksa mekanis, dan perbaikan satu contoh yang melanggar aturan sendiri.

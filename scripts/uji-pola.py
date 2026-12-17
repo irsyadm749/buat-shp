@@ -13,7 +13,7 @@ Ketergantungan: pustaka standar Python 3.8 atau lebih baru. Tidak ada paket luar
 
     python scripts/uji-pola.py naskah.md
 
-Keluaran berupa satu baris berisi empat angka. Skrip keluar dengan kode 1 bila ada
+Keluaran berupa satu baris berisi lima angka. Skrip keluar dengan kode 1 bila ada
 temuan, sehingga dapat dipakai pada pemeriksaan otomatis sebelum naskah diserahkan.
 
 Pilihan:
@@ -59,6 +59,9 @@ SINGKATAN_BADAN = {"pt", "cv", "ud", "pd", "firma", "koperasi", "yayasan"}
 # Pola 31 dan bentuk tidak baku yang sefamili.
 ARAH_SAMAR = re.compile(r"\bkarena itu\b", re.IGNORECASE)
 BENTUK_SALAH = re.compile(r"\bdisebabkan karena\b", re.IGNORECASE)
+
+# Pola 32: verba atribusi yang menggeser pelaku penilaian.
+ATRIBUSI_GESER = re.compile(r"(?<![A-Za-z])(mencatat|mencatatkan)(?![A-Za-z])", re.IGNORECASE)
 
 # Baris yang tidak diperiksa: judul, tabel, garis pemisah, dan penanda tebal.
 BUKAN_PROSA = ("#", "|", "---", "**")
@@ -110,6 +113,17 @@ def hitung_pembuka_tunjuk(teks: str) -> int:
     return jumlah
 
 
+def hitung_atribusi(badan: str) -> int:
+    """Menghitung verba atribusi yang menggeser pelaku penilaian pada prosa."""
+    jumlah = 0
+    for baris in badan.splitlines():
+        isi = baris.strip()
+        if not isi or isi.startswith(BUKAN_PROSA):
+            continue
+        jumlah += len(ATRIBUSI_GESER.findall(isi))
+    return jumlah
+
+
 def hitung_sebutan_umum(badan: str, kecuali: list[re.Pattern]) -> int:
     jumlah = 0
     for temuan in SEBUTAN_UMUM.finditer(badan):
@@ -123,7 +137,7 @@ def hitung_sebutan_umum(badan: str, kecuali: list[re.Pattern]) -> int:
 
 def main() -> int:
     parser = argparse.ArgumentParser(
-        description="Periksa pola 29, 30, dan 31 pada naskah sintesa."
+        description="Periksa pola 29, 30, 31, dan 32 pada naskah sintesa."
     )
     parser.add_argument("naskah", help="berkas Markdown yang diperiksa")
     parser.add_argument(
@@ -160,13 +174,15 @@ def main() -> int:
     umum = hitung_sebutan_umum(badan, kecuali)
     arah = len(ARAH_SAMAR.findall(badan))
     salah = len(BENTUK_SALAH.findall(badan))
+    atribusi = hitung_atribusi(badan)
 
     print(
         f"pola29={pembuka}  pola30={umum}  "
-        f"karena_itu={arah}  disebabkan_karena={salah}"
+        f"karena_itu={arah}  disebabkan_karena={salah}  "
+        f"pola32={atribusi}"
     )
 
-    if pembuka or umum or arah or salah:
+    if pembuka or umum or arah or salah or atribusi:
         print(
             "temuan: perbaiki sebelum menyerahkan. "
             "Aturan tiap pola pada references/pola-bahasa.md.",

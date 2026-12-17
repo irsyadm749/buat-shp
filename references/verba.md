@@ -176,7 +176,28 @@ pernah muncul pada naskah sejenis juga keliru. Periksa kelazimannya sebelum meng
 Bila bentuk pasif atau bentuk ber- yang dibutuhkan tidak ditemukan di kamus, kemungkinan besar bentuk
 itu tidak sah. Periksa lebih dahulu, dan bila ragu, ubah konstruksinya.
 
-## 10. Yang tidak boleh diubah
+## 10. Verba atribusi yang menggeser pelaku penilaian
+
+Naskah pengawasan menilai entitas objek, bukan entitas yang menilai dirinya sendiri. Verba "mencatat"
+dan "mencatatkan" sering dipakai untuk menghubungkan entitas dengan angka atau Fase hasil evaluasi,
+sehingga seolah entitas itu yang mencatat penilaiannya. Pelakunya bergeser dari penilai kepada objek.
+
+| Bergeser | Langsung |
+|---|---|
+| PAM Jaya **mencatat** parameter eskalasi pada Fase 1 | Parameter eskalasi PAM Jaya **berada pada** Fase 1 |
+| JAKPRO **mencatat** 15 pegawai bersertifikat | JAKPRO **memiliki** 15 pegawai bersertifikat |
+| JIEP **mencatat** seluruh komisaris bersertifikat | Seluruh komisaris JIEP **bersertifikat** |
+
+Verba itu juga tidak lazim pada laporan resmi. Bahan sumber memakai "memuat", "menunjukkan",
+"melaporkan", dan "tercatat". Bila asal angka perlu disebut, sebut dokumennya, atau pakai "menunjukkan"
+dengan subjek angkanya.
+
+Yang tetap sah: "mencatat" sebagai tindakan nyata entitas (mencatat transaksi, mencatat aset), dan
+"melaporkan" untuk tindakan pelaporan yang benar-benar dilakukan entitas, misalnya mengirim laporan
+ke surel atau melaporkan top risk setiap bulan. Aturannya pada pola 32 di
+[pola bahasa](pola-bahasa.md).
+
+## 11. Yang tidak boleh diubah
 
 Nama lembaga, jabatan, dan istilah resmi yang sudah ditetapkan peraturan tidak diperbaiki meski tampak
 tidak lazim. Periksa status kebakuannya sebelum mengubah, dan bila ragu, biarkan.

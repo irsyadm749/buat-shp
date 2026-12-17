@@ -364,7 +364,7 @@ mengulang hal yang sudah diketahui setiap pembaca. Keduanya dapat dihapus tanpa 
 
 ### Penutup yang menambah, bukan mengulang
 
-> Satu kabupaten menetapkan tarif Rp12.000 dan mencatat pemungutan 71,3%, dengan defisit Rp0,4 juta
+> Satu kabupaten menetapkan tarif Rp12.000 dan memperoleh pemungutan 71,3%, dengan defisit Rp0,4 juta
 > per bulan per sarana. Pada tingkat kemampuan bayar yang wajar, selisih itu tertutup. Yang tidak
 > tersedia di desa lain adalah tarif yang ditinjau dan dasar hukum memungutnya, dan keduanya tindakan
 > yang berada pada kewenangan pemerintah desa bersama kabupaten.
@@ -425,7 +425,7 @@ Bentuk yang dihindari:
 
 Bentuk yang dituju:
 
-> Satu kabupaten menetapkan tarif Rp12.000 dan mencatat pemungutan 71,3%, dengan defisit Rp0,4 juta
+> Satu kabupaten menetapkan tarif Rp12.000 dan memperoleh pemungutan 71,3%, dengan defisit Rp0,4 juta
 > per bulan per sarana. Pada tingkat kemampuan bayar yang wajar, selisih itu tertutup. Yang tidak
 > tersedia adalah tarif yang ditinjau dan dasar hukum memungutnya.
 
