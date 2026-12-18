@@ -1,5 +1,71 @@
 # Riwayat Versi
 
+## 1.3.0
+
+Lapisan humanizer-id menggantikan rujukan humanizer berbahasa Inggris, dengan penyelesaian
+pertentangan kaidah terhadap aturan SHP.
+
+### Apa yang berubah
+
+Skill ini sebelumnya hanya menyebut humanizer dalam CHANGELOG dan satu kalimat di
+`references/pola-bahasa.md` (pola 16). Tidak ada implementasi humanizer yang tertanam sebagai berkas.
+Sekarang lapisan penyuntingan prosa diambil dari skill `humanizer-id` versi 1.0.0 (MIT,
+adapted_from humanizer 4.0.0) yang ada di mesin, dan disalin ke `references/humanizer-id/`:
+
+| Berkas | Isi |
+|---|---|
+| `humanizer-id.md` | pola tulisan AI §1–§32, urutan prioritas, cara bekerja |
+| `pola-ai.md` | katalog P-01 sampai P-40 dengan pasangan sebelum/sesudah |
+| `kaidah-eyd.md` | EYD V dan KBBI (§27–§32) |
+| `kamus-frasa.md` | frasa klise dan penggantinya |
+
+Salinan hanya diubah pada jalur rujukan dan catatan urutan prioritas. Isi kaidahnya tidak diubah.
+
+### Penyelesaian pertentangan kaidah
+
+`humanizer-id` bekerja dengan menurunkan formalitas, sedangkan SHP menuntut register analitis formal,
+penanda keyakinan, dan bentuk baku. Sebelas titik pertentangan dipetakan pada tabel baru di
+`references/pola-bahasa.md` bagian "Lapisan humanizer-id dan aturan yang berlaku". Urutan yang
+mengikat:
+
+1. aturan isi dan bentuk baku SHP lebih dahulu;
+2. sampel tulisan penulis, bila ada;
+3. kaidah EYD V dan KBBI;
+4. gerbang register formal analitis;
+5. pola humanizer-id §1–§32.
+
+Pertentangan yang diselesaikan antara lain: P-26 menyarankan "punya" untuk "memiliki" (pada SHP
+register formal menang), P-28 mengatur kapital judul (empat unsur baku tidak diubah), §9 dan §23
+melarang kualifikasi serta pernyataan batas pengetahuan (pada SHP batas evaluasi dan penanda
+keyakinan adalah isi, dipertahankan), §11 soal pasif (verba.md lebih ketat: pasif tanpa pelaku
+diperbaiki), P-23 soal "yang menunjukkan bahwa" (pola 24 dan 31 membedakan ekor tempelan dari
+simpulan berbasis angka), P-39 soal "pada tingkat" (kamus frasa sendiri melarang penukaran mekanis,
+pemakaian harfiah seperti "pada tingkat sarana" dipertahankan).
+
+### Perubahan pada berkas lain
+
+- `SKILL.md`: versi 1.3.0; langkah lintasan kedua menyebut lapisan humanizer-id dan urutan
+  prioritasnya; daftar berkas rujukan ditambah.
+- `references/pola-bahasa.md`: bagian "Lapisan humanizer-id dan aturan yang berlaku"; pola 14
+  menaut ke `humanizer-id.md` §8; satu sebutan "humanizer" diganti "humanizer-id".
+- `examples/shp-contoh.md`: dua pelanggaran humanizer-id diperbaiki — keterangan "yang menunjukkan
+  bahwa" dipecah menjadi kalimat sendiri, dan "memfasilitasi" diganti "menetapkan".
+- `examples/bahan-contoh.md`: lima kemunculan "mencatat" (pola 32) dibersihkan. Pada 1.2.0 berkas
+  ini sengaja dibiarkan; CONTRIBUTING mewajibkan `uji-pola.py` nol pada seluruh berkas `examples/`,
+  jadi kewajiban itu dipenuhi sekarang.
+- `README.md` dan `PANDUAN.md`: daftar isi repo dan versi diperbarui.
+
+### Pengujian
+
+- `scripts/uji-pola.py` pada `examples/shp-contoh.md`: kelima angka nol, kode keluar 0.
+- Audit contoh terhadap katalog P-01 sampai P-40: dua temuan (P-23, P-20), keduanya diperbaiki.
+  Sisa kemunculan "pada tingkat" adalah pemakaian harfiah yang dikecualikan pada tabel pertentangan,
+  dan huruf tebal pada Rekomendasi adalah penanda aktor, bukan hiasan (pola 8).
+- `scripts/uji-pola.py` pada `examples/bahan-contoh.md`: kelima angka nol setelah pembersihan.
+- Audit contoh terhadap kaidah EYD: tidak ada temuan setelah perbaikan.
+- Salinan humanizer-id diperiksa ulang: tidak ada rujukan `SKILL.md` yang tertinggal; seluruh jalur
+  menunjuk berkas di folder yang sama atau ke `../pola-bahasa.md`.
+
 ## 1.2.0
 
 Pola 32: verba atribusi yang menggeser pelaku penilaian, dan pembersihan verba "mencatat" dari contoh.

@@ -38,8 +38,8 @@ tarif yang ditinjau selisihnya tertutup pada tingkat kemampuan bayar yang wajar.
 Mutu air belum terjamin pada sarana yang dinyatakan berfungsi. Dari 386 sarana yang diuji, 72 atau
 18,7% tidak memenuhi baku mutu mikrobiologi. Pengujian dan perawatan berhenti pada titik yang sama,
 yaitu serah terima pekerjaan, sehingga penurunan mutu tidak terdeteksi. Tidak ditemukan pola dengan
-umur sarana; sarana yang dibangun 2024 juga termasuk yang gagal, yang menunjukkan bahwa kesegaran
-konstruksi tidak menggantikan perawatan berulang.
+umur sarana; sarana yang dibangun 2024 juga termasuk yang gagal. Kesegaran konstruksi tidak
+menggantikan perawatan berulang.
 
 Alokasi sarana juga belum mengikuti kebutuhan. Sebanyak 84 desa memiliki dua sarana atau lebih dalam
 radius 500 meter satu sama lain, sementara 39 desa belum memiliki sarana yang berfungsi sampai akhir
@@ -245,7 +245,7 @@ Terhadap permasalahan tersebut, kami merekomendasikan:
    dan menyampaikan daftar sarana yang telah diserahkan.
 2. membentuk forum koordinasi perangkat daerah pekerjaan umum dan dinas kesehatan di kabupaten yang
    belum memilikinya.
-3. memfasilitasi penetapan peraturan desa tentang tarif air minum di 58 desa yang belum memiliki, dengan
+3. menetapkan peraturan desa tentang tarif air minum di 58 desa yang belum memiliki, dengan
    tarif yang memperhitungkan biaya operasional sarana di desa tersebut.
 4. menyusun daftar usulan pembangunan sarana baru berdasarkan basis data sarana existing dan hasil
    verifikasi teknis, di samping hasil musyawarah desa.

@@ -87,9 +87,12 @@ references/
   mesin-benang.md                 inventaris pointer, pembentukan benang, urutan, aturan tabel
   bukti-dan-keyakinan.md          tingkat keyakinan, konflik sumber, referensi online
   mutu-argumen.md                 tiga belas penyaring dan contoh kegagalan
-  pola-bahasa.md                  pembersihan, pola tingkat bagian, pola rujukan dan arah, uji pembaca
+  pola-bahasa.md                  pembersihan, pola tingkat bagian, pola rujukan dan arah, lapisan
+                                  humanizer-id, uji pembaca
+  humanizer-id/                   lapisan penyuntingan prosa bahasa Indonesia (humanizer-id 1.0.0):
+                                  humanizer-id.md, pola-ai.md, kaidah-eyd.md, kamus-frasa.md
 scripts/
-  uji-pola.py                     pemeriksa mekanis pola 29, 30, dan 31
+  uji-pola.py                     pemeriksa mekanis pola 29, 30, 31, dan 32
 ```
 
 ## Yang tidak dihasilkan

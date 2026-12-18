@@ -7,6 +7,45 @@ terdengar luwes.
 Baca gerbang register pada [prosa](prosa.md) lebih dahulu. Prosa analitis formal memang padat dan
 beranak kalimat; kepadatan itu disengaja dan dipertahankan.
 
+## Lapisan humanizer-id dan aturan yang berlaku
+
+Mulai versi 1.3.0, pola tulisan AI berbahasa Indonesia diambil dari skill `humanizer-id` (folder
+`humanizer-id/` di samping berkas ini), menggantikan rujukan humanizer berbahasa Inggris. Salinan
+penuh ada di folder itu: `humanizer-id.md`, `pola-ai.md` (P-01 sampai P-40), `kaidah-eyd.md`, dan
+`kamus-frasa.md`. Isi kaidahnya tidak diubah; hanya jalur rujukannya yang disesuaikan.
+
+Lapisan ini diterapkan pada lintasan kedua, sesudah pola 1 sampai 32. Keduanya bekerja pada tingkat
+berbeda: pola 1–32 mengatur bentuk khas naskah pengawasan (rincian, arah sebab-akibat, nama pihak,
+penilaian berkriteria), sedangkan humanizer-id mengatur ciri prosa mesin yang umum (kontras hiasan,
+penutup berulang, triad, ejaan).
+
+### Urutan prioritas
+
+1. **Aturan isi dan bentuk baku SHP di `SKILL.md` mengikat lebih dahulu.** Angka, penyebut, nama,
+   batas, AREL, dan empat unsur baku tidak boleh diubah oleh lapisan humanizer-id.
+2. **Sampel tulisan penulis, bila pengguna memberikannya, menang atas pola gaya humanizer.**
+3. **Kaidah EYD V dan KBBI pada `kaidah-eyd.md` (§27–§32) mengikat** untuk ejaan dan bentuk kata.
+4. **Gerbang register formal analitis (`prosa.md`) mengalahkan pola humanizer-id yang menurunkan
+   formalitas.** Contoh: P-26 menyarankan "punya" untuk "memiliki"; pada SHP "punya" tidak dipakai.
+5. **Pola humanizer-id §1–§26 dan pola bahasa 1–32 berlaku bersama.** Bila keduanya berbeda, pakai
+   aturan yang lebih ketat; penyelesaian tiap titik ada pada tabel berikut.
+
+### Penyelesaian pertentangan
+
+| Titik | Aturan humanizer-id | Aturan SHP | Yang berlaku |
+|---|---|---|---|
+| Kontras "bukan X, melainkan Y" | §1 mengizinkan bila separuh negatif mengoreksi keyakinan pembaca | Pola 17 mewajibkan penyingkiran alternatif ditunjukkan bukti | SHP lebih ketat: bukti penyingkiran wajib ada di dekatnya |
+| "yang menunjukkan bahwa" | P-23 melarang keterangan dangkal | Pola 24 membedakan ekor tempelan dari simpulan; pola 31 mengizinkan bila subjeknya angka | Ekor tempelan dilarang; "angka menunjukkan bahwa ..." yang terbukti tetap sah |
+| Kalimat pasif di- | §11: "jangan diburu" | `verba.md` §4: pasif tanpa pelaku yang jelas diperbaiki | Pasif dengan pelaku jelas sah; yang menyembunyikan pelaku diperbaiki |
+| "memiliki", "adalah", "terdapat" | P-26 menyarankan "punya", "ialah", "ada" | Register formal analitis memakai "memiliki" dan "adalah" | Register SHP menang; hanya tumpukan "merupakan" yang dibersihkan (pola 9) |
+| Judul | P-28: kapital hanya kata pertama | Empat unsur baku memakai kapital tetap | "SINTESA HASIL PENGAWASAN (SHP)", "Ringkasan Eksekutif", "Rekomendasi Strategis" tidak diubah; judul benang mengikuti EYD |
+| Tanda pisah | §8 melarang em dash dan en dash | Pola 14 sama | Tidak ada pertentangan; rentang tanggal tetap menurut EYD |
+| Batas dan kualifikasi | §9 melarang kualifikasi bertumpuk; §23 melarang "sejauh pengetahuan saya" | Batas evaluasi dan penanda keyakinan adalah isi | Penanda keyakinan dan batas evaluasi SHP dipertahankan; yang dilarang hanya basa-basi tanpa isi |
+| "pada tingkat" | P-39 mencantumkan sebagai kalke | Dipakai harfiah ("pada tingkat sarana") | Jangan diganti mekanis; kamus frasa sendiri melarang penukaran mekanis |
+| Huruf tebal | P-27: buang tebal hiasan | Pola 8: larang label tebal di awal paragraf | Sama. Tebal pengelompokan aktor pada Rekomendasi Strategis adalah penanda struktur, bukan hiasan |
+| Istilah asing | §27: istilah asing dimiringkan | Pola 13: istilah teknis lazim tidak diterjemahkan | Istilah teknis yang lazim pada bahan ditulis apa adanya; istilah asing yang belum lazim dimiringkan sekali |
+| "pembaca yang salah" | §26 mengatur balasan chat | Badan SHP berdiri sendiri | §26 tidak berlaku pada badan naskah |
+
 ## Yang dimaksud bahasa analitis
 
 Enam ciri ini dapat diperiksa, bukan soal selera.
@@ -114,7 +153,8 @@ isinya memang sejajar.
 tengah kalimat Indonesia tanpa alasan perlu diganti.
 
 **14. Tanda pisah panjang.** Jarang dipakai pada naskah Indonesia formal. Bila muncul, ganti
-dengan koma, titik dua, atau titik.
+dengan koma, titik dua, atau titik. Aturan yang sama ada pada `humanizer-id.md` §8; larangan ini
+kalah oleh sampel tulisan penulis dan tidak menyentuh tanda pisah rentang.
 
 ## Pola tingkat bagian: penyebab utama rasa mekanis
 
@@ -127,7 +167,7 @@ unsur sama, dan ditutup dengan cara sama. Uji dengan membaca hanya kalimat perta
 lalu hanya kalimat terakhir setiap bagian. Bila berpola, ubah.
 
 **16. Penutup yang mengulang setelah setiap bagian.** Ini pola paling kuat menurut pengalaman
-humanizer, dan paling sering muncul pada naskah pengawasan. Bentuknya bermacam: "Dari data dan
+humanizer-id, dan paling sering muncul pada naskah pengawasan. Bentuknya bermacam: "Dari data dan
 informasi di atas dapat disimpulkan bahwa...", "Dengan demikian, ...", atau kalimat yang
 mengulang klaim pembuka dengan kata lain. Satu kali boleh. Setelah setiap bagian, itu hiasan.
 

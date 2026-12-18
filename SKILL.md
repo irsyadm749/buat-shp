@@ -7,7 +7,7 @@ description: |
   menulis Ringkasan Eksekutif dan Rekomendasi Strategis. Pakai saat pengguna menyebut
   SHP, sintesa hasil pengawasan, sintesis temuan, atau meminta banyak temuan
   pengawasan digabung menjadi satu naskah sintesa.
-version: 1.2.0
+version: 1.3.0
 ---
 
 # Menyusun Sintesa Hasil Pengawasan
@@ -207,6 +207,13 @@ kalimat, lalu ulangi pada tingkat bagian: baca hanya kalimat pertama setiap bena
 lalu hanya kalimat terakhirnya. Rasa mekanis hampir selalu berasal dari lintasan kedua ini, bukan
 dari pilihan kata.
 
+Sesudah pola 1 sampai 32, jalankan lapisan [humanizer-id](references/humanizer-id/humanizer-id.md):
+katalog pola tulisan AI bahasa Indonesia P-01 sampai P-40, kaidah EYD V dan KBBI, serta kamus frasa.
+Urutan prioritasnya mengikat: aturan isi dan bentuk baku SHP lebih dahulu, lalu kaidah EYD dan KBBI,
+lalu gerbang register formal analitis, baru pola humanizer-id. Titik pertentangan keduanya, misalnya
+"punya" untuk "memiliki" atau kapital judul, diselesaikan pada tabel
+"Lapisan humanizer-id dan aturan yang berlaku" di [pola bahasa](references/pola-bahasa.md).
+
 **Periksa juga rujukan antarparagraf.** Baca setiap paragraf dengan menutup paragraf sebelumnya, lalu
 tanyakan apakah pembaca dapat menyebut apa yang dibahas. Paragraf yang dibuka dengan "Ketiadaan itu",
 "Hal tersebut", "Penyebabnya", atau "Kedua kelompok" memutus konteks meskipun kalimatnya benar, dan
@@ -283,7 +290,10 @@ daftar tertutup kata mubazir, contoh prosa, tiga jenis transisi, tabel penempata
 - [mutu argumen](references/mutu-argumen.md): tiga belas penyaring dan contoh kegagalan.
 - [pola bahasa](references/pola-bahasa.md): daftar pembersihan, pola tingkat bagian, pola rujukan
   dan arah sebab-akibat (nama pihak, penyambungan paragraf, bentuk sebab-akibat eksplisit), verba
-  atribusi, uji pembaca.
+  atribusi, lapisan humanizer-id beserta penyelesaian pertentangan, uji pembaca.
+- [humanizer-id](references/humanizer-id/humanizer-id.md): lapisan penyuntingan prosa bahasa
+  Indonesia: pola tulisan AI P-01 sampai P-40 (`pola-ai.md`), kaidah EYD V dan KBBI
+  (`kaidah-eyd.md`), kamus frasa klise (`kamus-frasa.md`).
 
 ## Skrip
 

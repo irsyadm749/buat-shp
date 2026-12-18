@@ -21,7 +21,7 @@ Jumlah penduduk terlayani menurut laporan pelaksanaan: 187.412 rumah tangga pada
 ## B. Matriks temuan
 
 **T-01. Cakupan layanan dilaporkan dengan definisi yang tidak memuat syarat sarana beroperasi.**
-Laporan pelaksanaan 2025 mencatat cakupan 87,4% rumah tangga di desa sasaran. Verifikasi lapangan
+Laporan pelaksanaan 2025 menyebut cakupan 87,4% rumah tangga di desa sasaran. Verifikasi lapangan
 atas sampel yang sama menemukan 71,2% rumah tangga terhubung dan menerima air. Definisi "akses"
 yang dipakai adalah rumah tangga yang bertempat tinggal dalam radius 500 meter dari sarana, tanpa
 syarat sarana berfungsi. Definisi ini tidak pernah diperbarui sejak 2021.
@@ -83,12 +83,12 @@ kesehatan. 9 dari 12 kabupaten tidak memiliki forum yang mempertemukan keduanya.
 **K-01. Kabupaten Sumba Barat Daya.** Cakupan tertinggi 94,2%, fungsionalitas terendah 41,2%.
 Tiga dari lima sarana yang dibangun 2023 tidak berfungsi pada saat evaluasi.
 
-**K-02. Biaya per sambungan versus fungsionalitas.** Kabupaten Kepulauan Aru mencatat biaya
-tertinggi Rp4,8 juta per sambungan dengan fungsionalitas 44,3%. Kabupaten Sleman mencatat biaya
+**K-02. Biaya per sambungan versus fungsionalitas.** Kabupaten Kepulauan Aru memiliki biaya
+tertinggi Rp4,8 juta per sambungan dengan fungsionalitas 44,3%. Kabupaten Sleman memiliki biaya
 terendah Rp2,1 juta per sambungan dengan fungsionalitas 86,7%. Biaya pembangunan yang lebih tinggi
 tidak berkaitan dengan sarana yang lebih bertahan.
 
-**K-03. Kabupaten dengan pemungutan tertinggi.** Satu kabupaten mencatat tingkat pemungutan 71,3%
+**K-03. Kabupaten dengan pemungutan tertinggi.** Satu kabupaten memiliki tingkat pemungutan 71,3%
 dengan tarif Rp12.000 per bulan dan peraturan desa di seluruh desa sampel. Defisit operasional di
 sana Rp0,4 juta per bulan per sarana, jauh lebih kecil daripada rata-rata.
 
