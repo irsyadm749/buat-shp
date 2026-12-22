@@ -8,7 +8,9 @@ Yang ada adalah prosedur.
 Pointer adalah satu pernyataan yang menunjuk sesuatu, dicatat bersama sumber dan cakupannya.
 Satu laporan 40 halaman biasanya menghasilkan 60 sampai 150 pointer.
 
-Catat setiap pointer dengan empat hal: isi, sumber, periode, penyebut.
+Catat setiap pointer dengan empat hal: isi, sumber, periode, penyebut. Sumber dicatat untuk jejak
+kerja penyusun; nama, nomor, judul, dan nama berkas dokumen bahan tidak ditulis dalam naskah
+(lihat SKILL.md aturan isi 8 dan pola 33).
 
 Jenis pointer dipakai untuk sortir, bukan untuk melengkapi daftar. Kalau satu jenis tidak ada
 di bahan, biarkan kosong.

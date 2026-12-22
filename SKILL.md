@@ -7,7 +7,7 @@ description: |
   menulis Ringkasan Eksekutif dan Rekomendasi Strategis. Pakai saat pengguna menyebut
   SHP, sintesa hasil pengawasan, sintesis temuan, atau meminta banyak temuan
   pengawasan digabung menjadi satu naskah sintesa.
-version: 1.3.0
+version: 1.4.0
 ---
 
 # Menyusun Sintesa Hasil Pengawasan
@@ -110,7 +110,8 @@ yang diperiksa, rekomendasi atas topik itu tidak dapat dipertanggungjawabkan.
 
 Baca seluruh bahan sampai habis sebelum menulis satu kalimat pun. Pecah menjadi satuan pointer:
 satu pernyataan yang menunjuk sesuatu, dengan sumbernya. Catat juga periode, cakupan, dan
-penyebutnya.
+penyebutnya. Sumber dicatat untuk berkas kerja penyusun, bukan untuk ditulis di naskah: nama, nomor,
+judul, dan nama berkas dokumen bahan tidak muncul dalam naskah (aturan isi 8).
 
 Pointer bukan ringkasan. "Sebagian sarana tidak berfungsi" bukan pointer. "Dari 1.284 sarana, 131
 unit atau 10,2% tidak berfungsi, dan proporsi itu mencapai 45,9% pada sarana yang dibangun 2021"
@@ -207,7 +208,7 @@ kalimat, lalu ulangi pada tingkat bagian: baca hanya kalimat pertama setiap bena
 lalu hanya kalimat terakhirnya. Rasa mekanis hampir selalu berasal dari lintasan kedua ini, bukan
 dari pilihan kata.
 
-Sesudah pola 1 sampai 32, jalankan lapisan [humanizer-id](references/humanizer-id/humanizer-id.md):
+Sesudah pola 1 sampai 33, jalankan lapisan [humanizer-id](references/humanizer-id/humanizer-id.md):
 katalog pola tulisan AI bahasa Indonesia P-01 sampai P-40, kaidah EYD V dan KBBI, serta kamus frasa.
 Urutan prioritasnya mengikat: aturan isi dan bentuk baku SHP lebih dahulu, lalu kaidah EYD dan KBBI,
 lalu gerbang register formal analitis, baru pola humanizer-id. Titik pertentangan keduanya, misalnya
@@ -244,7 +245,7 @@ bagian yang memuatnya ditulis ulang.
 
 ## Aturan isi yang tidak ditawar
 
-Tujuh aturan ini berasal dari kesalahan yang paling sering muncul pada naskah sintesa.
+Delapan aturan ini berasal dari kesalahan yang paling sering muncul pada naskah sintesa.
 
 1. **Uji program terhadap tujuannya sendiri.** Program yang bertujuan menurunkan harga tidak
    dinilai dari jumlah fasilitas yang dibangun. Program yang bertujuan menambah kapasitas tidak
@@ -260,16 +261,28 @@ Tujuh aturan ini berasal dari kesalahan yang paling sering muncul pada naskah si
    dipakai.
 6. **Jangan mengarang.** Angka, nomor peraturan, nama pejabat, dan nomor halaman yang tidak ada
    di bahan tidak boleh ditulis. Bila perlu angka dan tidak tersedia, nyatakan tidak tersedia.
-7. **Sebut nama pihak.** Nama badan, unit, jabatan, dan dokumen ditulis apa adanya pada badan
-   naskah. Istilah umum seperti "perusahaan", "asesor", "unit pengawasan", atau "laporan tersebut"
-   tidak dipakai, karena pihak yang akan dimintai pertanggungjawaban harus dapat dikenali dari
-   kalimatnya. Dokumen disebut beserta penerbitnya. Jabatan yang dikarang membuat rekomendasi tidak
-   dapat disampaikan, jadi pakai jabatan yang benar-benar ada pada dokumen objek.
+7. **Sebut nama pihak.** Nama badan, unit, dan jabatan ditulis apa adanya pada badan naskah.
+   Istilah umum seperti "perusahaan", "asesor", "unit pengawasan", atau "laporan tersebut" tidak
+   dipakai, karena pihak yang akan dimintai pertanggungjawaban harus dapat dikenali dari kalimatnya.
+   Untuk dokumen, sebut nama dan penerbitnya hanya bila dokumen itu menjadi rujukan kriteria atau
+   rujukan argumen (peraturan, standar, kajian) atau menjadi objek yang dinilai (pedoman, RKAP,
+   laporan tahunan entitas). Dokumen yang menjadi bahan naskah tidak disebut; aturannya pada angka 8.
+   Jabatan yang dikarang membuat rekomendasi tidak dapat disampaikan, jadi pakai jabatan yang
+   benar-benar ada pada dokumen objek.
+8. **Jangan menyebut dokumen bahan.** LHP, notisi, kertas kerja, matriks temuan, ringkasan internal,
+   dan bahan paparan dari penugasan yang sama adalah dasar bukti, bukan rujukan. Nama, nomor, judul,
+   tanggal, atau nama berkasnya tidak ditulis di naskah, termasuk di Ringkasan Eksekutif, catatan
+   batas, dan rekomendasi. Tulis keadaan atau temuannya langsung. Bila asal penilaian perlu
+   dinyatakan, sebut jenis penilaian dan tahun buku yang dinilai, bukan nama atau nomor dokumennya.
+   Yang boleh disebut hanya dokumen rujukan kriteria atau rujukan argumen, dan dokumen objek yang
+   dinilai.
 
 ## Batas yang perlu dijaga
 
 - Bahan yang diberikan adalah sumber utama. Data tambahan, termasuk hasil pencarian online,
   harus dapat dibedakan asalnya. Jangan mencampur keduanya tanpa penanda.
+- Nama berkas, nomor, dan judul dokumen bahan tidak ditulis di naskah, meskipun bahan itu menjadi
+  dasar seluruh angka. Penelusurannya disimpan pada berkas kerja penyusun (aturan isi 8, pola 33).
 - Status peraturan berubah. Bila naskah memakai peraturan sebagai dasar kewenangan, periksa
   bahwa peraturan itu masih berlaku dan nomornya benar.
 - Jangan menyimpulkan niat atau kelalaian pihak mana pun. Tulis apa yang ditunjukkan bukti.
@@ -286,7 +299,7 @@ daftar tertutup kata mubazir, contoh prosa, tiga jenis transisi, tabel penempata
 - [mesin benang](references/mesin-benang.md): inventaris pointer, pembentukan benang, urutan,
   bahan isi benang, variasi bentuk, aturan tabel.
 - [bukti dan keyakinan](references/bukti-dan-keyakinan.md): tingkat keyakinan, penanganan
-  konflik, data tambahan, referensi online, sitasi.
+  konflik, data tambahan, referensi online, sitasi dan penyebutan dokumen.
 - [mutu argumen](references/mutu-argumen.md): tiga belas penyaring dan contoh kegagalan.
 - [pola bahasa](references/pola-bahasa.md): daftar pembersihan, pola tingkat bagian, pola rujukan
   dan arah sebab-akibat (nama pihak, penyambungan paragraf, bentuk sebab-akibat eksplisit), verba
@@ -297,14 +310,14 @@ daftar tertutup kata mubazir, contoh prosa, tiga jenis transisi, tabel penempata
 
 ## Skrip
 
-- `scripts/uji-pola.py`: pemeriksa mekanis pola 29, 30, 31, dan 32. Pustaka standar Python 3.8 atau
+- `scripts/uji-pola.py`: pemeriksa mekanis pola 29, 30, 31, 32, dan 33. Pustaka standar Python 3.8 atau
   lebih baru, tanpa paket luar.
 
   ```bash
   python scripts/uji-pola.py naskah.md
   ```
 
-  Keluaran satu baris berisi lima angka, dan kode keluar 1 bila ada temuan. Opsi `--batas` mengubah
+  Keluaran satu baris berisi enam angka, dan kode keluar 1 bila ada temuan. Opsi `--batas` mengubah
   judul yang menandai awal rekomendasi, dan `--kecualikan REGEX` menambah pola yang tidak dihitung.
   Skrip ini memeriksa bentuk permukaan, bukan mutu argumen; tiga belas penyaring dan uji pembaca tetap
   dijalankan manual.

@@ -1,6 +1,6 @@
 # buat-shp
 
-**Versi 1.3.0.** Riwayat perubahan dan hasil uji ada pada [CHANGELOG](CHANGELOG.md).
+**Versi 1.4.0.** Riwayat perubahan dan hasil uji ada pada [CHANGELOG](CHANGELOG.md).
 
 Skill untuk menyusun **Sintesa Hasil Pengawasan (SHP)** dari bahan pengawasan: LHP, matriks temuan,
 laporan evaluasi, atau data pendukung lain.
@@ -98,7 +98,7 @@ examples/
   bahan-contoh.md                   masukan contoh (karangan)
   shp-contoh.md                     keluaran dari masukan itu
 scripts/
-  uji-pola.py                       pemeriksa mekanis pola 29, 30, 31, dan 32
+  uji-pola.py                       pemeriksa mekanis pola 29, 30, 31, 32, dan 33
 ```
 
 ## Prinsip yang ditanam
@@ -114,15 +114,16 @@ Reasoning menjawab mengapa bukti membuktikan klaim, berbeda dari mekanisme yang 
 keadaan itu terjadi. Ketika slot reasoning kosong, penulis mengisinya dengan pembanding "bukan X,
 melainkan Y" karena kontras dapat diproduksi tanpa bukti.
 
-**Enam aturan isi yang tidak ditawar.** Antara lain: uji program terhadap tujuannya sendiri, laporkan
+**Delapan aturan isi yang tidak ditawar.** Antara lain: uji program terhadap tujuannya sendiri, laporkan
 bukti yang membalik klaim, pisahkan kepatuhan penggunaan dari tercapainya manfaat, nyatakan batas
-evaluasi secara terbuka, sebutkan penyebut, jangan mengarang.
+evaluasi secara terbuka, sebutkan penyebut, jangan mengarang, sebut nama pihak, dan jangan menyebut
+dokumen bahan.
 
 **Bahasa analitis formal, bukan bahasa pendek.** Kepadatan dan kalimat beranak kalimat dipertahankan.
 Daftar periksa dipakai untuk membuang kalimat yang tidak menambah fakta, bukan untuk memendekkan naskah.
 
 **Lapisan humanizer-id.** Pola tulisan AI berbahasa Indonesia (`humanizer-id`) dipakai pada lintasan
-kedua, sesudah pola bahasa 1–32. Urutan prioritasnya: aturan isi dan bentuk baku SHP lebih dahulu,
+kedua, sesudah pola bahasa 1–33. Urutan prioritasnya: aturan isi dan bentuk baku SHP lebih dahulu,
 lalu kaidah EYD V dan KBBI, lalu gerbang register formal analitis, baru pola humanizer-id. Titik
 pertentangan diselesaikan pada tabel di `references/pola-bahasa.md`.
 

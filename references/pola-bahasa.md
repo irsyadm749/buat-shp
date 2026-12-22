@@ -14,8 +14,8 @@ Mulai versi 1.3.0, pola tulisan AI berbahasa Indonesia diambil dari skill `human
 penuh ada di folder itu: `humanizer-id.md`, `pola-ai.md` (P-01 sampai P-40), `kaidah-eyd.md`, dan
 `kamus-frasa.md`. Isi kaidahnya tidak diubah; hanya jalur rujukannya yang disesuaikan.
 
-Lapisan ini diterapkan pada lintasan kedua, sesudah pola 1 sampai 32. Keduanya bekerja pada tingkat
-berbeda: pola 1–32 mengatur bentuk khas naskah pengawasan (rincian, arah sebab-akibat, nama pihak,
+Lapisan ini diterapkan pada lintasan kedua, sesudah pola 1 sampai 33. Keduanya bekerja pada tingkat
+berbeda: pola 1–33 mengatur bentuk khas naskah pengawasan (rincian, arah sebab-akibat, nama pihak,
 penilaian berkriteria), sedangkan humanizer-id mengatur ciri prosa mesin yang umum (kontras hiasan,
 penutup berulang, triad, ejaan).
 
@@ -27,7 +27,7 @@ penutup berulang, triad, ejaan).
 3. **Kaidah EYD V dan KBBI pada `kaidah-eyd.md` (§27–§32) mengikat** untuk ejaan dan bentuk kata.
 4. **Gerbang register formal analitis (`prosa.md`) mengalahkan pola humanizer-id yang menurunkan
    formalitas.** Contoh: P-26 menyarankan "punya" untuk "memiliki"; pada SHP "punya" tidak dipakai.
-5. **Pola humanizer-id §1–§26 dan pola bahasa 1–32 berlaku bersama.** Bila keduanya berbeda, pakai
+5. **Pola humanizer-id §1–§26 dan pola bahasa 1–33 berlaku bersama.** Bila keduanya berbeda, pakai
    aturan yang lebih ketat; penyelesaian tiap titik ada pada tabel berikut.
 
 ### Penyelesaian pertentangan
@@ -428,8 +428,10 @@ Aturan penamaan:
   singkatannya.
 - **Unit.** Nama unit apa adanya, sesuai dokumen objek: nama divisi, nama departemen, atau nama satuan
   kerja sebagaimana tertulis pada dokumen yang diperiksa.
-- **Dokumen.** Nama dokumen beserta penerbitnya: nomor dokumen, judul, revisi, dan unit yang
-  menerbitkannya.
+- **Dokumen.** Dokumen objek yang dinilai (misalnya Pedoman Manajemen Risiko, RKAP, laporan tahunan)
+  dan dokumen rujukan kriteria atau argumen (peraturan, standar, kajian) ditulis namanya beserta
+  penerbitnya: nomor dokumen, judul, revisi, dan unit yang menerbitkannya. Dokumen bahan naskah
+  tidak disebut; aturannya pada pola 33.
 - **Jabatan.** Jabatan yang benar-benar ada pada dokumen objek, bukan jabatan yang wajar menurut
   struktur umum. Jabatan yang dikarang membuat rekomendasi tidak dapat disampaikan.
 
@@ -506,13 +508,43 @@ memakai "memuat", "menunjukkan", "melaporkan", dan "tercatat", bukan "mencatat".
 Perlakuan: **tulis keadaan entitas secara langsung**, tanpa verba atribusi yang menggeser pelaku.
 Pelaku yang benar-benar melakukan sesuatu tetap boleh disebut: "JIEP mengirim peringatan dini ke surel
 Risk Officer" adalah tindakan entitas, bukan atribusi penilaian. Bila asal angka perlu disebut, sebut
-dokumennya (nama, nomor, tanggal) atau gunakan "menunjukkan" dengan subjek angkanya.
+jenis penilaian dan tahun buku yang dinilai, bukan nama atau nomor dokumen bahan (pola 33), atau
+gunakan "menunjukkan" dengan subjek angkanya.
 
 Uji: **hapus verba atribusinya, lalu tanya apakah kalimat masih menyatakan fakta yang sama.** Bila ya,
 verba itu tidak menambah isi dan penggeseran pelakunya harus dibuang.
 
 Batas pola ini: "mencatat" sebagai tindakan nyata entitas (mencatat transaksi, mencatat aset) tetap
 sah. Yang dilarang adalah pemakaiannya sebagai pengganti pernyataan langsung tentang hasil penilaian.
+
+**33. Penyebutan dokumen bahan sebagai sumber.** "Berdasarkan LHP Nomor ...", "menurut kertas kerja
+...", "Notisi ... menyatakan", "Laporan Hasil Evaluasi ... menunjukkan", atau "sebagaimana tertuang
+dalam matriks temuan ...". LHP, notisi, kertas kerja, matriks temuan, ringkasan internal, dan bahan
+paparan dari penugasan yang sama adalah dasar bukti, bukan rujukan. Nama, nomor, judul, tanggal, dan
+nama berkasnya tidak ditulis di naskah, termasuk di Ringkasan Eksekutif, catatan batas, dan
+rekomendasi. Penelusuran ke dokumen bahan cukup ada pada berkas kerja penyusun.
+
+> Menyebut bahan: Menurut LHP-292, kuantitas fungsi risiko Dharma Jaya tidak memadai.
+>
+> Langsung: Kuantitas fungsi risiko Dharma Jaya tidak memadai.
+>
+> Menyebut bahan: Berdasarkan Notisi PAM Jaya, pelaporan belum menyertakan indikator peringatan dini.
+>
+> Langsung: Pelaporan manajemen risiko PAM Jaya belum menyertakan indikator peringatan dini.
+
+Yang boleh disebut adalah dokumen yang berfungsi sebagai **rujukan kriteria** (peraturan, standar,
+pedoman penilaian) atau **rujukan argumen** (kajian, literatur), dan **dokumen objek** yang dinilai
+(misalnya Pedoman Manajemen Risiko, RKAP, laporan tahunan entitas, keputusan direksi). Istilah metode
+atau instrumen, misalnya Risk Maturity Index, boleh disebut karena menerangkan alat ukur, bukan
+dokumen sumber. Bila asal penilaian perlu dinyatakan, sebut jenis penilaian dan tahun bukunya
+("penilaian tingkat maturitas tahun buku 2025"), bukan judul atau nomornya.
+
+Uji: **hapus nama atau nomor dokumen lalu tanya apakah kalimat masih menyatakan fakta yang sama.**
+Bila ya, nama itu tidak menambah isi dan harus dibuang beserta verba atribusinya.
+
+Batas pola ini: nama lembaga penilai (misalnya BPKP Perwakilan Provinsi DKI Jakarta) tetap boleh
+disebut bila memang perlu menyatakan siapa yang menilai. Yang dilarang adalah nama, nomor, judul, dan
+nama berkas dokumen yang menjadi bahan naskah.
 
 ## Yang tidak boleh disentuh
 
@@ -530,12 +562,13 @@ sah. Yang dilarang adalah pemakaiannya sebagai pengganti pernyataan langsung ten
 
 Sembilan hal ini di luar soal gaya, tetapi paling sering lolos dan paling mudah diperiksa.
 
-Empat di antaranya, yaitu pola 29, pola 30, pola 31, dan pola 32, dapat diperiksa dengan mesin memakai
-`scripts/uji-pola.py`. Skrip itu menghitung paragraf yang dibuka kata tunjuk, sebutan umum yang
-menggantikan nama pihak, "karena itu" yang arahnya tidak terbaca, bentuk "disebabkan karena", dan
-verba atribusi "mencatat".
+Lima di antaranya, yaitu pola 29, pola 30, pola 31, pola 32, dan pola 33, dapat diperiksa dengan
+mesin memakai `scripts/uji-pola.py`. Skrip itu menghitung paragraf yang dibuka kata tunjuk, sebutan
+umum yang menggantikan nama pihak, "karena itu" yang arahnya tidak terbaca, bentuk "disebabkan
+karena", verba atribusi "mencatat", dan rujukan ke dokumen bahan (LHP, notisi, kertas kerja, matriks
+temuan, nama berkas).
 Skrip mengeluarkan kode keluar 1 bila ada temuan, sehingga dapat dipakai sebagai penjaga sebelum
-naskah diserahkan. Pemeriksaan butir 1 sampai 6 dan butir 7 sampai 9 tetap dijalankan manual.
+naskah diserahkan. Pemeriksaan butir lain tetap dijalankan manual.
 
 1. **Rekonsiliasi angka.** Angka yang muncul lebih dari sekali harus sama, atau selisihnya
    dijelaskan. Periksa juga konsistensi satuan dan jumlah digit.
@@ -558,6 +591,9 @@ naskah diserahkan. Pemeriksaan butir 1 sampai 6 dan butir 7 sampai 9 tetap dijal
 9. **Prosa terpotong.** Ukur badan naskah tanpa rekomendasi. Rata-rata kata per kalimat minimal 17,
    kalimat di atas 25 kata minimal 10 per 1000, dan di atas 35 kata minimal 2 per 1000. Bila di bawah
    ambang, gabungkan kalimat yang berhubungan. Ambang dan cara memperbaikinya pada [prosa](prosa.md).
+10. **Rujukan dokumen bahan.** Nama, nomor, judul, atau nama berkas dokumen bahan (LHP, notisi,
+    kertas kerja, matriks temuan) tidak boleh muncul. Yang boleh disebut hanya dokumen rujukan
+    kriteria atau argumen dan dokumen objek (pola 33).
    Pemeriksaan ini wajib bila bahan berbentuk matriks temuan, karena bentuk bahan menular ke naskah.
 
 ## Periksa sebelum menyerahkan
@@ -599,14 +635,18 @@ naskah diserahkan. Pemeriksaan butir 1 sampai 6 dan butir 7 sampai 9 tetap dijal
     Bila objeknya tidak dapat disebut, ganti kata tunjuk dengan nama objeknya.
 23. Apakah setiap pihak, unit, jabatan, dan dokumen disebut namanya (pola 30)? Sebutan umum seperti
     "perusahaan", "asesor", dan "laporan tersebut" tidak dipakai pada badan naskah.
-24. Apakah setiap deret angka lintas tahun menyebut instrumen, penerbit, dan tahun buku yang dinilai?
-    Bila dua angka dalam satu deret berasal dari instrumen berbeda, pisahkan deretnya.
+24. Apakah setiap deret angka lintas tahun menyebut instrumen dan tahun buku yang dinilai, tanpa
+    nama atau nomor dokumen bahan? Bila dua angka dalam satu deret berasal dari instrumen berbeda,
+    pisahkan deretnya.
 25. Apakah ada "karena itu" yang arahnya tidak terbaca (pola 31)? Hapus frasa itu, lalu tanya apakah
     pembaca masih tahu apa yang menyebabkan apa. Bila tidak, tulis arahnya eksplisit: "menyebabkan"
     untuk akibat, "disebabkan oleh" untuk sebab, "menunjukkan bahwa" untuk simpulan.
 26. Apakah ada "disebabkan karena"? Ganti dengan "disebabkan oleh".
 27. Apakah ada verba atribusi yang menggeser pelaku penilaian (pola 32): "mencatat" atau
     "mencatatkan" untuk temuan penilai? Tulis keadaan entitasnya langsung.
+28. Apakah naskah menyebut nama, nomor, judul, atau nama berkas dokumen bahan (LHP, notisi, kertas
+    kerja, matriks temuan)? Dokumen bahan tidak disebut; yang boleh disebut hanya dokumen rujukan
+    kriteria atau argumen dan dokumen objek (pola 33).
 
 ## Audit contoh di dalam skill
 

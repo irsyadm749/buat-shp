@@ -1,19 +1,21 @@
 #!/usr/bin/env python3
 """Pemeriksa mekanis pola bahasa pada naskah sintesa.
 
-Menghitung empat hal yang paling sering lolos pada naskah sintesa, dan yang paling
+Menghitung lima hal yang paling sering lolos pada naskah sintesa, dan yang paling
 mudah diperiksa dengan mesin:
 
 1. Paragraf yang dibuka kata tunjuk tanpa menyebut objeknya (pola 29).
 2. Sebutan umum yang menggantikan nama pihak, unit, atau dokumen (pola 30).
 3. "karena itu" yang arah sebab-akibatnya tidak terbaca (pola 31).
 4. "disebabkan karena" yang tidak baku; bentuk bakunya "disebabkan oleh".
+5. Rujukan ke dokumen bahan (pola 33): nama atau nomor LHP, notisi, kertas kerja, matriks temuan,
+   laporan hasil evaluasi/penilaian/pemeriksaan, dan nama berkas dokumen.
 
 Ketergantungan: pustaka standar Python 3.8 atau lebih baru. Tidak ada paket luar.
 
     python scripts/uji-pola.py naskah.md
 
-Keluaran berupa satu baris berisi lima angka. Skrip keluar dengan kode 1 bila ada
+Keluaran berupa satu baris berisi enam angka. Skrip keluar dengan kode 1 bila ada
 temuan, sehingga dapat dipakai pada pemeriksaan otomatis sebelum naskah diserahkan.
 
 Pilihan:
@@ -25,7 +27,7 @@ Pilihan:
                        memang memuat kata umum. Dapat diulang.
 
 Skrip ini memeriksa bentuk permukaan, bukan mutu argumen. Naskah yang bersih pada
-keempat angka ini belum tentu baik, tetapi naskah yang kotor pada salah satunya
+keenam angka ini belum tentu baik, tetapi naskah yang kotor pada salah satunya
 pasti perlu disunting. Penyaring mutu argumen dan uji pembaca tetap dijalankan
 secara manual.
 """
@@ -59,6 +61,16 @@ SINGKATAN_BADAN = {"pt", "cv", "ud", "pd", "firma", "koperasi", "yayasan"}
 # Pola 31 dan bentuk tidak baku yang sefamili.
 ARAH_SAMAR = re.compile(r"\bkarena itu\b", re.IGNORECASE)
 BENTUK_SALAH = re.compile(r"\bdisebabkan karena\b", re.IGNORECASE)
+
+# Pola 33: rujukan ke dokumen bahan. Dokumen bahan (LHP, notisi, kertas kerja, matriks temuan,
+# nama berkas) tidak boleh disebut di naskah. Nama instrumen seperti Risk Maturity Index tidak
+# termasuk. Nama dokumen objek dan dokumen rujukan kriteria juga tidak termasuk.
+DOKUMEN_BAHAN = re.compile(
+    r"\bLHP(?:-\d+)?\b|\bNotisi\b|\bKertas\s+Kerja\b|\bKKR\b|\bMatriks\s+Temuan\b"
+    r"|\bLaporan\s+Hasil\s+(?:Evaluasi|Penilaian|Pemeriksaan|Audit)\b"
+    r"|\bDiagnostic\s+Assessment\b|\bPE\.\d{2}\.\d{2}/LHP\b|\b[\w-]+\.(?:docx?|pdf|xlsx)\b",
+    re.IGNORECASE,
+)
 
 # Pola 32: verba atribusi yang menggeser pelaku penilaian.
 ATRIBUSI_GESER = re.compile(r"(?<![A-Za-z])(mencatat|mencatatkan)(?![A-Za-z])", re.IGNORECASE)
@@ -113,6 +125,17 @@ def hitung_pembuka_tunjuk(teks: str) -> int:
     return jumlah
 
 
+def hitung_dokumen_bahan(badan: str) -> int:
+    """Menghitung rujukan ke dokumen bahan (pola 33) pada prosa naskah."""
+    jumlah = 0
+    for baris in badan.splitlines():
+        isi = baris.strip()
+        if not isi or isi.startswith(BUKAN_PROSA):
+            continue
+        jumlah += len(DOKUMEN_BAHAN.findall(isi))
+    return jumlah
+
+
 def hitung_atribusi(badan: str) -> int:
     """Menghitung verba atribusi yang menggeser pelaku penilaian pada prosa."""
     jumlah = 0
@@ -137,7 +160,7 @@ def hitung_sebutan_umum(badan: str, kecuali: list[re.Pattern]) -> int:
 
 def main() -> int:
     parser = argparse.ArgumentParser(
-        description="Periksa pola 29, 30, 31, dan 32 pada naskah sintesa."
+        description="Periksa pola 29, 30, 31, 32, dan 33 pada naskah sintesa."
     )
     parser.add_argument("naskah", help="berkas Markdown yang diperiksa")
     parser.add_argument(
@@ -175,14 +198,15 @@ def main() -> int:
     arah = len(ARAH_SAMAR.findall(badan))
     salah = len(BENTUK_SALAH.findall(badan))
     atribusi = hitung_atribusi(badan)
+    dokumen = hitung_dokumen_bahan(badan)
 
     print(
         f"pola29={pembuka}  pola30={umum}  "
         f"karena_itu={arah}  disebabkan_karena={salah}  "
-        f"pola32={atribusi}"
+        f"pola32={atribusi}  pola33={dokumen}"
     )
 
-    if pembuka or umum or arah or salah or atribusi:
+    if pembuka or umum or arah or salah or atribusi or dokumen:
         print(
             "temuan: perbaiki sebelum menyerahkan. "
             "Aturan tiap pola pada references/pola-bahasa.md.",

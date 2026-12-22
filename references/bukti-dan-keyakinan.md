@@ -109,12 +109,26 @@ Bila diminta, patuhi lima hal:
 
 Bila pengguna tidak meminta pencarian, jangan menelusuri. Bahan yang ada adalah batas kerja.
 
-## 7. Sitasi
+## 7. Sitasi dan penyebutan dokumen
+
+Dua jenis dokumen diperlakukan berbeda.
+
+**Dokumen bahan tidak disebut.** LHP, notisi, kertas kerja, matriks temuan, ringkasan internal, dan
+bahan paparan dari penugasan yang sama adalah dasar bukti naskah. Nama berkas, nomor, judul, dan
+tanggalnya tidak ditulis di naskah, termasuk di Ringkasan Eksekutif, catatan batas, dan rekomendasi.
+Temuan dan angka ditulis langsung sebagai keadaan. Bila asal penilaian perlu dinyatakan, sebut jenis
+penilaian dan tahun buku yang dinilai ("penilaian tingkat maturitas tahun buku 2025"), tanpa nama
+atau nomor dokumennya. Penelusuran ke dokumen bahan berhenti pada berkas kerja penyusun.
+
+**Dokumen rujukan kriteria atau argumen disebut.** Peraturan, standar, pedoman penilaian, kajian,
+dan literatur yang dipakai sebagai kriteria atau dasar argumen disebut nama, nomor, dan penerbitnya
+pada penyebutan pertama, lalu dapat disingkat sesudahnya. Dokumen objek yang dinilai, misalnya
+Pedoman Manajemen Risiko, RKAP, RKAT, atau laporan tahunan entitas, disebut seperti tertulis pada
+dokumen objek.
 
 Sitasi ringkas, diletakkan dekat klaim, bukan dikumpulkan di akhir sebagai daftar tanpa kaitan.
-
-Bentuk yang memadai: nama dokumen, penerbit, periode, dan halaman bila mengutip bagian tertentu.
-Untuk data, sebutkan nama sistem atau penerbitnya.
+Untuk data, sebutkan nama instrumen atau sistem dan tahun buku yang dinilai; nama instrumen bukan
+nama dokumen bahan.
 
 Jangan menulis nomor halaman yang tidak diperiksa. Nomor halaman yang tampak masuk akal tetapi
 salah lebih merusak daripada tidak ada nomor halaman.
@@ -127,7 +141,7 @@ Sediakan bentuk baku agar penulis tidak menghindarinya:
 - "Kedua sumber menunjukkan angka berbeda; selisih tersebut belum dapat dijelaskan."
 - "Aspek ini tidak dievaluasi karena berada di luar kewenangan objek yang diperiksa."
 - "Angka ini berasal dari laporan manajemen yang belum diaudit."
-- "Angka ini diambil dari kertas kerja karena dokumen sumbernya tidak tersedia dalam arsip."
+- "Angka ini belum dapat diverifikasi karena dokumen sumbernya tidak tersedia dalam arsip."
 - "Indikasi ini perlu diuji lebih lanjut pada periode berikutnya."
 
 Kalimat seperti ini adalah isi, bukan hiasan. Jangan dipangkas saat penyuntingan bahasa.

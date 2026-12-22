@@ -99,9 +99,10 @@ dibahas tidak dapat disebut, paragraf itu memutus konteks dan harus dibuka ulang
 objeknya. Uji yang sama berlaku untuk setiap kalimat pertama paragraf, karena pembaca berpindah bagian
 dan di antaranya terselip tabel.
 
-**Asal angka.** Untuk setiap deret angka lintas tahun, sebutkan nama instrumen, penerbit, dan tahun
-buku yang dinilai. Bila dua angka dalam satu deret berasal dari instrumen berbeda, pisahkan deretnya
-atau jelaskan perbedaannya. Deret yang asalnya tidak dapat disebut belum boleh dipakai.
+**Asal angka.** Untuk setiap deret angka lintas tahun, sebutkan nama instrumen dan tahun buku yang
+dinilai, tanpa nama atau nomor dokumen bahan (pola 33). Bila dua angka dalam satu deret berasal dari
+instrumen berbeda, pisahkan deretnya atau jelaskan perbedaannya. Deret yang asalnya tidak dapat
+disebut belum boleh dipakai.
 
 ## Empat contoh kegagalan, dan perbaikannya
 

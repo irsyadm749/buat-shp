@@ -71,8 +71,9 @@ Tiga hal, dan tidak lebih kecuali bahan tidak menjawabnya:
 4. **Kewenangan aktor rekomendasi.** Rekomendasi harus dapat dijalankan penerimanya.
 5. **Klaim tentang pihak lain.** Bila naskah menyatakan suatu instansi belum melakukan sesuatu,
    pastikan sumbernya ada dan statusnya masih berlaku.
-6. **Nomor halaman rujukan.** Agen dapat menulis nomor yang tampak masuk akal tanpa
-   memverifikasinya.
+6. **Rujukan dokumen bahan.** Naskah tidak boleh menyebut nama, nomor, judul, atau nama berkas
+   LHP, notisi, kertas kerja, atau matriks temuan yang menjadi bahan. Yang boleh disebut hanya
+   dokumen rujukan kriteria atau argumen dan dokumen objek.
 
 ## Berkas
 
@@ -92,7 +93,7 @@ references/
   humanizer-id/                   lapisan penyuntingan prosa bahasa Indonesia (humanizer-id 1.0.0):
                                   humanizer-id.md, pola-ai.md, kaidah-eyd.md, kamus-frasa.md
 scripts/
-  uji-pola.py                     pemeriksa mekanis pola 29, 30, 31, dan 32
+  uji-pola.py                     pemeriksa mekanis pola 29, 30, 31, 32, dan 33
 ```
 
 ## Yang tidak dihasilkan
@@ -102,6 +103,8 @@ scripts/
 - **Halaman nota dinas dan blok metadata.** Tidak ada nomor nota dinas, tembusan, atau tabel
   sektor/tema/topik/klaster di awal naskah.
 - **Berkas .docx.** Keluaran berupa teks Markdown.
+- **Rujukan ke dokumen bahan.** Naskah tidak menyebut LHP, notisi, kertas kerja, atau matriks temuan
+  yang menjadi bahan; rujukan hanya untuk dokumen kriteria atau argumen dan dokumen objek.
 
 ## Berkas pendukung tidak disertakan
 

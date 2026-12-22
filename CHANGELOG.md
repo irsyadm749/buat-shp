@@ -1,5 +1,47 @@
 # Riwayat Versi
 
+## 1.4.0
+
+Pola 33: dokumen bahan tidak disebut sebagai sumber; rujukan hanya untuk dokumen kriteria,
+argumen, dan dokumen objek.
+
+### Temuan: naskah menyebut LHP dan nomor dokumen bahan
+
+Naskah SHP lintas lima BUMD menyebut nomor dan nama dokumen bahan yang disintesis: nomor LHP
+empat kali, Notisi tiga kali, serta satu paragraf daftar dokumen lengkap dengan nomor dan tanggal.
+Pembaca tidak memerlukan nomor dokumen bahan untuk menilai kebenaran klaim, dan naskah menjadi
+tergantung pada dokumen yang tidak dapat dibuka pembaca. Sumber dokumen adalah dasar bukti; kutipan
+ke dokumen itu berada di berkas kerja penyusun, bukan di naskah.
+
+### Aturan baru
+
+**33. Penyebutan dokumen bahan sebagai sumber.** LHP, notisi, kertas kerja, matriks temuan, ringkasan
+internal, dan bahan paparan dari penugasan yang sama tidak disebut nama, nomor, judul, tanggal, atau
+nama berkasnya di naskah, termasuk Ringkasan Eksekutif, catatan batas, dan rekomendasi. Temuan dan
+angka ditulis langsung; bila asal penilaian perlu dinyatakan, sebut jenis penilaian dan tahun buku
+yang dinilai. Dokumen yang boleh disebut hanya dokumen rujukan kriteria atau argumen (peraturan,
+standar, kajian) dan dokumen objek yang dinilai (Pedoman Manajemen Risiko, RKAP, laporan tahunan).
+
+Aturan ditambahkan sebagai aturan isi kedelapan pada `SKILL.md`, pola 33 pada
+`references/pola-bahasa.md`, bagian sitasi `references/bukti-dan-keyakinan.md`, serta selaraskan pada
+`references/mesin-benang.md` (sumber dicatat untuk berkas kerja) dan `references/mutu-argumen.md`
+(asal angka tidak menyebut dokumen bahan). Pola 30, pola 32, dan daftar periksa disesuaikan.
+
+### Skrip `scripts/uji-pola.py`
+
+Sekarang menghitung enam angka; angka keenam `pola33` menghitung kemunculan `LHP`, `Notisi`,
+`Kertas Kerja`, `Matriks Temuan`, `Laporan Hasil Evaluasi/Penilaian/Pemeriksaan/Audit`, nomor
+`PE.xx.xx/LHP`, dan nama berkas `.doc`/`.docx`/`.pdf`/`.xlsx` pada prosa badan naskah. Nama instrumen
+seperti Risk Maturity Index tidak dihitung.
+
+### Pengujian
+
+- `uji-pola.py` pada `examples/shp-contoh.md`: keenam angka nol, kode keluar 0. Pada
+  `examples/bahan-contoh.md` pola 33 mendeteksi frasa "matriks temuan" pada bahan mentah (bukan
+  naskah SHP), sebagaimana mestinya.
+- `uji-pola.py` pada naskah SHP lima BUMD yang disunting ulang: keenam angka nol setelah rujukan dokumen bahan dihapus.
+
+
 ## 1.3.0
 
 Lapisan humanizer-id menggantikan rujukan humanizer berbahasa Inggris, dengan penyelesaian
