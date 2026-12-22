@@ -16,8 +16,8 @@ Karena definisi itu tidak memuat syarat operasi, angka yang dilaporkan dan angka
 mengukur dua hal berbeda yang diberi satu nama, sehingga tidak ada yang keliru secara aritmetika dan
 selisihnya tidak pernah terbaca sebagai temuan. Kabupaten Sumba Barat Daya menunjukkan kondisi
 tersebut dengan jelas, karena cakupan di kabupaten itu tertinggi pada 94,2% dan fungsionalitas
-terendah pada 41,2%. Kedua ukuran bergerak berlawanan, dan itu tidak mungkin terjadi bila keduanya
-mengukur hal yang sama.
+terendah pada 41,2%. Kedua ukuran bergerak berlawanan, padahal dua ukuran yang mengukur hal yang
+sama bergerak searah.
 
 Persoalan yang lebih menentukan terjadi setelah pekerjaan konstruksi selesai. Fungsionalitas menurun
 searah umur sarana, karena sarana yang dibangun pada 2021 tinggal 54,1% yang berfungsi, sedangkan
@@ -47,7 +47,8 @@ konstruksi tidak menggantikan perawatan berulang.
 
 Alokasi sarana juga belum mengikuti kebutuhan. Sebanyak 84 desa memiliki dua sarana atau lebih dalam
 radius 500 meter satu sama lain, sementara 39 desa belum memiliki sarana yang berfungsi sampai akhir
-2025. Penyebabnya dapat dipisahkan dari pagu, karena lima kabupaten yang merujuk basis data sarana
+2025. Penyebab penumpukan alokasi dapat dipisahkan dari pagu, karena lima kabupaten yang merujuk basis
+data sarana
 dalam penyusunan usulan tidak menunjukkan penumpukan, sedangkan tujuh kabupaten yang menyusun usulan
 hanya dari hasil musyawarah desa menunjukkan penumpukan tersebut.
 
@@ -130,7 +131,8 @@ kontraktor yang berbeda-beda. Karena penjelasan yang bersifat lokal tidak dapat 
 seragam, faktor penentunya berupa sesuatu yang berlaku pada semua sarana dan melekat pada waktu sejak
 pekerjaan selesai. Hingga akhir 2025 baru 412 dari 1.284 sarana atau 32,1% yang diserahkan dan
 tercatat sebagai aset desa, dan dari 1.102 kelompok pengelola yang dibentuk, 359 sudah tidak aktif.
-Keduanya keadaan yang berlaku umum dan muncul setelah konstruksi.
+Ketidakaktifan kelompok pengelola dan belum tercatatnya sarana sebagai aset desa berlaku umum dan
+muncul setelah konstruksi.
 
 Kegagalan pemeliharaan berpangkal pada dokumen serah terima yang tidak rampung. Pemerintah kabupaten
 menyiapkan dokumen serah terima aset, tetapi dokumen itu tidak selalu selesai. Selama aset masih

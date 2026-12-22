@@ -1,6 +1,6 @@
 # buat-shp
 
-**Versi 1.6.0.** Riwayat perubahan dan hasil uji ada pada [CHANGELOG](CHANGELOG.md).
+**Versi 1.7.0.** Riwayat perubahan dan hasil uji ada pada [CHANGELOG](CHANGELOG.md).
 
 Skill untuk menyusun **Sintesa Hasil Pengawasan (SHP)** dari bahan pengawasan: LHP, matriks temuan,
 laporan evaluasi, atau data pendukung lain.
@@ -100,7 +100,7 @@ examples/
   bahan-contoh.md                   masukan contoh (karangan)
   shp-contoh.md                     keluaran dari masukan itu
 scripts/
-  uji-pola.py                       pemeriksa mekanis pola 29 sampai 36
+  uji-pola.py                       pemeriksa mekanis pola 29 sampai 37
 ```
 
 ## Prinsip yang ditanam
@@ -122,7 +122,13 @@ evaluasi secara terbuka, sebutkan penyebut, jangan mengarang, sebut nama pihak, 
 dokumen bahan.
 
 **Bahasa analitis formal, bukan bahasa pendek.** Kepadatan dan kalimat beranak kalimat dipertahankan.
-Daftar periksa dipakai untuk membuang kalimat yang tidak menambah fakta, bukan untuk memendekkan naskah.
+Daftar periksa dipakai untuk membuang kalimat yang tidak menambah fakta, bukan untuk memendekkan naskah,
+dan tidak menjatuhkan kalimat yang menyebut ulang objek atau argumen.
+
+**Rujukan mendahului keringkasan.** Pembaca manusia tidak menyimpan kalimat sebelumnya seperti mesin.
+Penunjuk "itu", "hal itu", "keduanya", atau "selisihnya" tidak dipakai untuk menggantikan argumen;
+objek atau inti argumennya disebut ulang. Pengulangan yang memulihkan konteks bukan kemubaziran
+(pola 37).
 
 **Register kedinasan, bukan esai.** Naskah dibaca sebagai naskah dinas lembaga: kalimat lengkap tanpa
 fragmen, pembuka formula ("Hasil pengawasan menunjukkan bahwa ...") satu per benang, "bahwa" paling
@@ -136,7 +142,7 @@ untuk pemerincian daftar, label, atau kutipan. Hubungan klaim, bukti, dan akibat
 kata penghubung atau anak kalimat, atau dipecah menjadi kalimat utuh.
 
 **Lapisan humanizer-id.** Pola tulisan AI berbahasa Indonesia (`humanizer-id`) dipakai pada lintasan
-kedua, sesudah pola bahasa 1–36. Urutan prioritasnya: aturan isi dan bentuk baku SHP lebih dahulu,
+kedua, sesudah pola bahasa 1–37. Urutan prioritasnya: aturan isi dan bentuk baku SHP lebih dahulu,
 lalu sampel penulis atau gaya selingkung instansi, lalu kaidah EYD V dan KBBI, lalu lapis register
 kedinasan, lalu gerbang register formal analitis, baru pola humanizer-id. Titik pertentangan
 diselesaikan pada tabel di `references/pola-bahasa.md`.

@@ -1,26 +1,28 @@
 #!/usr/bin/env python3
 """Pemeriksa mekanis pola bahasa pada naskah sintesa.
 
-Menghitung delapan hal yang paling sering lolos pada naskah sintesa, dan yang paling
+Menghitung sembilan hal yang paling sering lolos pada naskah sintesa, dan yang paling
 mudah diperiksa dengan mesin:
 
 1. Paragraf yang dibuka kata tunjuk tanpa menyebut objeknya (pola 29).
-2. Sebutan umum yang menggantikan nama pihak, unit, atau dokumen (pola 30).
-3. "karena itu" yang arah sebab-akibatnya tidak terbaca (pola 31).
-4. "disebabkan karena" yang tidak baku; bentuk bakunya "disebabkan oleh".
-5. Rujukan ke dokumen bahan (pola 33): nama atau nomor LHP, notisi, kertas kerja, matriks temuan,
+2. Kalimat di dalam paragraf yang dibuka kata tunjuk, dan "itu" yang berdiri sendiri sebagai
+   pengganti klausa sebelumnya (pola 37).
+3. Sebutan umum yang menggantikan nama pihak, unit, atau dokumen (pola 30).
+4. "karena itu" yang arah sebab-akibatnya tidak terbaca (pola 31).
+5. "disebabkan karena" yang tidak baku; bentuk bakunya "disebabkan oleh".
+6. Rujukan ke dokumen bahan (pola 33): nama atau nomor LHP, notisi, kertas kerja, matriks temuan,
    laporan hasil evaluasi/penilaian/pemeriksaan, dan nama berkas dokumen.
-6. Tanda baca perekat argumen (pola 34): titik koma di badan argumen dan titik dua yang diikuti
+7. Tanda baca perekat argumen (pola 34): titik koma di badan argumen dan titik dua yang diikuti
    klausa berpredikat, bukan pemerincian daftar.
-7. Kalimat dengan tiga "bahwa" atau lebih (pola 35). Batas lapis kedinasan dua "bahwa" per kalimat.
-8. Basa-basi kedinasan dari daftar hitam (pola 36), misalnya "adapun", "dalam rangka untuk",
+8. Kalimat dengan tiga "bahwa" atau lebih (pola 35). Batas lapis kedinasan dua "bahwa" per kalimat.
+9. Basa-basi kedinasan dari daftar hitam (pola 36), misalnya "adapun", "dalam rangka untuk",
    "sehubungan dengan hal tersebut", dan "pada saat ini".
 
 Ketergantungan: pustaka standar Python 3.8 atau lebih baru. Tidak ada paket luar.
 
     python scripts/uji-pola.py naskah.md
 
-Keluaran berupa satu baris berisi sembilan angka. Skrip keluar dengan kode 1 bila ada
+Keluaran berupa satu baris berisi sepuluh angka. Skrip keluar dengan kode 1 bila ada
 temuan, sehingga dapat dipakai pada pemeriksaan otomatis sebelum naskah diserahkan.
 
 Pilihan:
@@ -32,7 +34,7 @@ Pilihan:
                        memang memuat kata umum. Dapat diulang.
 
 Skrip ini memeriksa bentuk permukaan, bukan mutu argumen. Naskah yang bersih pada
-kesembilan angka ini belum tentu baik, tetapi naskah yang kotor pada salah satunya
+kesepuluh angka ini belum tentu baik, tetapi naskah yang kotor pada salah satunya
 pasti perlu disunting. Penyaring mutu argumen dan uji pembaca tetap dijalankan
 secara manual.
 """
@@ -49,6 +51,23 @@ PEMBUKA_TUNJUK = re.compile(
     r"^(Itu|Hal ini|Hal itu|Hal tersebut|Keadaan|Kondisi itu|Ketiadaan|Kejadian|"
     r"Angka itu|Nilai itu|Skor itu|Dana itu|Dokumen itu|Laporan itu|Prosedur itu|"
     r"Revisi itu|Keduanya|Ketiganya|Seluruhnya|Semuanya|Terdapat )",
+    re.IGNORECASE,
+)
+
+# Pola 37: rujukan pendek yang menuntut pembaca mengingat kalimat sebelumnya. Kalimat di dalam
+# paragraf yang dibuka kata tunjuk dihitung (kalimat pertama sudah dihitung pola 29), dan "itu"
+# yang berdiri sendiri sebagai pengganti klausa sebelumnya. "Karena itu" tidak termasuk karena
+# arahnya diatur pola 31.
+PEMBUKA_TUNJUK_KALIMAT = re.compile(
+    r"^(Itu|Ini|Hal ini|Hal itu|Hal tersebut|Keadaan itu|Kondisi itu|Keadaan tersebut|"
+    r"Kondisi tersebut|Penyebabnya|Akibatnya|Selisihnya|Hasilnya|Dampaknya|Keduanya|Ketiganya|"
+    r"Seluruhnya|Semuanya)\b",
+    re.IGNORECASE,
+)
+ITU_LEPAS = re.compile(
+    r",\s+(?:dan|tetapi|namun|sehingga|karena|padahal|sedangkan)?\s*itu\s+"
+    r"(?:tidak|bukan|telah|sudah|juga|masih|belum|mungkin|dapat|bisa|berarti|menunjukkan|"
+    r"menyebabkan|membuat|terjadi|berlaku|timbul|berasal|merupakan|adalah)\b",
     re.IGNORECASE,
 )
 
@@ -156,6 +175,18 @@ def hitung_pembuka_tunjuk(teks: str) -> int:
     return jumlah
 
 
+def hitung_rujukan_pendek(badan: str) -> int:
+    """Menghitung rujukan pendek yang menuntut ingatan atas kalimat sebelumnya (pola 37)."""
+    jumlah = 0
+    for p in paragraf_prosa(badan):
+        kalimat = PEMISAH_KALIMAT.split(p)
+        for k in kalimat[1:]:
+            if PEMBUKA_TUNJUK_KALIMAT.match(k.strip()):
+                jumlah += 1
+        jumlah += len(ITU_LEPAS.findall(p))
+    return jumlah
+
+
 def hitung_dokumen_bahan(badan: str) -> int:
     """Menghitung rujukan ke dokumen bahan (pola 33) pada prosa naskah."""
     jumlah = 0
@@ -242,7 +273,7 @@ def hitung_sebutan_umum(badan: str, kecuali: list[re.Pattern]) -> int:
 
 def main() -> int:
     parser = argparse.ArgumentParser(
-        description="Periksa pola 29 sampai 36 pada naskah sintesa."
+        description="Periksa pola 29 sampai 37 pada naskah sintesa."
     )
     parser.add_argument("naskah", help="berkas Markdown yang diperiksa")
     parser.add_argument(
@@ -276,6 +307,7 @@ def main() -> int:
             return 2
 
     pembuka = hitung_pembuka_tunjuk(teks)
+    rujukan = hitung_rujukan_pendek(badan)
     umum = hitung_sebutan_umum(badan, kecuali)
     arah = len(ARAH_SAMAR.findall(badan))
     salah = len(BENTUK_SALAH.findall(badan))
@@ -286,14 +318,14 @@ def main() -> int:
     basa_birokratis = hitung_basa_birokratis(badan)
 
     print(
-        f"pola29={pembuka}  pola30={umum}  "
+        f"pola29={pembuka}  pola37={rujukan}  pola30={umum}  "
         f"karena_itu={arah}  disebabkan_karena={salah}  "
         f"pola32={atribusi}  pola33={dokumen}  pola34={perekat}  "
         f"pola35={bahwa_bertingkat}  pola36={basa_birokratis}"
     )
 
     if (
-        pembuka or umum or arah or salah or atribusi or dokumen or perekat
+        pembuka or rujukan or umum or arah or salah or atribusi or dokumen or perekat
         or bahwa_bertingkat or basa_birokratis
     ):
         print(

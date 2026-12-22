@@ -44,8 +44,8 @@ Mulai versi 1.3.0, pola tulisan AI berbahasa Indonesia diambil dari skill `human
 penuh ada di folder itu: `humanizer-id.md`, `pola-ai.md` (P-01 sampai P-40), `kaidah-eyd.md`, dan
 `kamus-frasa.md`. Isi kaidahnya tidak diubah; hanya jalur rujukannya yang disesuaikan.
 
-Lapisan ini diterapkan pada lintasan kedua, sesudah pola 1 sampai 36. Keduanya bekerja pada tingkat
-berbeda: pola 1–36 mengatur bentuk khas naskah pengawasan (rincian, arah sebab-akibat, nama pihak,
+Lapisan ini diterapkan pada lintasan kedua, sesudah pola 1 sampai 37. Keduanya bekerja pada tingkat
+berbeda: pola 1–37 mengatur bentuk khas naskah pengawasan (rincian, arah sebab-akibat, nama pihak,
 penilaian berkriteria), sedangkan humanizer-id mengatur ciri prosa mesin yang umum (kontras hiasan,
 penutup berulang, triad, ejaan).
 
@@ -61,7 +61,7 @@ penutup berulang, triad, ejaan).
    analitis.** Pelonggaran K1 sampai K10 hanya berlaku sejauh dinyatakan di situ.
 5. **Gerbang register formal analitis (`prosa.md`) mengalahkan pola humanizer-id yang menurunkan
    formalitas.** Contoh: P-26 menyarankan "punya" untuk "memiliki"; pada SHP "punya" tidak dipakai.
-6. **Pola humanizer-id §1–§26 dan pola bahasa 1 sampai 36 berlaku bersama.** Bila keduanya berbeda,
+6. **Pola humanizer-id §1–§26 dan pola bahasa 1 sampai 37 berlaku bersama.** Bila keduanya berbeda,
    pakai aturan yang lebih ketat; penyelesaian tiap titik ada pada tabel berikut.
 
 ### Penyelesaian pertentangan
@@ -82,7 +82,8 @@ penutup berulang, triad, ejaan).
 | Pembuka formula | Pola 1 melarang pembuka yang mengumumkan | `kedinasan.md` K1 mengizinkan "Hasil pengawasan menunjukkan bahwa ..." | Satu per benang, wajib memuat klaim; kalimat tanpa isi tetap dilarang |
 | Pasif impersonal | `verba.md` §4 memperbaiki pasif tanpa pelaku | `kedinasan.md` K4 mengizinkan pada kalimat lingkup, penilaian umum, batas, rekomendasi | Pelaku bernama yang diketahui tetap tidak boleh disembunyikan |
 | "Bahwa" berlapis | Pola bahasa memecah kalimat bertingkat | `kedinasan.md` K2 mengizinkan dua "bahwa" | Tiga "bahwa" dalam satu kalimat dilarang (pola 35) |
-| "Tersebut", "dimaksud" | Pola 29 dan 30 melarang kata tunjuk | `kedinasan.md` K3 mengizinkan di dalam kalimat | Tetap dilarang membuka paragraf; rujukan wajib tunggal |
+| "Tersebut", "dimaksud" | Pola 29 dan 30 melarang kata tunjuk | `kedinasan.md` K3 mengizinkan di dalam kalimat | Tetap dilarang membuka paragraf; rujukan wajib tunggal dan bukan argumen (pola 29, 30, 37) |
+| "Itu", "hal itu", "keduanya" | P-15: "Hal ini" tanpa rujukan jelas | Pola 37 melarang rujukan pendek ke argumen | Larangan berlaku pada setiap kalimat, bukan hanya pembuka paragraf |
 | Nominalisasi | Dikurangi | `kedinasan.md` K5 mengizinkan sebagai subjek atau objek | Tidak berlapis; "melakukan penyusunan" tetap dilarang |
 | "Dalam rangka", "sehubungan dengan", "dalam hal" | Daftar mubazir | `kedinasan.md` K8 dan K9 mengizinkan dengan syarat | "Dalam rangka untuk" dan "sehubungan dengan hal tersebut" tetap dilarang (pola 36) |
 | "Oleh karena itu", "dengan demikian", "selain itu" | Kamus frasa menghapus bila berulang | `kedinasan.md` K6 mengizinkan bila hubungan logisnya nyata | Satu per benang, tidak dua berurutan |
@@ -426,16 +427,19 @@ tidak dihitung sebagai pelanggaran.
 
 ## Pola rujukan dan arah: yang samar harus dinyatakan
 
-Tiga pola berikut mengatur satu persoalan: **pembaca harus dapat menyebut apa yang dibahas, siapa yang
-membahasnya, dan apa yang menyebabkan apa, tanpa membuka paragraf sebelumnya atau berkas lain.** Pada
-naskah pengawasan, pembaca berpindah bagian, dan di antara dua paragraf sering terselip tabel. Kata
-tunjuk yang menggantikan objek, dan sebab-akibat yang diselipkan sebagai keterangan, memutus alur itu
-meskipun membuat kalimat lebih pendek.
+Pola-pola berikut mengatur satu persoalan: **pembaca harus dapat menyebut apa yang dibahas, siapa yang
+membahasnya, dan apa yang menyebabkan apa, tanpa membuka kalimat, paragraf, atau berkas lain.** Pada
+naskah pengawasan, pembaca berpindah bagian, memasuki naskah dari tengah, dan di antara dua paragraf
+sering terselip tabel. Kata tunjuk yang menggantikan objek atau argumen, dan sebab-akibat yang
+diselipkan sebagai keterangan, memutus alur itu meskipun membuat kalimat lebih pendek.
 
 Pola 29 dan 30 berbeda dari pola 22. Pola 22 melarang kewenangan yang dipinjam sebagai pengganti isi.
 Pola 29 dan 30 mewajibkan pihak dan objek yang sudah diketahui namanya tetap disebut namanya. Pola 31
 mewajibkan arah hubungan sebab-akibat dinyatakan, bukan diserahkan kepada tafsir pembaca. Pola 32
-melarang verba atribusi yang menggeser pelaku penilaian dari penilai kepada entitas objek.
+melarang verba atribusi yang menggeser pelaku penilaian dari penilai kepada entitas objek. Pola 33
+melarang dokumen bahan disebut sebagai sumber, pola 34 melarang titik dua dan titik koma menjadi
+perekat argumen, dan pola 37 melarang rujukan pendek ke argumen yang menuntut pembaca mengingat
+kalimat sebelumnya.
 
 **29. Rujukan tidak langsung yang memutus konteks.** Paragraf dibuka dengan kata tunjuk yang
 menggantikan objek yang baru disebut pada paragraf sebelumnya: "Ketiadaan itu", "Hal tersebut",
@@ -453,8 +457,9 @@ Uji: **tutup paragraf sebelumnya, lalu baca paragraf ini.** Bila pembaca tidak d
 dibahas, rujukan itu memutus konteks. Uji kedua: kalimat itu harus dapat dipindahkan ke bagian lain
 tanpa kehilangan makna. Bila tidak dapat, ia bergantung pada konteks dan harus diperbaiki.
 
-Yang tetap sah: kata tunjuk yang objeknya berada pada kalimat yang sama ("prosedur itu tidak memuat
-..."). Penghubung "karena itu" dibahas pada pola 31.
+Yang tetap sah: kata tunjuk yang objeknya berada pada kalimat yang sama dan namanya disebut ("prosedur
+itu tidak memuat ..."). Penghubung "karena itu" dibahas pada pola 31. Pola ini mengatur pembukaan
+paragraf; rujukan yang sama di dalam paragraf, antar kalimat, diatur pola 37.
 
 **30. Sebutan umum yang menggantikan nama pihak, unit, atau dokumen.** "Perusahaan", "BUMN",
 "asesor", "unit pengawasan", "pihak yang berwenang", "laporan tersebut", "dokumen itu", "berbagai
@@ -512,6 +517,9 @@ Perlakuan: **tulis arahnya secara eksplisit**, dan pilih bentuk yang sesuai sifa
 
 Ketiga baris itu berbeda dan tidak boleh diseragamkan. Kalimat yang menyimpulkan tidak boleh memakai
 "menyebabkan", karena menyimpulkan bukan menyebabkan.
+
+"Hal ini" pada tiap baris hanya sah bila menunjuk satu keadaan yang disebut namanya pada kalimat
+sebelumnya. Bila yang dirujuk rangkaian argumen atau beberapa kalimat, sebut keadaannya (pola 37).
 
 > Salah bentuk: Hal ini menyebabkan penurunan kinerja telah terdeteksi tetapi tidak ditindaklanjuti.
 > (mendeteksi bukan akibat)
@@ -631,6 +639,55 @@ Batas pola ini: daftar resmi bernomor, tabel, kolom formulir, dan kepala nota te
 serta titik koma menurut kaidahnya. Yang dibatasi adalah prosa badan argumen, termasuk Ringkasan
 Eksekutif.
 
+**37. Rujukan pendek ke argumen yang menuntut pembaca mengingat konteks.** "Itu", "hal itu", "hal
+tersebut", "penyebabnya", "akibatnya", "selisihnya", "keduanya", dan "ketiganya" dipakai untuk
+menggantikan argumen, rangkaian sebab-akibat, atau hasil perbandingan yang dinyatakan pada kalimat
+sebelumnya: "Kedua ukuran bergerak berlawanan, dan itu tidak mungkin terjadi ...", "Penyebabnya dapat
+dipisahkan dari pagu", "Keduanya keadaan yang berlaku umum".
+
+Pembaca manusia tidak menyimpan kalimat sebelumnya di penyangga seperti mesin. Ia membaca berpindah
+bagian, melewati tabel, membuka naskah di tengah, berhenti lalu kembali. Rujukan yang hanya berupa
+"itu" memindahkan satu langkah penafsiran kepada pembaca, dan langkah itu tidak selalu berhasil. Yang
+hilang bukan kata, melainkan konteks.
+
+> Terlalu pendek: Ketiadaan kewajiban pemeliharaan membuat sarana rusak setelah serah terima. Itu
+> tidak tercatat dalam laporan aset desa.
+>
+> Menyebut ulang: Ketiadaan kewajiban pemeliharaan membuat sarana rusak setelah serah terima.
+> Kerusakan sarana tanpa kewajiban pemeliharaan tidak tercatat dalam laporan aset desa.
+
+> Terlalu pendek: Cakupan di kabupaten itu 94,2% dan fungsionalitasnya 41,2%. Keduanya bergerak
+> berlawanan.
+>
+> Menyebut ulang: Cakupan di kabupaten itu 94,2% dan fungsionalitasnya 41,2%. Cakupan dan
+> fungsionalitas bergerak berlawanan.
+
+Perlakuan:
+
+- **Kata tunjuk yang berdiri sendiri** — "itu", "hal ini", "hal itu", "hal tersebut", "keadaan itu",
+  "keduanya", "ketiganya", "penyebabnya", "akibatnya", "selisihnya" — tidak dipakai untuk menggantikan
+  argumen, rangkaian sebab-akibat, atau hasil perbandingan, meskipun antesedennya berada pada kalimat
+  yang baru saja dibaca. Ganti dengan frasa yang menyebut isinya, atau ulangi objek dan angkanya.
+- **"X itu" dan "X tersebut"** tetap sah bila X adalah nama objek yang spesifik ("definisi akses itu",
+  "Selisih 16,2 poin tersebut") dan objeknya disebut pada kalimat yang sama. Bila objeknya baru
+  disebut lebih dari satu kalimat sebelum kalimat itu, atau ada kandidat lain di antaranya, sebut ulang
+  namanya.
+- **Sebab dan akibat** mengikuti pola 31 dan aturan ini sekaligus: "Hal ini menyebabkan ..." hanya sah
+  bila "hal ini" menunjuk satu keadaan bernama pada kalimat sebelumnya; bila yang dirujuk rangkaian
+  argumen, sebut keadaannya.
+
+Pengulangan objek, angka, atau inti argumen yang menggantikan kata tunjuk **bukan kemubaziran**. Yang
+diukur sebagai kemubaziran adalah daftar tertutup pada [prosa](prosa.md), dan daftar itu tidak memuat
+pengulangan yang memulihkan konteks. Batasnya pada bagian "Kejelasan rujukan mendahului keringkasan"
+di berkas yang sama.
+
+Uji: **tutup semua kalimat sebelumnya, lalu baca kalimat ini sendiri.** Bila pembaca tidak dapat
+menyebut apa yang dibahas, rujukannya terlalu pendek. Uji ini berbeda dari uji pola 29: pola 29 menguji
+pembukaan paragraf, pola 37 menguji setiap kalimat, karena pembaca dapat berhenti di tengah paragraf.
+
+Batas pola ini: "itu" sebagai penunjuk benda yang namanya disebut dalam kalimat yang sama ("prosedur itu
+tidak memuat ...") tetap sah, dan "karena itu" yang arahnya jelas tetap diatur pola 31.
+
 ## Yang tidak boleh disentuh
 
 - Angka, satuan, periode, penyebut, cakupan. Jangan dibulatkan atau disederhanakan.
@@ -642,17 +699,20 @@ Eksekutif.
   membuat naskah lebih enak dibaca tetapi menyesatkan, dan itu kerusakan yang lebih berat
   daripada kalimat kaku.
 - Kepadatan kalimat pada naskah formal, selama isinya meneruskan argumen.
+- **Penyebutan ulang objek atau inti argumen yang memulihkan konteks.** Pengulangan itu bukan
+  kemubaziran; ia yang membuat kalimat dapat dibaca sendiri (pola 37).
 
 ## Pemeriksaan mekanis
 
-Empat belas hal ini di luar soal gaya, tetapi paling sering lolos dan paling mudah diperiksa.
+Lima belas hal ini di luar soal gaya, tetapi paling sering lolos dan paling mudah diperiksa.
 
-Delapan di antaranya, yaitu pola 29 sampai pola 36, dapat diperiksa dengan mesin memakai
-`scripts/uji-pola.py`. Skrip itu menghitung paragraf yang dibuka kata tunjuk, sebutan umum yang
-menggantikan nama pihak, "karena itu" yang arahnya tidak terbaca, bentuk "disebabkan karena", verba
-atribusi "mencatat", rujukan ke dokumen bahan (LHP, notisi, kertas kerja, matriks temuan, nama
-berkas), titik koma dan titik dua perekat argumen, kalimat dengan tiga "bahwa" atau lebih, serta
-basa-basi kedinasan dari daftar hitam.
+Sembilan di antaranya, yaitu pola 29 sampai pola 37, dapat diperiksa dengan mesin memakai
+`scripts/uji-pola.py`. Skrip itu menghitung paragraf yang dibuka kata tunjuk, kalimat di dalam paragraf
+yang dibuka kata tunjuk dan "itu" yang berdiri sendiri sebagai pengganti klausa sebelumnya (pola 37),
+sebutan umum yang menggantikan nama pihak, "karena itu" yang arahnya tidak terbaca, bentuk "disebabkan
+karena", verba atribusi "mencatat", rujukan ke dokumen bahan (LHP, notisi, kertas kerja, matriks
+temuan, nama berkas), titik koma dan titik dua perekat argumen, kalimat dengan tiga "bahwa" atau lebih,
+serta basa-basi kedinasan dari daftar hitam.
 Skrip mengeluarkan kode keluar 1 bila ada temuan, sehingga dapat dipakai sebagai penjaga sebelum
 naskah diserahkan. Pemeriksaan butir lain tetap dijalankan manual.
 
@@ -668,31 +728,35 @@ naskah diserahkan. Pemeriksaan butir lain tetap dijalankan manual.
 6. **Kata mubazir.** Hitung kemunculan seluruh daftar tertutup pada [prosa](prosa.md). Ambangnya lima
    per 1000 kata. Di atas ambang itu, bersihkan sampai di bawahnya. Ini satu-satunya pemeriksaan yang
    memakai hitungan, dan hitungannya bukan soal selera.
-7. **Ketepatan verba.** Tiga hal yang diperiksa: bentuk pasif pada subjek abstrak, pasangan
+7. **Rujukan pendek.** Hitung kalimat yang dibuka kata tunjuk di dalam paragraf, dan "itu" yang
+   berdiri sendiri sebagai pengganti klausa sebelumnya (pola 37). Ganti dengan nama objek atau inti
+   argumennya; pengulangan itu bukan kemubaziran.
+8. **Ketepatan verba.** Tiga hal yang diperiksa: bentuk pasif pada subjek abstrak, pasangan
    aktif-pasif yang sepadan, dan kelaziman bentuk. Rincian dan tabelnya pada [verba](verba.md).
    Kesalahan verba lolos paling mudah karena kalimatnya tetap terbaca lancar.
-8. **Kelaziman bentuk.** Di antara bentuk yang sah secara kaidah, pilih yang lazim pada naskah
+9. **Kelaziman bentuk.** Di antara bentuk yang sah secara kaidah, pilih yang lazim pada naskah
    sejenis. Bila satu bentuk lolos kaidah tetapi terasa aneh, ubah konstruksinya, jangan paksakan
    katanya.
-9. **Prosa terpotong.** Ukur badan naskah tanpa rekomendasi. Rata-rata kata per kalimat minimal 17,
+10. **Prosa terpotong.** Ukur badan naskah tanpa rekomendasi. Rata-rata kata per kalimat minimal 17,
    kalimat di atas 25 kata minimal 10 per 1000, dan di atas 35 kata minimal 2 per 1000. Bila di bawah
    ambang, gabungkan kalimat yang berhubungan. Ambang dan cara memperbaikinya pada [prosa](prosa.md).
-10. **Rujukan dokumen bahan.** Nama, nomor, judul, atau nama berkas dokumen bahan (LHP, notisi,
+11. **Rujukan dokumen bahan.** Nama, nomor, judul, atau nama berkas dokumen bahan (LHP, notisi,
     kertas kerja, matriks temuan) tidak boleh muncul. Yang boleh disebut hanya dokumen rujukan
     kriteria atau argumen dan dokumen objek (pola 33).
-11. **Tanda baca perekat.** Hitung titik koma di badan argumen, harus nol. Periksa setiap titik dua,
+12. **Tanda baca perekat.** Hitung titik koma di badan argumen, harus nol. Periksa setiap titik dua,
     apakah ia mengantar pemerincian daftar atau menyambung klaim dengan bukti (pola 34).
    Pemeriksaan ini wajib bila bahan berbentuk matriks temuan, karena bentuk bahan menular ke naskah.
-12. **"Bahwa" berlapis.** Hitung jumlah "bahwa" dalam satu kalimat; tiga atau lebih melanggar batas
+13. **"Bahwa" berlapis.** Hitung jumlah "bahwa" dalam satu kalimat; tiga atau lebih melanggar batas
     K2 pada [kedinasan](kedinasan.md) dan dihitung pola 35.
-13. **Basa-basi kedinasan.** Hitung frasa daftar hitam pada [kedinasan](kedinasan.md) §5. Semua
+14. **Basa-basi kedinasan.** Hitung frasa daftar hitam pada [kedinasan](kedinasan.md) §5. Semua
     kemunculan di badan naskah adalah temuan (pola 36).
-14. **Penulisan permukaan.** Periksa jabatan, instansi, peraturan, tanggal, angka, dan satuan terhadap
+15. **Penulisan permukaan.** Periksa jabatan, instansi, peraturan, tanggal, angka, dan satuan terhadap
     tabel EYD V pada [kedinasan](kedinasan.md) §6. Pemeriksaan ini manual.
 
 ## Periksa sebelum menyerahkan
 
-1. Apakah ada kalimat yang dapat dihapus tanpa menghilangkan fakta?
+1. Apakah ada kalimat yang dapat dihapus tanpa menghilangkan fakta? (Kalimat yang menyebut ulang objek
+   atau inti argumen untuk memulihkan konteks bukan calon hapus; pola 37.)
 2. Apakah setiap paragraf dibuka dengan klaim, bukan dengan pengantar?
 3. Apakah setiap angka disertai maknanya bagi pembaca?
 4. Apakah masih ada kata dari daftar di atas yang muncul lebih dari sekali?
@@ -754,6 +818,9 @@ naskah diserahkan. Pemeriksaan butir lain tetap dijalankan manual.
     rekomendasi, bukan untuk menyembunyikan pelaku bernama (K4)?
 34. Apakah penulisan jabatan, instansi, peraturan, tanggal, angka, dan satuan sudah sesuai tabel EYD V
     pada [kedinasan](kedinasan.md) §6?
+35. Apakah ada kalimat yang merujuk argumen hanya dengan "itu", "hal itu", "penyebabnya", "keduanya",
+    atau "selisihnya" (pola 37)? Sebut ulang objek atau inti argumennya; pengulangan itu bukan
+    kemubaziran.
 
 ## Audit contoh di dalam skill
 
@@ -769,10 +836,14 @@ Prosedur audit, dijalankan pada setiap contoh:
 
 1. Jalankan seluruh daftar pola pada berkas ini terhadap contoh itu, satu per satu.
 2. Jalankan empat uji narasi mekanisme pada [prosa](prosa.md) bila contohnya berbentuk mekanisme.
-3. Jalankan uji "dapatkah kalimat ini dihapus tanpa kehilangan isi" pada setiap kalimat.
+3. Jalankan uji "dapatkah kalimat ini dihapus tanpa kehilangan isi" pada setiap kalimat, kecuali
+   kalimat yang menyebut ulang objek atau inti argumen untuk memulihkan konteks (pola 37); yang
+   dibawanya konteks, bukan fakta baru.
 4. Periksa apakah contoh memuat kata dari daftar tertutup kata mubazir.
 5. Periksa apakah register contoh sesuai gerbang register, yaitu analitis formal yang padat dalam
 register kedinasan. Contoh yang terlalu santai sama salahnya dengan contoh yang terlalu kaku.
+6. Periksa setiap kata tunjuk pada contoh: apakah yang dirujuk objek atau argumen, dan apakah namanya
+   disebut pada kalimat yang sama atau kalimat sebelumnya (pola 29, 30, 37).
 
 Bila satu contoh gagal, perbaiki contohnya, jangan melonggarkan aturannya. Contoh yang gagal tetapi
 dibiarkan akan mengajarkan pelanggaran kepada setiap pembaca berikutnya.
@@ -794,7 +865,7 @@ dua yang merupakan pemakaian nyata, dan keduanya diperbaiki. Sisanya kutipan.
 
 ## Uji pembaca
 
-Sepuluh butir di atas diperiksa dari sisi penulis. Satu uji terakhir diperiksa dari sisi pembaca, dan
+Butir-butir di atas diperiksa dari sisi penulis. Satu uji terakhir diperiksa dari sisi pembaca, dan
 ini yang menentukan apakah naskah berguna.
 
 Setelah membaca sekali, pembaca harus dapat menyebut tanpa membuka ulang:

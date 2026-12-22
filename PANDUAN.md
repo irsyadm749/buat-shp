@@ -81,6 +81,9 @@ Tiga hal, dan tidak lebih kecuali bahan tidak menjawabnya:
    kalimat, dan tidak ada basa-basi dari daftar hitam seperti "adapun" atau "pada saat ini".
 9. **Penulisan permukaan.** Jabatan, instansi, nama peraturan, tanggal, angka, dan satuan mengikuti
    tabel EYD V pada `references/kedinasan.md` §6.
+10. **Rujukan pendek.** Tiap kalimat dapat dibaca sendiri. "Itu", "hal itu", "keduanya", atau
+   "penyebabnya" tidak dipakai untuk menggantikan argumen yang disebut kalimat sebelumnya; naskah
+   sudah menyebut ulang objek atau inti argumennya.
 
 ## Berkas
 
@@ -102,7 +105,7 @@ references/
   humanizer-id/                   lapisan penyuntingan prosa bahasa Indonesia (humanizer-id 1.0.0):
                                   humanizer-id.md, pola-ai.md, kaidah-eyd.md, kamus-frasa.md
 scripts/
-  uji-pola.py                     pemeriksa mekanis pola 29 sampai 36
+  uji-pola.py                     pemeriksa mekanis pola 29 sampai 37
 ```
 
 ## Yang tidak dihasilkan

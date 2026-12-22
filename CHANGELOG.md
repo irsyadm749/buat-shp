@@ -1,5 +1,82 @@
 # Riwayat Versi
 
+## 1.7.0
+
+Pola 37: rujukan pendek ke argumen; pengulangan yang memulihkan konteks bukan kemubaziran.
+
+### Temuan: pembaca dianggap menyimpan kalimat sebelumnya seperti mesin
+
+Aturan rujukan yang ada hanya menguji pembukaan paragraf (pola 29) dan penyebutan pihak (pola 30).
+Di dalam paragraf, kalimat masih boleh merujuk argumen, rangkaian sebab-akibat, atau hasil perbandingan
+hanya dengan "itu", "hal itu", "keduanya", atau "penyebabnya" meskipun antesedennya berada pada kalimat
+sebelumnya. Contoh SHP di skill sendiri memuat tiga bentuk ini:
+
+> Kedua ukuran bergerak berlawanan, dan itu tidak mungkin terjadi bila keduanya mengukur hal yang sama.
+>
+> Penyebabnya dapat dipisahkan dari pagu, karena ...
+>
+> Keduanya keadaan yang berlaku umum dan muncul setelah konstruksi.
+
+Aturan "bahasa efektif" pada `prosa.md` memperkuat kebiasaan itu dari arah lain. Daftar periksa
+menanyakan "apakah kalimat ini dapat dihapus tanpa kehilangan fakta", dan uji yang sama dipakai pada
+audit contoh. Kalimat yang hanya menyebut ulang objek atau inti argumen dianggap calon hapus karena
+tidak membawa fakta baru, padahal yang dibawanya konteks. Akibatnya naskah ditulis seolah-olah
+pembaca selalu membaca berurutan dan mengingat kalimat sebelumnya. Pembaca manusia tidak bekerja
+begitu: ia membaca berpindah bagian, melewati tabel, membuka naskah di tengah, berhenti lalu kembali.
+Perbedaan ini bukan soal kemubaziran, melainkan perbedaan ingatan manusia dan mesin atas konteks.
+
+### Aturan baru
+
+**37. Rujukan pendek ke argumen yang menuntut pembaca mengingat konteks.** "Itu", "hal ini", "hal itu",
+"hal tersebut", "keadaan itu", "keduanya", "ketiganya", "penyebabnya", "akibatnya", dan "selisihnya"
+tidak dipakai untuk menggantikan argumen, rangkaian sebab-akibat, atau hasil perbandingan, meskipun
+antesedennya berada pada kalimat yang baru saja dibaca. Ganti dengan frasa yang menyebut isinya, atau
+ulangi objek dan angkanya. "X itu" dan "X tersebut" tetap sah bila X nama objek yang spesifik dan
+disebut pada kalimat yang sama; bila objeknya lebih dari satu kalimat sebelumnya atau ada kandidat
+lain di antaranya, sebut ulang namanya. Ujinya: tutup semua kalimat sebelumnya, lalu baca kalimat itu
+sendiri.
+
+**Pengulangan yang memulihkan konteks bukan kemubaziran.** Definisi "efektif" ditambah syarat: tidak
+ada kata yang dapat dihapus tanpa mengubah makna atau tanpa memindahkan satu langkah penafsiran kepada
+pembaca. Daftar tertutup kata mubazir tetap tertutup dan tidak memuat pengulangan objek, angka, atau
+inti argumen. Uji hapus pada daftar periksa dan audit contoh tidak menjatuhkan kalimat yang menyebut
+ulang objek atau argumen untuk memulihkan konteks.
+
+### Perubahan pada berkas
+
+- `SKILL.md`: versi 1.7.0, butir rujukan diperluas menjadi antarparagraf dan antarkalimat dengan
+  prinsip ingatan manusia dan mesin, rujukan pola 37, skrip menjadi sepuluh angka.
+- `references/pola-bahasa.md`: pola 37 ditambahkan; pembuka bagian rujukan menyebut pola 37; pola 29
+  dan 31 diberi batas ke pola 37; "Yang tidak boleh disentuh" memuat pengulangan yang memulihkan
+  konteks; tabel pertentangan memuat baris "itu/hal itu/keduanya"; pemeriksaan mekanis menjadi lima
+  belas butir dengan butir 7 baru; daftar periksa menjadi 35 butir; prosedur audit contoh ditambah
+  uji kata tunjuk; "Sepuluh butir di atas" diperbaiki menjadi "Butir-butir di atas".
+- `references/prosa.md`: definisi bahasa efektif, bagian "Kejelasan rujukan mendahului keringkasan"
+  diperluas ke argumen dan ingatan pembaca, contoh kedua, dan pengecualian daftar tertutup.
+- `references/kedinasan.md`: K3 dibatasi ke objek, bukan argumen; daftar yang tetap berlaku memuat
+  pola 37.
+- `examples/shp-contoh.md`: tiga rujukan pendek diganti dengan penyebutan ulang objek atau argumen
+  ("Penyebabnya" menjadi "Penyebab penumpukan alokasi", "Keduanya keadaan" menjadi "Ketidakaktifan
+  kelompok pengelola dan belum tercatatnya sarana sebagai aset desa", ", dan itu tidak mungkin
+  terjadi" menjadi "padahal dua ukuran yang mengukur hal yang sama bergerak searah").
+- `scripts/uji-pola.py`: menambah `pola37` (kalimat di dalam paragraf yang dibuka kata tunjuk dan
+  "itu" lepas sebagai pengganti klausa sebelumnya). Keluaran menjadi sepuluh angka.
+- `README.md`, `PANDUAN.md`, `CONTRIBUTING.md`: versi, prinsip rujukan, butir pemeriksaan manusia,
+  jumlah angka.
+
+### Pengujian
+
+- `uji-pola.py` pada `examples/shp-contoh.md` sebelum perubahan: `pola37=3`; sesudah perubahan:
+  `pola29=0 pola37=0 pola30=0 karena_itu=0 disebabkan_karena=0 pola32=0 pola33=0 pola34=0 pola35=0
+  pola36=0`, kode keluar 0.
+- `pola37` diuji pada kalimat buatan: "Penyebabnya dapat dipisahkan dari pagu." (1), "Keduanya
+  bergerak berlawanan." (1), dan ", dan itu tidak mungkin terjadi" (1) menghasilkan `pola37=3`;
+  "Kedua ukuran bergerak berlawanan" dan "Karena itu rasionya membaik" tidak dihitung pola37.
+- Contoh SHP diukur dengan pengukur yang sama sebelum dan sesudah perubahan: rata-rata 20,2 menjadi
+  20,3 kata per kalimat, kalimat di atas 25 kata 11,4 menjadi 11,3 per 1000, di atas 35 kata tetap
+  2,0 per 1000. Daftar tertutup kata mubazir tidak bertambah karena pengulangan yang ditambahkan bukan
+  anggota daftar.
+
 ## 1.6.0
 
 Lapis register kedinasan: kalimat resmi lembaga yang tetap baku dan tetap bernalar.

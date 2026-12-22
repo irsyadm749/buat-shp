@@ -273,11 +273,16 @@ Ketiganya adalah bentuk matriks yang berpindah ke prosa.
 
 ## Bahasa efektif
 
-Definisi yang dipakai: **efektif berarti tidak ada kata yang dapat dihapus tanpa mengubah makna.**
-Bukan jumlah kata yang sedikit.
+Definisi yang dipakai: **efektif berarti tidak ada kata yang dapat dihapus tanpa mengubah makna atau
+tanpa memindahkan satu langkah penafsiran kepada pembaca.** Bukan jumlah kata yang sedikit.
 
 Kalimat tiga puluh kata dengan tiga syarat yang semuanya diperlukan adalah kalimat efektif. Kalimat
 dua belas kata dengan dua kata mubazir bukan kalimat efektif.
+
+Uji hapus karena itu tidak cukup bertanya apakah fakta itu masih ada di tempat lain. Pertanyaan yang
+benar: apakah pembaca masih dapat menyebut objek dan argumen yang dibahas setelah kata itu dihapus.
+Kalimat yang hanya menyebut ulang objek atau inti argumen tidak membawa fakta baru, dan justru karena
+itu ia tidak boleh dihapus: yang dibawanya adalah konteks.
 
 Peringatan: bahasa efektif hampir selalu salah diajarkan sebagai pemendekan. Bila ditafsirkan begitu,
 ia membatalkan gerbang register di atas dan mengembalikan naskah menjadi terpotong-potong.
@@ -285,12 +290,14 @@ ia membatalkan gerbang register di atas dan mengembalikan naskah menjadi terpoto
 ### Kejelasan rujukan mendahului keringkasan
 
 Satu pengecualian perlu ditulis, karena tanpa pengecualian ini aturan efektif akan dipakai untuk
-membatalkan pola 29 dan 30 pada [pola bahasa](pola-bahasa.md).
+membatalkan pola 29, 30, dan 37 pada [pola bahasa](pola-bahasa.md).
 
-Bila penggantian satu kata tunjuk dengan nama objeknya menambah lima sampai sepuluh kata, tambahan itu
-**bukan kemubaziran**. Yang diukur sebagai kemubaziran adalah daftar tertutup di bawah, bukan
-pengulangan nama pihak. Naskah pengawasan dibaca berpindah-pindah, dan setiap pengulangan nama yang
-menggantikan kata tunjuk memindahkan satu langkah tafsir dari pembaca ke penulis.
+**Pembaca manusia tidak menyimpan kalimat sebelumnya seperti mesin menyimpan penyangga.** Ia membaca
+berpindah bagian, melewati tabel, membuka naskah di tengah, berhenti lalu kembali. Karena itu
+penyebutan ulang objek, angka, atau inti argumen yang menggantikan kata tunjuk **bukan kemubaziran**,
+berapa pun kata tambahannya, termasuk bila hanya menambah satu sampai lima kata. Yang diukur sebagai
+kemubaziran adalah daftar tertutup di bawah, bukan pengulangan objek atau argumen. Setiap pengulangan
+yang menggantikan kata tunjuk memindahkan satu langkah tafsir dari pembaca ke penulis.
 
 Bandingkan:
 
@@ -299,8 +306,18 @@ Bandingkan:
 > Lebih panjang dan bersambung: Risiko kecurangan tidak tercantum dalam Pedoman dan Prosedur Sistem
 > Manajemen Risiko bukan karena kosakata kedua dokumen itu terbatas.
 
-Bentuk kedua memakai sembilan kata lebih banyak dan tetap kalimat efektif, karena tidak ada satu kata
-pun di dalamnya yang dapat dihapus tanpa menghilangkan isi.
+> Terlalu pendek: Cakupan 94,2% dan fungsionalitas 41,2%. Keduanya bergerak berlawanan.
+>
+> Menyebut ulang: Cakupan 94,2% dan fungsionalitas 41,2% bergerak berlawanan.
+
+Bentuk kedua pada contoh pertama memakai sembilan kata lebih banyak dan tetap kalimat efektif, karena
+tidak ada satu kata pun di dalamnya yang dapat dihapus tanpa menghilangkan isi. Bentuk kedua pada
+contoh kedua menambah beberapa kata, dan kata-kata itu yang membuat pembaca tidak perlu kembali ke
+kalimat sebelumnya.
+
+**Yang tidak boleh dihapus:** penyebutan ulang objek atau inti argumen yang memulihkan konteks (pola
+37). Bila sebuah kalimat dapat dihapus tanpa menghilangkan fakta tetapi pembaca kehilangan objek yang
+dibahas, kalimat itu bukan calon hapus.
 
 ### Daftar tertutup kata mubazir
 
@@ -347,7 +364,9 @@ Tiga entri paling sering menjadi positif palsu dan perlu pertimbangan, bukan pen
   ("forum merupakan satu-satunya jalur").
 - **adanya.** Hampir selalu mubazir. Bila kalimat memerlukan subjek, sebut pelakunya.
 
-Yang tidak dihitung: kata yang sama ketika ia menjadi istilah teknis atau bagian nama resmi.
+Yang tidak dihitung: kata yang sama ketika ia menjadi istilah teknis atau bagian nama resmi, dan
+pengulangan nama objek, angka, atau inti argumen yang menggantikan kata tunjuk (pola 37). Daftar ini
+tertutup dan tidak memuat keduanya; pengulangan yang memulihkan konteks bukan kemubaziran.
 
 ## Contoh prosa yang dituju
 

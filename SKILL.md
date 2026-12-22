@@ -7,7 +7,7 @@ description: |
   menulis Ringkasan Eksekutif dan Rekomendasi Strategis. Pakai saat pengguna menyebut
   SHP, sintesa hasil pengawasan, sintesis temuan, atau meminta banyak temuan
   pengawasan digabung menjadi satu naskah sintesa.
-version: 1.6.0
+version: 1.7.0
 ---
 
 # Menyusun Sintesa Hasil Pengawasan
@@ -209,7 +209,7 @@ kalimat, lalu ulangi pada tingkat bagian: baca hanya kalimat pertama setiap bena
 lalu hanya kalimat terakhirnya. Rasa mekanis hampir selalu berasal dari lintasan kedua ini, bukan
 dari pilihan kata.
 
-Sesudah pola 1 sampai 36, jalankan lapisan [humanizer-id](references/humanizer-id/humanizer-id.md):
+Sesudah pola 1 sampai 37, jalankan lapisan [humanizer-id](references/humanizer-id/humanizer-id.md):
 katalog pola tulisan AI bahasa Indonesia P-01 sampai P-40, kaidah EYD V dan KBBI, serta kamus frasa.
 Urutan prioritasnya mengikat: aturan isi dan bentuk baku SHP lebih dahulu, lalu sampel tulisan
 pengguna atau gaya selingkung instansi, lalu kaidah EYD dan KBBI, lalu lapis register kedinasan, lalu
@@ -227,10 +227,14 @@ penulisan jabatan, instansi, peraturan, tanggal, angka, serta satuan mengikuti E
 itu tidak menghidupkan kata mubazir, "adapun", "dalam rangka untuk", atau "sehubungan dengan hal
 tersebut"; daftarnya pada tabel pelonggaran K1 sampai K10 dan daftar hitam di berkas itu.
 
-**Periksa juga rujukan antarparagraf.** Baca setiap paragraf dengan menutup paragraf sebelumnya, lalu
-tanyakan apakah pembaca dapat menyebut apa yang dibahas. Paragraf yang dibuka dengan "Ketiadaan itu",
-"Hal tersebut", "Penyebabnya", atau "Kedua kelompok" memutus konteks meskipun kalimatnya benar, dan
-harus dibuka ulang dengan menyebut objeknya. Aturannya pada pola 29 dan 30.
+**Periksa juga rujukan antarparagraf dan antarkalimat.** Baca setiap paragraf dengan menutup paragraf
+sebelumnya, lalu baca setiap kalimat dengan menutup kalimat sebelumnya. Paragraf yang dibuka dengan
+"Ketiadaan itu", "Hal tersebut", "Penyebabnya", atau "Kedua kelompok" memutus konteks meskipun
+kalimatnya benar, dan harus dibuka ulang dengan menyebut objeknya. Kalimat yang merujuk argumen hanya
+dengan "itu", "hal itu", "keduanya", atau "selisihnya" juga memutus konteks; ulangi inti argumennya.
+Pembaca manusia tidak menyimpan kalimat sebelumnya seperti mesin, dan pengulangan objek atau argumen
+itu bukan kemubaziran. Aturannya pada pola 29, 30, dan 37, serta bagian "Kejelasan rujukan mendahului
+keringkasan" pada [prosa](references/prosa.md).
 
 **Periksa arah sebab-akibat.** "Karena itu" yang diselipkan di tengah kalimat tidak menyatakan arah:
 ia dapat berarti "oleh sebab itu" maupun "karena hal itu". Tulis arahnya eksplisit, dan sesuaikan
@@ -309,7 +313,8 @@ Delapan aturan ini berasal dari kesalahan yang paling sering muncul pada naskah 
 ## Berkas rujukan
 
 - [prosa](references/prosa.md): gerbang register, alur AREL, kalimat deduktif, bahasa efektif dengan
-daftar tertutup kata mubazir, contoh prosa, tiga jenis transisi, tabel penempatan, prinsip
+daftar tertutup kata mubazir, kejelasan rujukan mendahului keringkasan, contoh prosa, tiga jenis
+transisi, tabel penempatan, prinsip
   menunjukkan bukan menyangkal.
 - [kedinasan](references/kedinasan.md): dasar yang mengikat (EYD V, UU 24/2009, Perpres 63/2019),
   ciri kalimat kedinasan, tabel pelonggaran K1 sampai K10, formula per posisi, leksikon resmi,
@@ -322,7 +327,8 @@ daftar tertutup kata mubazir, contoh prosa, tiga jenis transisi, tabel penempata
   konflik, data tambahan, referensi online, sitasi dan penyebutan dokumen.
 - [mutu argumen](references/mutu-argumen.md): tiga belas penyaring dan contoh kegagalan.
 - [pola bahasa](references/pola-bahasa.md): daftar pembersihan, pola tingkat bagian, pola rujukan
-  dan arah sebab-akibat (nama pihak, penyambungan paragraf, bentuk sebab-akibat eksplisit), verba
+  dan arah sebab-akibat (nama pihak, penyambungan paragraf, rujukan pendek ke argumen, bentuk
+  sebab-akibat eksplisit), verba
   atribusi, lapisan humanizer-id beserta penyelesaian pertentangan, uji pembaca.
 - [humanizer-id](references/humanizer-id/humanizer-id.md): lapisan penyuntingan prosa bahasa
   Indonesia: pola tulisan AI P-01 sampai P-40 (`pola-ai.md`), kaidah EYD V dan KBBI
@@ -330,14 +336,14 @@ daftar tertutup kata mubazir, contoh prosa, tiga jenis transisi, tabel penempata
 
 ## Skrip
 
-- `scripts/uji-pola.py`: pemeriksa mekanis pola 29, 30, 31, 32, 33, 34, 35, dan 36. Pustaka standar
-  Python 3.8 atau lebih baru, tanpa paket luar.
+- `scripts/uji-pola.py`: pemeriksa mekanis pola 29, 30, 31, 32, 33, 34, 35, 36, dan 37. Pustaka
+  standar Python 3.8 atau lebih baru, tanpa paket luar.
 
   ```bash
   python scripts/uji-pola.py naskah.md
   ```
 
-  Keluaran satu baris berisi sembilan angka, dan kode keluar 1 bila ada temuan. Opsi `--batas` mengubah
+  Keluaran satu baris berisi sepuluh angka, dan kode keluar 1 bila ada temuan. Opsi `--batas` mengubah
   judul yang menandai awal rekomendasi, dan `--kecualikan REGEX` menambah pola yang tidak dihitung.
   Skrip ini memeriksa bentuk permukaan, bukan mutu argumen; tiga belas penyaring dan uji pembaca tetap
   dijalankan manual.

@@ -69,7 +69,7 @@ berlaku penuh.
 |---|---|---|---|---|
 | K1 | Pembuka formula | Pola 1 melarang pembuka yang hanya mengumumkan | "Hasil pengawasan menunjukkan bahwa ...", "Berdasarkan hasil pengawasan, ...", "Pengawasan atas ... menunjukkan bahwa ..." sah sebagai kalimat pertama benang | Paling banyak satu per benang, dan kalimatnya wajib memuat klaim. Bila semua benang dibuka dengan formula yang sama, pertahankan paling banyak dua dan buka benang lain langsung dengan klaimnya (pola 15). Kalimat tanpa isi seperti "diketahui beberapa hal sebagai berikut" tetap dilarang. |
 | K2 | "bahwa" berlapis | kalimat bertingkat dipecah | Dua "bahwa" dalam satu kalimat sah | Tiga "bahwa" dalam satu kalimat dilarang (pola 35). |
-| K3 | "tersebut", "dimaksud" | Pola 29 dan 30 melarang kata tunjuk | Sah di dalam kalimat bila rujukannya tunggal dan disebut dalam kalimat itu atau kalimat sebelumnya; "sebagaimana dimaksud" wajib menyebut pasal atau dokumen yang dirujuk | Tetap dilarang membuka paragraf (pola 29). "Hal tersebut" yang merujuk seluruh paragraf sebelumnya tetap dilarang. "Yang bersangkutan" tidak dipakai untuk pihak yang dapat disebut namanya (pola 30). |
+| K3 | "tersebut", "dimaksud" | Pola 29 dan 30 melarang kata tunjuk | Sah di dalam kalimat untuk objek yang disebut namanya pada kalimat itu atau kalimat sebelumnya, bukan untuk argumen (pola 37); "sebagaimana dimaksud" wajib menyebut pasal atau dokumen yang dirujuk | Tetap dilarang membuka paragraf (pola 29). "Hal tersebut" yang merujuk seluruh paragraf sebelumnya tetap dilarang, dan rujukan pendek ke argumen dilarang di setiap kalimat (pola 37). "Yang bersangkutan" tidak dipakai untuk pihak yang dapat disebut namanya (pola 30). |
 | K4 | Pasif impersonal | `verba.md` §4 memperbaiki semua pasif tanpa pelaku | Sah pada kalimat lingkup atau metode, penilaian umum, batas, dan rekomendasi: "Pengujian dilakukan terhadap 386 sarana", "belum ditetapkan", "perlu diuji lebih lanjut", "agar dilaksanakan" | Tetap dilarang untuk menyembunyikan pelaku bernama yang sudah diketahui dari bahan. "Telah dilakukan perbaikan" tetap menjadi "pemerintah kabupaten memperbaiki". |
 | K5 | Nominalisasi | dikurangi | "pelaksanaan", "penyusunan", "penetapan", "pemanfaatan", "penyelenggaraan" sah sebagai subjek atau objek kalimat | Tidak berlapis, dan tidak dibungkus verba "melakukan" ("melakukan penyusunan" tetap menjadi "menyusun"). |
 | K6 | Penghubung resmi | "oleh karena itu" dan "dengan demikian" dihapus bila berulang | Sah bila hubungan logisnya nyata, paling banyak satu per benang. "Selain itu" dan "lebih lanjut" ikut sah dengan batas yang sama | Tidak dua penghubung berurutan, tidak di setiap paragraf, dan tidak menggantikan reasoning. "Adapun" tetap dilarang. |
@@ -179,6 +179,8 @@ Bagian ini mengikat penuh dan tidak dilonggarkan lapisan mana pun.
 - Pola 26 sampai 28: penilaian wajib bertolok ukur, kata pembatas penilaian diperiksa, keharusan di
   luar bagian rekomendasi dilarang.
 - Pola 29 dan 30: paragraf tidak dibuka dengan kata tunjuk, dan pihak disebut namanya.
+- Pola 37: kalimat tidak merujuk argumen hanya dengan "itu", "hal itu", atau "keduanya"; objek atau
+  inti argumennya disebut ulang. Pengulangan itu bukan kemubaziran.
 - Pola 34: titik koma nol di badan argumen, titik dua hanya untuk pemerincian daftar.
 - Ragam lisan dan sapaan: "kita", "Anda", "bisa", "soal", "kok", "sih" tidak dipakai.
 - Judul benang tetap pernyataan temuan yang dapat dibantah, bukan label topik.
