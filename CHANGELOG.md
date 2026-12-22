@@ -1,5 +1,66 @@
 # Riwayat Versi
 
+## 1.5.0
+
+Pola 34: titik dua dan titik koma bukan perekat argumen; titik koma nol di badan argumen.
+
+### Temuan: argumen dirakit dengan titik dua dan titik koma
+
+Naskah SHP lima BUMD memakai 48 titik koma atau 11,0 per 1.000 kata dan 15 titik dua. Sebanyak 40
+dari 72 blok prosa memakai salah satunya. Contoh SHP di skill sendiri hanya memakai 3,3 titik koma
+per 1.000 kata, sehingga gejala ini bukan bawaan contoh melainkan akibat cara skill mengajarkan
+perakitan kalimat.
+
+Bentuk yang muncul seperti ini:
+
+> Kapasitas risiko belum ditetapkan pada kelima BUMD: parameter kapasitas risiko berada pada Fase 1
+> di tiga BUMD dan Fase 2 di dua BUMD.
+
+> Tidak satu pun dari kelima BUMD menetapkan kriteria dan ambang batas eskalasi risiko dari Direksi
+> kepada Dewan Komisaris atau Dewan Pengawas; parameter eskalasi permasalahan kepada Dewan
+> Komisaris/Dewan Pengawas berada pada Fase 1 di dua BUMD dan Fase 2 di tiga BUMD.
+
+Titik dua dan titik koma sah menurut kaidah, tetapi di badan argumen keduanya merapatkan klaim,
+bukti, dan akibat menjadi satu kalimat. Register naskah kedinasan menuntut hubungan antarklausa
+dinyatakan dengan kata penghubung atau anak kalimat. Penyebab langsungnya ada di `references/prosa.md`:
+"titik dua untuk membuka rincian" tercantum sebagai salah satu dari tiga cara menyambung klaim dan
+bukti, dan tidak ada aturan yang membatasi fungsi tanda baca.
+
+### Aturan baru
+
+**34. Titik dua dan titik koma sebagai perekat argumen.** Di badan argumen, hubungan klaim, bukti,
+sebab, dan akibat dinyatakan dengan kata penghubung atau anak kalimat, atau dipecah menjadi dua
+kalimat. Titik koma di badan argumen harus nol. Titik dua hanya untuk mengantar pemerincian yang
+benar-benar berupa daftar, menutup label atau kolom, atau mengantar kutipan langsung. Titik koma
+hanya untuk daftar bertingkat yang butirnya sudah memuat koma. Aturan ini berlaku juga pada
+Ringkasan Eksekutif.
+
+### Perubahan pada berkas
+
+- `SKILL.md`: versi 1.5.0, butir "Periksa tanda baca perekat" pada lintasan kedua, rujukan pola 34.
+- `references/prosa.md`: "titik dua untuk membuka rincian" dicabut dari cara menyambung klaim dan
+  bukti. Bagian baru "Tanda baca bukan perekat argumen" memuat aturan dan contoh sebelum-sesudah.
+  Dua contoh prosa yang memakai titik dua atau titik koma sebagai perekat ikut diperbaiki.
+- `references/pola-bahasa.md`: pola 34 ditambahkan, daftar periksa dan pemeriksaan mekanis
+  disesuaikan, contoh titik koma pada kutipan yang sah dibersihkan.
+- `examples/shp-contoh.md`: titik dua dan titik koma yang menjadi perekat argumen diubah menjadi
+  kalimat dengan konjungsi atau dipecah. Pemerincian daftar dan label tetap.
+- `scripts/uji-pola.py`: menghitung tujuh angka. Angka ketujuh, `pola34`, adalah jumlah titik koma
+  di badan argumen ditambah titik dua yang diikuti klausa berpredikat, bukan pemerincian daftar.
+- `README.md` dan `PANDUAN.md`: versi, prinsip tanda baca, butir pemeriksaan manusia.
+
+### Pengujian
+
+- `uji-pola.py` pada `examples/shp-contoh.md`: `pola29=0 pola30=0 karena_itu=0 disebabkan_karena=0
+  pola32=0 pola33=0 pola34=0`, kode keluar 0.
+- `uji-pola.py` pada naskah SHP lima BUMD sebelum penyuntingan: `pola34=46`. Pola terdeteksi pada
+  naskah nyata, bukan hanya pada contoh.
+- `uji-pola.py` pada `examples/bahan-contoh.md` tetap menghasilkan `pola33=1` (frasa "matriks
+  temuan" pada bahan mentah) dan `pola34=4`; berkas itu bahan, bukan naskah SHP, sehingga tidak
+  dijadikan patokan kelulusan.
+- Naskah SHP lima BUMD belum disunting pada versi ini; penyuntingan naskah menyusul setelah skill
+  diperbarui.
+
 ## 1.4.0
 
 Pola 33: dokumen bahan tidak disebut sebagai sumber; rujukan hanya untuk dokumen kriteria,

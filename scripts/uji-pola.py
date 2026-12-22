@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Pemeriksa mekanis pola bahasa pada naskah sintesa.
 
-Menghitung lima hal yang paling sering lolos pada naskah sintesa, dan yang paling
+Menghitung enam hal yang paling sering lolos pada naskah sintesa, dan yang paling
 mudah diperiksa dengan mesin:
 
 1. Paragraf yang dibuka kata tunjuk tanpa menyebut objeknya (pola 29).
@@ -10,12 +10,14 @@ mudah diperiksa dengan mesin:
 4. "disebabkan karena" yang tidak baku; bentuk bakunya "disebabkan oleh".
 5. Rujukan ke dokumen bahan (pola 33): nama atau nomor LHP, notisi, kertas kerja, matriks temuan,
    laporan hasil evaluasi/penilaian/pemeriksaan, dan nama berkas dokumen.
+6. Tanda baca perekat argumen (pola 34): titik koma di badan argumen dan titik dua yang diikuti
+   klausa berpredikat, bukan pemerincian daftar.
 
 Ketergantungan: pustaka standar Python 3.8 atau lebih baru. Tidak ada paket luar.
 
     python scripts/uji-pola.py naskah.md
 
-Keluaran berupa satu baris berisi enam angka. Skrip keluar dengan kode 1 bila ada
+Keluaran berupa satu baris berisi tujuh angka. Skrip keluar dengan kode 1 bila ada
 temuan, sehingga dapat dipakai pada pemeriksaan otomatis sebelum naskah diserahkan.
 
 Pilihan:
@@ -27,7 +29,7 @@ Pilihan:
                        memang memuat kata umum. Dapat diulang.
 
 Skrip ini memeriksa bentuk permukaan, bukan mutu argumen. Naskah yang bersih pada
-keenam angka ini belum tentu baik, tetapi naskah yang kotor pada salah satunya
+ketujuh angka ini belum tentu baik, tetapi naskah yang kotor pada salah satunya
 pasti perlu disunting. Penyaring mutu argumen dan uji pembaca tetap dijalankan
 secara manual.
 """
@@ -71,6 +73,17 @@ DOKUMEN_BAHAN = re.compile(
     r"|\bDiagnostic\s+Assessment\b|\bPE\.\d{2}\.\d{2}/LHP\b|\b[\w-]+\.(?:docx?|pdf|xlsx)\b",
     re.IGNORECASE,
 )
+
+# Pola 34: tanda baca perekat argumen. Titik koma di badan argumen dihitung, dan titik dua
+# dihitung bila sesudahnya ada klausa berpredikat, bukan pemerincian daftar.
+PREDIKAT = re.compile(
+    r"(?<![A-Za-z])(berada|adalah|merupakan|memiliki|tidak|belum|telah|sudah|dapat|harus|akan|"
+    r"menunjukkan|mencakup|meliputi|dilakukan|ditetapkan|terdapat|menjadi|menyebabkan|disebabkan|"
+    r"mencapai|memperoleh|berjumlah|berkisar|terjadi|tumbuh|menurun|naik|turun|berlaku|wajib|"
+    r"memerlukan|membutuhkan|terdiri|berisi|memakai|menggunakan|menyatakan)(?![A-Za-z])",
+    re.IGNORECASE,
+)
+PEMISAH_KLAUSA = re.compile(r"(?<=[.!?;])[ \t]+")
 
 # Pola 32: verba atribusi yang menggeser pelaku penilaian.
 ATRIBUSI_GESER = re.compile(r"(?<![A-Za-z])(mencatat|mencatatkan)(?![A-Za-z])", re.IGNORECASE)
@@ -136,6 +149,22 @@ def hitung_dokumen_bahan(badan: str) -> int:
     return jumlah
 
 
+def hitung_tanda_perekat(badan: str) -> int:
+    """Menghitung titik koma dan titik dua perekat argumen (pola 34) pada prosa."""
+    jumlah = 0
+    for baris in badan.splitlines():
+        isi = baris.strip()
+        if not isi or isi.startswith(BUKAN_PROSA):
+            continue
+        jumlah += isi.count(";")
+        for m in re.finditer(r":[ \t]+", isi):
+            ekor = isi[m.end():]
+            ekor = PEMISAH_KLAUSA.split(ekor)[0]
+            if PREDIKAT.search(ekor):
+                jumlah += 1
+    return jumlah
+
+
 def hitung_atribusi(badan: str) -> int:
     """Menghitung verba atribusi yang menggeser pelaku penilaian pada prosa."""
     jumlah = 0
@@ -160,7 +189,7 @@ def hitung_sebutan_umum(badan: str, kecuali: list[re.Pattern]) -> int:
 
 def main() -> int:
     parser = argparse.ArgumentParser(
-        description="Periksa pola 29, 30, 31, 32, dan 33 pada naskah sintesa."
+        description="Periksa pola 29, 30, 31, 32, 33, dan 34 pada naskah sintesa."
     )
     parser.add_argument("naskah", help="berkas Markdown yang diperiksa")
     parser.add_argument(
@@ -199,14 +228,15 @@ def main() -> int:
     salah = len(BENTUK_SALAH.findall(badan))
     atribusi = hitung_atribusi(badan)
     dokumen = hitung_dokumen_bahan(badan)
+    perekat = hitung_tanda_perekat(badan)
 
     print(
         f"pola29={pembuka}  pola30={umum}  "
         f"karena_itu={arah}  disebabkan_karena={salah}  "
-        f"pola32={atribusi}  pola33={dokumen}"
+        f"pola32={atribusi}  pola33={dokumen}  pola34={perekat}"
     )
 
-    if pembuka or umum or arah or salah or atribusi or dokumen:
+    if pembuka or umum or arah or salah or atribusi or dokumen or perekat:
         print(
             "temuan: perbaiki sebelum menyerahkan. "
             "Aturan tiap pola pada references/pola-bahasa.md.",

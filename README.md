@@ -1,6 +1,6 @@
 # buat-shp
 
-**Versi 1.4.0.** Riwayat perubahan dan hasil uji ada pada [CHANGELOG](CHANGELOG.md).
+**Versi 1.5.0.** Riwayat perubahan dan hasil uji ada pada [CHANGELOG](CHANGELOG.md).
 
 Skill untuk menyusun **Sintesa Hasil Pengawasan (SHP)** dari bahan pengawasan: LHP, matriks temuan,
 laporan evaluasi, atau data pendukung lain.
@@ -98,7 +98,7 @@ examples/
   bahan-contoh.md                   masukan contoh (karangan)
   shp-contoh.md                     keluaran dari masukan itu
 scripts/
-  uji-pola.py                       pemeriksa mekanis pola 29, 30, 31, 32, dan 33
+  uji-pola.py                       pemeriksa mekanis pola 29, 30, 31, 32, 33, dan 34
 ```
 
 ## Prinsip yang ditanam
@@ -122,8 +122,12 @@ dokumen bahan.
 **Bahasa analitis formal, bukan bahasa pendek.** Kepadatan dan kalimat beranak kalimat dipertahankan.
 Daftar periksa dipakai untuk membuang kalimat yang tidak menambah fakta, bukan untuk memendekkan naskah.
 
+**Titik dua dan titik koma bukan perekat argumen.** Di badan argumen titik koma nol. Titik dua hanya
+untuk pemerincian daftar, label, atau kutipan. Hubungan klaim, bukti, dan akibat dinyatakan dengan
+kata penghubung atau anak kalimat, atau dipecah menjadi kalimat utuh.
+
 **Lapisan humanizer-id.** Pola tulisan AI berbahasa Indonesia (`humanizer-id`) dipakai pada lintasan
-kedua, sesudah pola bahasa 1–33. Urutan prioritasnya: aturan isi dan bentuk baku SHP lebih dahulu,
+kedua, sesudah pola bahasa 1–34. Urutan prioritasnya: aturan isi dan bentuk baku SHP lebih dahulu,
 lalu kaidah EYD V dan KBBI, lalu gerbang register formal analitis, baru pola humanizer-id. Titik
 pertentangan diselesaikan pada tabel di `references/pola-bahasa.md`.
 

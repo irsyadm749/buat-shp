@@ -132,15 +132,15 @@ Bandingkan:
 
 > Lemah: Alokasi sarana tidak mengikuti kebutuhan.
 
-> Kuat: Alokasi sarana belum mengikuti kebutuhan: 84 desa memiliki dua sarana atau lebih dalam radius
-> 500 meter, sementara 39 desa belum terlayani.
+> Kuat: Alokasi sarana belum mengikuti kebutuhan karena 84 desa memiliki dua sarana atau lebih dalam
+> radius 500 meter, sementara 39 desa belum terlayani.
 
 Yang kedua sekaligus menyatakan klaim dan buktinya, dan tetap deduktif karena klaimnya berada di awal.
 
 ### Deduktif dan variasi tidak bertabrakan
 
 Posisi klaim tetap di depan, tetapi **wujud permukaannya** boleh berbeda: angka, kasus, syarat,
-perbandingan, atau titik dua yang membuka rincian. Yang dilarang adalah lima bagian yang dibuka dengan
+perbandingan, atau keterangan sebab. Yang dilarang adalah lima bagian yang dibuka dengan
 pola kalimat yang sama, bukan klaim yang datang lebih awal.
 
 ## Deskriptif, evaluatif, dan normatif
@@ -216,11 +216,38 @@ Bentuk yang perlu digabung, dengan contoh dari uji:
 > Terpotong: Kapasitas verifikasi tidak memadai. Tersedia 412 pendamping untuk 1.284.000 rumah tangga,
 > rasio 1:3.117. Standar yang dirujuk 1:400 sampai 1:600.
 >
-> Digabung: Kapasitas verifikasi tidak memadai: tersedia 412 pendamping untuk 1.284.000 rumah tangga,
-> rasio 1:3.117, sedangkan standar yang dirujuk 1:400 sampai 1:600.
+> Digabung: Kapasitas verifikasi tidak memadai karena tersedia 412 pendamping untuk 1.284.000 rumah
+> tangga, rasio 1:3.117, sedangkan standar yang dirujuk 1:400 sampai 1:600.
 
-Tiga cara menyambung yang dipakai pada contoh di atas: titik dua untuk membuka rincian, kata sambung
-pertentangan untuk klaim yang dibatasi, dan anak kalimat untuk keterangan pembanding.
+Tiga cara menyambung yang dipakai pada contoh di atas adalah anak kalimat sebab, kata sambung
+pertentangan untuk klaim yang dibatasi, dan keterangan pembanding.
+
+### Tanda baca bukan perekat argumen
+
+Titik dua dan titik koma tidak dipakai untuk merapatkan klaim, bukti, dan akibat di badan argumen.
+Titik dua hanya untuk mengantar pemerincian yang benar-benar berupa daftar, menutup label atau kolom,
+atau mengantar kutipan langsung. Titik koma hanya untuk daftar bertingkat yang butirnya sudah memuat
+koma. Di badan argumen, titik koma nol.
+
+> Mekanis: Kapasitas risiko belum ditetapkan pada kelima BUMD: parameter kapasitas risiko berada pada
+> Fase 1 di tiga BUMD dan Fase 2 di dua BUMD.
+>
+> Mengalir: Kapasitas risiko belum ditetapkan pada kelima BUMD karena parameter kapasitas risiko
+> berada pada Fase 1 di tiga BUMD dan Fase 2 di dua BUMD.
+
+> Mekanis: Tidak satu pun dari kelima BUMD menetapkan kriteria dan ambang batas eskalasi risiko dari
+> Direksi kepada Dewan Komisaris atau Dewan Pengawas; parameter eskalasi permasalahan kepada Dewan
+> Komisaris/Dewan Pengawas berada pada Fase 1 di dua BUMD dan Fase 2 di tiga BUMD.
+>
+> Mengalir: Tidak satu pun dari kelima BUMD menetapkan kriteria dan ambang batas eskalasi risiko dari
+> Direksi kepada Dewan Komisaris atau Dewan Pengawas. Parameter eskalasi permasalahan kepada Dewan
+> Komisaris atau Dewan Pengawas berada pada Fase 1 di dua BUMD dan Fase 2 di tiga BUMD.
+
+> Pemerincian yang sah: Penilaian mencakup lima aspek dimensi: Budaya dan Kapabilitas Risiko,
+> Organisasi dan Tata Kelola Risiko, Kerangka Risiko dan Kepatuhan, Proses dan Kontrol Risiko, serta
+> Model, Data, dan Teknologi Risiko.
+
+Aturannya pada pola 34 di [pola bahasa](pola-bahasa.md).
 
 **Yang tidak boleh dilakukan:** menambah kata hiasan, memperpanjang dengan sinonim, atau menyisipkan
 keterangan yang tidak ada di bahan. Kalimat menjadi panjang tanpa bertambah isinya, dan itu
@@ -346,7 +373,7 @@ Inilah beda antara menyebut angka dan menafsirkan angka.
 > Sarana tidak terpelihara karena serah terima aset tidak selesai. Hingga akhir 2025 baru 412 dari
 > 1.284 sarana berstatus aset desa, dari 1.102 kelompok pengelola 359 sudah tidak aktif, dan 565
 > sarana tidak memiliki petugas tetap. Kabupaten menyiapkan dokumen serah terima, dan dokumen itu
-> tidak selalu rampung; selama aset tercatat kabupaten, desa tidak dapat mengalokasikan dana desa
+> tidak selalu rampung. Selama aset tercatat kabupaten, desa tidak dapat mengalokasikan dana desa
 > untuk pemeliharaan, dan kelompok pengelola tidak memiliki dasar memungut iuran atas aset yang bukan
 > miliknya. Kelompok yang tidak dapat memungut iuran kehilangan alasan untuk tetap aktif, sehingga
 > pengurusnya berhenti dan sarana kehilangan petugas. Kerusakan yang kemudian terjadi berlangsung

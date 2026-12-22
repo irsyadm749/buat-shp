@@ -14,8 +14,8 @@ Mulai versi 1.3.0, pola tulisan AI berbahasa Indonesia diambil dari skill `human
 penuh ada di folder itu: `humanizer-id.md`, `pola-ai.md` (P-01 sampai P-40), `kaidah-eyd.md`, dan
 `kamus-frasa.md`. Isi kaidahnya tidak diubah; hanya jalur rujukannya yang disesuaikan.
 
-Lapisan ini diterapkan pada lintasan kedua, sesudah pola 1 sampai 33. Keduanya bekerja pada tingkat
-berbeda: pola 1–33 mengatur bentuk khas naskah pengawasan (rincian, arah sebab-akibat, nama pihak,
+Lapisan ini diterapkan pada lintasan kedua, sesudah pola 1 sampai 34. Keduanya bekerja pada tingkat
+berbeda: pola 1–34 mengatur bentuk khas naskah pengawasan (rincian, arah sebab-akibat, nama pihak,
 penilaian berkriteria), sedangkan humanizer-id mengatur ciri prosa mesin yang umum (kontras hiasan,
 penutup berulang, triad, ejaan).
 
@@ -27,7 +27,7 @@ penutup berulang, triad, ejaan).
 3. **Kaidah EYD V dan KBBI pada `kaidah-eyd.md` (§27–§32) mengikat** untuk ejaan dan bentuk kata.
 4. **Gerbang register formal analitis (`prosa.md`) mengalahkan pola humanizer-id yang menurunkan
    formalitas.** Contoh: P-26 menyarankan "punya" untuk "memiliki"; pada SHP "punya" tidak dipakai.
-5. **Pola humanizer-id §1–§26 dan pola bahasa 1–33 berlaku bersama.** Bila keduanya berbeda, pakai
+5. **Pola humanizer-id §1–§26 dan pola bahasa 1–34 berlaku bersama.** Bila keduanya berbeda, pakai
    aturan yang lebih ketat; penyelesaian tiap titik ada pada tabel berikut.
 
 ### Penyelesaian pertentangan
@@ -320,9 +320,9 @@ dan tanpa kriteria ia tidak dapat diperiksa.
 
 Sebelum kata kerja atau cakupan, kata pembatas menyatakan batas, bukan penilaian, dan itu sah.
 
-> Sah: pengujian hanya mencakup parameter mikrobiologi; verifikasi hanya dapat dilakukan atas rumah
-> tangga yang menyanggah; usulan disusun hanya dari hasil musyawarah desa; kabupaten hanya menguji pada
-> saat serah terima.
+> Sah: pengujian hanya mencakup parameter mikrobiologi, verifikasi hanya dapat dilakukan atas rumah
+> tangga yang menyanggah, usulan hanya disusun dari hasil musyawarah desa, dan kabupaten hanya menguji
+> pada saat serah terima.
 
 Keempatnya menjawab "sebatas apa", bukan "apakah cukup". Pembaca dapat memeriksanya tanpa perlu
 tolok ukur, karena batasnya dinyatakan.
@@ -336,8 +336,8 @@ Yang dilarang hanya bentuk yang diikuti penilaian mutu:
 
 Yang dibiarkan adalah bentuk yang diikuti keadaan atau kemampuan yang dapat diperiksa:
 
-> Dibiarkan: belum memiliki peraturan desa tentang tarif; belum menyampaikan laporan biaya; belum
-> memiliki petugas tetap; belum dapat disimpulkan; belum dapat dipertanggungjawabkan; belum cukup untuk
+> Dibiarkan: belum memiliki peraturan desa tentang tarif, belum menyampaikan laporan biaya, belum
+> memiliki petugas tetap, belum dapat disimpulkan, belum dapat dipertanggungjawabkan, belum cukup untuk
 > menyimpulkan hubungan sebab-akibat.
 
 Bentuk kedua menyatakan keadaan atau batas kemampuan, dan pembaca dapat membuktikan atau membantahnya
@@ -362,7 +362,7 @@ pertama melompat langsung ke tindakan, sehingga pembaca tidak tahu mengapa tinda
 Kata yang sama dapat menyatakan keharusan tindakan atau keniscayaan logis. Yang kedua sah, dan justru
 merupakan bentuk reasoning yang baik.
 
-> Keniscayaan logis, sah: Dua ukuran yang mengukur hal yang sama seharusnya bergerak searah; keduanya
+> Keniscayaan logis, sah: Dua ukuran yang mengukur hal yang sama seharusnya bergerak searah, sedangkan keduanya
 > di sini bergerak berlawanan, sehingga keduanya mengukur hal berbeda.
 >
 > Keniscayaan logis, sah: Karena penjelasan yang bersifat lokal tidak dapat menerangkan pola yang
@@ -546,6 +546,43 @@ Batas pola ini: nama lembaga penilai (misalnya BPKP Perwakilan Provinsi DKI Jaka
 disebut bila memang perlu menyatakan siapa yang menilai. Yang dilarang adalah nama, nomor, judul, dan
 nama berkas dokumen yang menjadi bahan naskah.
 
+**34. Titik dua dan titik koma sebagai perekat argumen.** "Kapasitas risiko belum ditetapkan pada
+kelima BUMD: parameter kapasitas risiko berada pada Fase 1 di tiga BUMD." "Tidak satu pun dari
+kelima BUMD menetapkan kriteria dan ambang batas eskalasi risiko; parameter eskalasi berada pada
+Fase 1 di dua BUMD." Titik dua dan titik koma sah menurut kaidah, tetapi di badan argumen keduanya
+merapatkan klaim, bukti, dan akibat ke dalam satu kalimat. Hubungan antarklausa dinyatakan dengan
+kata penghubung atau anak kalimat, atau dipecah menjadi dua kalimat.
+
+Titik dua hanya dipakai untuk (a) mengantar pemerincian yang benar-benar berupa daftar, (b) menutup
+label atau kolom, dan (c) mengantar kutipan langsung. Titik koma hanya dipakai untuk daftar bertingkat
+yang butirnya sudah memuat koma. Di badan argumen, jumlah titik koma nol.
+
+> Perekat: Kapasitas risiko belum ditetapkan pada kelima BUMD: parameter kapasitas risiko berada
+> pada Fase 1 di tiga BUMD dan Fase 2 di dua BUMD.
+>
+> Mengalir: Kapasitas risiko belum ditetapkan pada kelima BUMD karena parameter kapasitas risiko
+> berada pada Fase 1 di tiga BUMD dan Fase 2 di dua BUMD.
+
+> Perekat: Tidak satu pun dari kelima BUMD menetapkan kriteria dan ambang batas eskalasi risiko dari
+> Direksi kepada Dewan Komisaris atau Dewan Pengawas; parameter eskalasi permasalahan kepada Dewan
+> Komisaris/Dewan Pengawas berada pada Fase 1 di dua BUMD dan Fase 2 di tiga BUMD.
+>
+> Mengalir: Tidak satu pun dari kelima BUMD menetapkan kriteria dan ambang batas eskalasi risiko
+> dari Direksi kepada Dewan Komisaris atau Dewan Pengawas. Parameter eskalasi permasalahan kepada
+> Dewan Komisaris atau Dewan Pengawas berada pada Fase 1 di dua BUMD dan Fase 2 di tiga BUMD.
+
+> Pemerincian yang sah: Penilaian mencakup lima aspek dimensi: Budaya dan Kapabilitas Risiko,
+> Organisasi dan Tata Kelola Risiko, Kerangka Risiko dan Kepatuhan, Proses dan Kontrol Risiko, serta
+> Model, Data, dan Teknologi Risiko.
+
+Uji: ganti tanda baca itu dengan kata sambung yang sesuai ("karena", "sehingga", "sedangkan",
+"tetapi") atau titik. Bila kalimat tetap utuh dan maknanya sama, tanda baca itu perekat dan harus
+dibuang.
+
+Batas pola ini: daftar resmi bernomor, tabel, kolom formulir, dan kepala nota tetap memakai titik dua
+serta titik koma menurut kaidahnya. Yang dibatasi adalah prosa badan argumen, termasuk Ringkasan
+Eksekutif.
+
 ## Yang tidak boleh disentuh
 
 - Angka, satuan, periode, penyebut, cakupan. Jangan dibulatkan atau disederhanakan.
@@ -560,13 +597,13 @@ nama berkas dokumen yang menjadi bahan naskah.
 
 ## Pemeriksaan mekanis
 
-Sembilan hal ini di luar soal gaya, tetapi paling sering lolos dan paling mudah diperiksa.
+Sebelas hal ini di luar soal gaya, tetapi paling sering lolos dan paling mudah diperiksa.
 
-Lima di antaranya, yaitu pola 29, pola 30, pola 31, pola 32, dan pola 33, dapat diperiksa dengan
-mesin memakai `scripts/uji-pola.py`. Skrip itu menghitung paragraf yang dibuka kata tunjuk, sebutan
-umum yang menggantikan nama pihak, "karena itu" yang arahnya tidak terbaca, bentuk "disebabkan
-karena", verba atribusi "mencatat", dan rujukan ke dokumen bahan (LHP, notisi, kertas kerja, matriks
-temuan, nama berkas).
+Enam di antaranya, yaitu pola 29 sampai pola 34, dapat diperiksa dengan mesin memakai
+`scripts/uji-pola.py`. Skrip itu menghitung paragraf yang dibuka kata tunjuk, sebutan umum yang
+menggantikan nama pihak, "karena itu" yang arahnya tidak terbaca, bentuk "disebabkan karena", verba
+atribusi "mencatat", rujukan ke dokumen bahan (LHP, notisi, kertas kerja, matriks temuan, nama
+berkas), serta titik koma dan titik dua perekat argumen.
 Skrip mengeluarkan kode keluar 1 bila ada temuan, sehingga dapat dipakai sebagai penjaga sebelum
 naskah diserahkan. Pemeriksaan butir lain tetap dijalankan manual.
 
@@ -594,6 +631,8 @@ naskah diserahkan. Pemeriksaan butir lain tetap dijalankan manual.
 10. **Rujukan dokumen bahan.** Nama, nomor, judul, atau nama berkas dokumen bahan (LHP, notisi,
     kertas kerja, matriks temuan) tidak boleh muncul. Yang boleh disebut hanya dokumen rujukan
     kriteria atau argumen dan dokumen objek (pola 33).
+11. **Tanda baca perekat.** Hitung titik koma di badan argumen, harus nol. Periksa setiap titik dua,
+    apakah ia mengantar pemerincian daftar atau menyambung klaim dengan bukti (pola 34).
    Pemeriksaan ini wajib bila bahan berbentuk matriks temuan, karena bentuk bahan menular ke naskah.
 
 ## Periksa sebelum menyerahkan
@@ -647,6 +686,9 @@ naskah diserahkan. Pemeriksaan butir lain tetap dijalankan manual.
 28. Apakah naskah menyebut nama, nomor, judul, atau nama berkas dokumen bahan (LHP, notisi, kertas
     kerja, matriks temuan)? Dokumen bahan tidak disebut; yang boleh disebut hanya dokumen rujukan
     kriteria atau argumen dan dokumen objek (pola 33).
+29. Apakah ada titik koma di badan argumen, atau titik dua yang menyambung klaim dengan bukti?
+    Titik koma harus nol, dan titik dua hanya untuk pemerincian daftar, label, atau kutipan
+    (pola 34).
 
 ## Audit contoh di dalam skill
 

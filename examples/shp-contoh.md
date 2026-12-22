@@ -5,7 +5,7 @@
 ### Ringkasan Eksekutif
 
 Antara 2021 dan 2025 pemerintah membangun 1.284 sarana air minum di 214 desa pada 12 kabupaten dengan
-biaya Rp1,339 triliun. Sarana itu sebagian besar berdiri. Yang tidak tercapai adalah layanan: pada
+biaya Rp1,339 triliun. Sarana itu sebagian besar berdiri. Yang tidak tercapai adalah layanan. Pada
 akhir 2025 hanya 877 sarana atau 68,3% berfungsi penuh, dan rumah tangga yang terhubung serta menerima
 air mencapai 71,2%, sementara laporan pelaksanaan menyebut 87,4%.
 
@@ -14,13 +14,14 @@ rumah tangga yang bertempat tinggal dalam radius 500 meter dari sarana, tanpa sy
 Karena definisi itu tidak memuat syarat operasi, angka yang dilaporkan dan angka yang terverifikasi
 sebenarnya mengukur dua hal berbeda yang diberi satu nama, sehingga tidak ada yang keliru secara
 aritmetika dan selisihnya tidak pernah terbaca sebagai temuan. Kabupaten Sumba Barat Daya menunjukkan
-hal itu dengan jelas: cakupan tertinggi 94,2% dengan fungsionalitas terendah 41,2%. Kedua ukuran
+hal itu dengan jelas. Di kabupaten itu cakupan tertinggi 94,2% dan fungsionalitas terendah
+41,2%. Kedua ukuran
 bergerak berlawanan, dan itu tidak mungkin terjadi bila keduanya mengukur hal yang sama.
 
 Persoalan yang lebih menentukan terjadi setelah pekerjaan konstruksi selesai. Fungsionalitas menurun
-searah umur: sarana yang dibangun 2021 tinggal 54,1% yang berfungsi, sedangkan sarana 2024 mencapai
+searah umur karena sarana yang dibangun 2021 tinggal 54,1% yang berfungsi, sedangkan sarana 2024 mencapai
 81,2%. Penurunan itu berlaku pada seluruh 12 kabupaten tanpa kecuali, sehingga penjelasan yang bersifat
-lokal tidak memadai; yang tersisa adalah faktor yang berlaku pada semua sarana dan melekat pada waktu
+lokal tidak memadai. Yang tersisa adalah faktor yang berlaku pada semua sarana dan melekat pada waktu
 sejak pekerjaan selesai. Faktor itu adalah tidak adanya pemegang kewajiban pemeliharaan. Baru 412 dari
 1.284 sarana berstatus aset desa, 359 dari 1.102 kelompok pengelola sudah tidak aktif, dan 565 sarana
 tidak memiliki petugas tetap. Selama aset tercatat kabupaten, desa tidak dapat mengalokasikan dana
@@ -38,7 +39,7 @@ tarif yang ditinjau selisihnya tertutup pada tingkat kemampuan bayar yang wajar.
 Mutu air belum terjamin pada sarana yang dinyatakan berfungsi. Dari 386 sarana yang diuji, 72 atau
 18,7% tidak memenuhi baku mutu mikrobiologi. Pengujian dan perawatan berhenti pada titik yang sama,
 yaitu serah terima pekerjaan, sehingga penurunan mutu tidak terdeteksi. Tidak ditemukan pola dengan
-umur sarana; sarana yang dibangun 2024 juga termasuk yang gagal. Kesegaran konstruksi tidak
+umur sarana karena sarana yang dibangun 2024 juga termasuk yang gagal. Kesegaran konstruksi tidak
 menggantikan perawatan berulang.
 
 Alokasi sarana juga belum mengikuti kebutuhan. Sebanyak 84 desa memiliki dua sarana atau lebih dalam
@@ -68,7 +69,7 @@ ini.
 
 ## 1. Perencanaan usulan belum berbasis data sarana yang ada, sehingga alokasi tidak mengikuti kebutuhan
 
-Alokasi sarana belum mengikuti kebutuhan: 84 desa dari 214 desa sasaran memiliki dua sarana atau lebih
+Alokasi sarana belum mengikuti kebutuhan karena 84 desa dari 214 desa sasaran memiliki dua sarana atau lebih
 dalam radius 500 meter satu sama lain, sementara 39 desa belum memiliki satu pun sarana yang berfungsi
 sampai akhir 2025. Dalam anggaran yang sama, sebagian desa menerima tambahan yang tidak dibutuhkan dan
 sebagian lain tidak terlayani sama sekali.
@@ -103,9 +104,9 @@ sarana beroperasi, sehingga rumah tangga yang saranganya tidak berfungsi tetap t
 ketika jumlah sarana tidak berfungsi bertambah, tidak ada yang keliru secara hitungan dan selisihnya
 tidak pernah terbaca sebagai masalah.
 
-Kabupaten Sumba Barat Daya memperkuat pembacaan itu: cakupan tertinggi 94,2% dengan fungsionalitas
+Kabupaten Sumba Barat Daya memperkuat pembacaan itu karena cakupan tertinggi 94,2% dengan fungsionalitas
 terendah 41,2%, dan tiga dari lima sarana yang dibangun 2023 sudah tidak berfungsi pada saat evaluasi.
-Dua ukuran yang mengukur hal yang sama seharusnya bergerak searah; keduanya di sini bergerak
+Dua ukuran yang mengukur hal yang sama seharusnya bergerak searah, tetapi keduanya di sini bergerak
 berlawanan, yang hanya dapat terjadi bila keduanya mengukur hal berbeda.
 
 Verifikasi dilakukan pada 214 desa di 12 kabupaten, sehingga angka ini tidak dapat digeneralisasi ke
@@ -127,10 +128,10 @@ pekerjaan selesai. Hingga akhir 2025 baru 412 dari 1.284 sarana atau
 359 sudah tidak aktif. Keduanya keadaan yang berlaku umum dan muncul setelah konstruksi.
 
 Kegagalan pemeliharaan berpangkal pada dokumen serah terima yang tidak rampung. Kabupaten menyiapkan
-dokumen serah terima aset, dan dokumen itu tidak selalu selesai; selama aset masih tercatat kabupaten,
+dokumen serah terima aset, dan dokumen itu tidak selalu selesai. Selama aset masih tercatat kabupaten,
 desa tidak dapat mengalokasikan dana desa untuk pemeliharaan, dan kelompok pengelola tidak memiliki
 dasar memungut iuran atas aset yang bukan miliknya. Kelompok yang tidak dapat memungut iuran kehilangan
-alasan untuk tetap aktif, sehingga pengurusnya berhenti dan sarana kehilangan petugas; 565 sarana atau
+alasan untuk tetap aktif, sehingga pengurusnya berhenti dan sarana kehilangan petugas. Sebanyak 565 sarana atau
 44,0% kini tidak memiliki petugas tetap. Kerusakan yang kemudian terjadi berlangsung tanpa pihak yang
 berkewajiban menanganinya, dan yang tercatat dalam laporan hanyalah jumlah sarana yang tidak berfungsi.
 
@@ -144,12 +145,12 @@ angkatan sarana.
 Pendapatan iuran Rp0,8 juta per bulan per sarana berhadapan dengan biaya operasional Rp2,1 juta.
 Selisih Rp1,3 juta itu tidak tertutup oleh mekanisme apa pun, dan pada 41,0% kelompok aktif bahkan
 tidak ada pemungutan rutin. Tarif rata-rata Rp5.000 per rumah tangga per bulan dengan tingkat pemungutan
-38,6%; sebanyak 305 dari 743 kelompok aktif tidak memungut iuran secara rutin, dan 58 dari 214 desa
+38,6%. Sebanyak 305 dari 743 kelompok aktif tidak memungut iuran secara rutin, dan 58 dari 214 desa
 belum memiliki peraturan desa tentang tarif air minum.
 
 Selisih itu bersifat struktural. Tarif ditetapkan sekali pada awal pembangunan
 ketika sarana masih baru dan beban listrik rendah, lalu tidak ditinjau ketika pompa mulai diganti dan
-tarif listrik naik; peninjauannya memerlukan musyawarah desa dan tidak ada kewajiban berkala. Karena
+tarif listrik naik. Peninjauannya memerlukan musyawarah desa dan tidak ada kewajiban berkala. Karena
 komponen biaya bergerak sementara tarifnya tetap, selisihnya melebar seiring waktu dan tidak dapat
 ditutup oleh kedisiplinan menagih. Desa tanpa peraturan desa tarif juga tidak memiliki dasar memungut,
 sehingga pemungutan bergantung sepenuhnya pada kesediaan pengurus, dan pada sarana yang tidak memiliki
@@ -175,7 +176,7 @@ Mutu air bergantung pada tindakan yang berulang, bukan pada mutu konstruksi saat
 pengujian dan perawatan yang berhenti pada titik yang sama, yaitu serah terima, membuat penurunan mutu
 tidak terdeteksi dan tidak ditangani. Sebanyak 565 sarana atau 44,0% tidak memiliki petugas tetap yang
 menjalankan klorinasi dan pembersihan reservoir. Pembacaan itu diperkuat oleh tidak adanya pola dengan
-umur sarana: sarana yang dibangun 2024 juga termasuk yang tidak memenuhi baku mutu, sehingga kesegaran
+umur sarana karena sarana yang dibangun 2024 juga termasuk yang tidak memenuhi baku mutu, sehingga kesegaran
 konstruksi tidak menggantikan perawatan berulang.
 
 Pengujian hanya mencakup parameter mikrobiologi pada 386 dari 1.284 sarana, dan parameter kimia tidak
@@ -189,7 +190,7 @@ dan dinas kesehatan. Pembinaan teknis berada pada dinas pekerjaan umum, pembinaa
 pada dinas kesehatan, dan masing-masing bekerja pada tahap serta sasaran yang berbeda.
 
 Kewenangan yang terbagi itu membuat tidak ada pihak yang menangani sarana dari pompa sampai mutu air.
-Dinas pekerjaan umum bertanggung jawab atas konstruksi dan berhenti ketika pekerjaan selesai; dinas
+Dinas pekerjaan umum bertanggung jawab atas konstruksi dan berhenti ketika pekerjaan selesai. Dinas
 kesehatan berkepentingan atas mutu air tetapi tidak memiliki kewenangan atas sarana yang
 menghasilkannya. Persoalan pemeliharaan dan persoalan mutu air, yang pada kenyataannya satu rangkaian,
 tercatat sebagai dua urusan terpisah dan ditangani oleh dua anggaran yang tidak saling merujuk.
@@ -198,7 +199,7 @@ Di 3 kabupaten yang memiliki forum koordinasi, proporsi sarana berfungsi mencapa
 9 kabupaten tanpa forum 64,1%. Selisih 14,3 poin persen itu belum cukup untuk menyimpulkan hubungan
 sebab-akibat, karena jumlah kabupatennya kecil dan keduanya mungkin dipengaruhi kapasitas anggaran atau
 kondisi sumber air. Yang membuat selisih itu bermakna adalah kesesuaian arahnya dengan mekanisme yang
-teramati: pada kabupaten tanpa forum, tidak ada pihak yang mempertemukan kewenangan konstruksi dengan
+teramati. Pada kabupaten tanpa forum, tidak ada pihak yang mempertemukan kewenangan konstruksi dengan
 kewenangan mutu air, sehingga tidak ada yang menangani rangkaian itu secara utuh. Forum koordinasi
 adalah tindakan yang dapat mengisi kekosongan tersebut, dan keluarannya dapat dijadikan bahan
 perencanaan tahunan.

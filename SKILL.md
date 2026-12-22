@@ -7,7 +7,7 @@ description: |
   menulis Ringkasan Eksekutif dan Rekomendasi Strategis. Pakai saat pengguna menyebut
   SHP, sintesa hasil pengawasan, sintesis temuan, atau meminta banyak temuan
   pengawasan digabung menjadi satu naskah sintesa.
-version: 1.4.0
+version: 1.5.0
 ---
 
 # Menyusun Sintesa Hasil Pengawasan
@@ -208,7 +208,7 @@ kalimat, lalu ulangi pada tingkat bagian: baca hanya kalimat pertama setiap bena
 lalu hanya kalimat terakhirnya. Rasa mekanis hampir selalu berasal dari lintasan kedua ini, bukan
 dari pilihan kata.
 
-Sesudah pola 1 sampai 33, jalankan lapisan [humanizer-id](references/humanizer-id/humanizer-id.md):
+Sesudah pola 1 sampai 34, jalankan lapisan [humanizer-id](references/humanizer-id/humanizer-id.md):
 katalog pola tulisan AI bahasa Indonesia P-01 sampai P-40, kaidah EYD V dan KBBI, serta kamus frasa.
 Urutan prioritasnya mengikat: aturan isi dan bentuk baku SHP lebih dahulu, lalu kaidah EYD dan KBBI,
 lalu gerbang register formal analitis, baru pola humanizer-id. Titik pertentangan keduanya, misalnya
@@ -229,6 +229,11 @@ bentuknya dengan sifat kalimat: "menyebabkan" untuk akibat, "disebabkan oleh" un
 temuan kepada entitas objek, seolah entitas itu yang menilai dirinya sendiri. Tulis keadaan entitasnya
 langsung: "PAM Jaya mencatat parameter eskalasi pada Fase 1" menjadi "Parameter eskalasi PAM Jaya
 berada pada Fase 1". Aturannya pada pola 32.
+
+**Periksa tanda baca perekat.** Titik dua dan titik koma tidak dipakai untuk menyambung klaim, bukti,
+sebab, atau akibat di badan argumen. Hubungan itu dinyatakan dengan konjungsi atau anak kalimat, atau
+dipecah menjadi dua kalimat. Titik dua hanya untuk pemerincian daftar, label, atau kutipan; titik koma
+hanya untuk daftar bertingkat. Titik koma di badan argumen harus nol. Aturannya pada pola 34.
 
 Pada lintasan kedua ini, periksa juga verba dengan [verba](references/verba.md). Empat hal yang paling
 sering lolos: bentuk pasif pada subjek abstrak, pasangan afiks yang tidak sepadan, bentuk yang
@@ -310,14 +315,14 @@ daftar tertutup kata mubazir, contoh prosa, tiga jenis transisi, tabel penempata
 
 ## Skrip
 
-- `scripts/uji-pola.py`: pemeriksa mekanis pola 29, 30, 31, 32, dan 33. Pustaka standar Python 3.8 atau
+- `scripts/uji-pola.py`: pemeriksa mekanis pola 29, 30, 31, 32, 33, dan 34. Pustaka standar Python 3.8 atau
   lebih baru, tanpa paket luar.
 
   ```bash
   python scripts/uji-pola.py naskah.md
   ```
 
-  Keluaran satu baris berisi enam angka, dan kode keluar 1 bila ada temuan. Opsi `--batas` mengubah
+  Keluaran satu baris berisi tujuh angka, dan kode keluar 1 bila ada temuan. Opsi `--batas` mengubah
   judul yang menandai awal rekomendasi, dan `--kecualikan REGEX` menambah pola yang tidak dihitung.
   Skrip ini memeriksa bentuk permukaan, bukan mutu argumen; tiga belas penyaring dan uji pembaca tetap
   dijalankan manual.

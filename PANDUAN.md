@@ -74,6 +74,8 @@ Tiga hal, dan tidak lebih kecuali bahan tidak menjawabnya:
 6. **Rujukan dokumen bahan.** Naskah tidak boleh menyebut nama, nomor, judul, atau nama berkas
    LHP, notisi, kertas kerja, atau matriks temuan yang menjadi bahan. Yang boleh disebut hanya
    dokumen rujukan kriteria atau argumen dan dokumen objek.
+7. **Tanda baca perekat.** Titik koma di badan argumen harus nol. Titik dua hanya untuk pemerincian
+   daftar, label, atau kutipan, bukan untuk menyambung klaim dengan bukti.
 
 ## Berkas
 
@@ -93,7 +95,7 @@ references/
   humanizer-id/                   lapisan penyuntingan prosa bahasa Indonesia (humanizer-id 1.0.0):
                                   humanizer-id.md, pola-ai.md, kaidah-eyd.md, kamus-frasa.md
 scripts/
-  uji-pola.py                     pemeriksa mekanis pola 29, 30, 31, 32, dan 33
+  uji-pola.py                     pemeriksa mekanis pola 29, 30, 31, 32, 33, dan 34
 ```
 
 ## Yang tidak dihasilkan
