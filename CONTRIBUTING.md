@@ -6,7 +6,7 @@ hanya menghitung bentuk permukaan.
 ## Alur
 
 1. Ubah berkas yang perlu diubah.
-2. Jalankan `python scripts/uji-pola.py` pada berkas di `examples/`. Keempat angka harus nol.
+2. Jalankan `python scripts/uji-pola.py` pada berkas di `examples/`. Kesembilan angka harus nol.
 3. Naikkan `version:` pada frontmatter `SKILL.md`.
 4. Catat perubahan pada `CHANGELOG.md`, termasuk **apa yang diuji dan bagaimana hasilnya**. Bedanya
    "ditambahkan" dan "diuji" penting bagi pembaca berikutnya.

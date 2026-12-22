@@ -7,7 +7,7 @@ description: |
   menulis Ringkasan Eksekutif dan Rekomendasi Strategis. Pakai saat pengguna menyebut
   SHP, sintesa hasil pengawasan, sintesis temuan, atau meminta banyak temuan
   pengawasan digabung menjadi satu naskah sintesa.
-version: 1.5.0
+version: 1.6.0
 ---
 
 # Menyusun Sintesa Hasil Pengawasan
@@ -196,7 +196,8 @@ menghabiskan tenaga, dan hasilnya akan terpaksa ditulis ulang.
 
 Dua lintasan, dan urutannya tidak boleh dibalik.
 
-**Lintasan pertama, membangun.** Ikuti [prosa](references/prosa.md). Tetapkan gerbang register, isi
+**Lintasan pertama, membangun.** Ikuti [prosa](references/prosa.md) dan [register
+kedinasan](references/kedinasan.md). Tetapkan gerbang register, isi
 setiap satuan argumen dengan alur AREL secara lengkap termasuk reasoning, tulis deduktif dengan klaim
 berposisi di depan, sambungkan setiap paragraf ke paragraf sebelumnya lewat salah satu dari tiga jenis
 transisi, dan tempatkan isi yang tidak menjadi paragraf sendiri sesuai tabel penempatan. Bentuk
@@ -208,12 +209,23 @@ kalimat, lalu ulangi pada tingkat bagian: baca hanya kalimat pertama setiap bena
 lalu hanya kalimat terakhirnya. Rasa mekanis hampir selalu berasal dari lintasan kedua ini, bukan
 dari pilihan kata.
 
-Sesudah pola 1 sampai 34, jalankan lapisan [humanizer-id](references/humanizer-id/humanizer-id.md):
+Sesudah pola 1 sampai 36, jalankan lapisan [humanizer-id](references/humanizer-id/humanizer-id.md):
 katalog pola tulisan AI bahasa Indonesia P-01 sampai P-40, kaidah EYD V dan KBBI, serta kamus frasa.
-Urutan prioritasnya mengikat: aturan isi dan bentuk baku SHP lebih dahulu, lalu kaidah EYD dan KBBI,
-lalu gerbang register formal analitis, baru pola humanizer-id. Titik pertentangan keduanya, misalnya
-"punya" untuk "memiliki" atau kapital judul, diselesaikan pada tabel
+Urutan prioritasnya mengikat: aturan isi dan bentuk baku SHP lebih dahulu, lalu sampel tulisan
+pengguna atau gaya selingkung instansi, lalu kaidah EYD dan KBBI, lalu lapis register kedinasan, lalu
+gerbang register formal analitis, baru pola humanizer-id. Titik
+pertentangan keduanya, misalnya "punya" untuk "memiliki" atau kapital judul, diselesaikan pada tabel
 "Lapisan humanizer-id dan aturan yang berlaku" di [pola bahasa](references/pola-bahasa.md).
+
+**Periksa register kedinasan.** Naskah SHP berbunyi sebagai naskah dinas lembaga, bukan esai. Ikuti
+[register kedinasan](references/kedinasan.md): kalimat lengkap dengan subjek dan predikat tanpa fragmen
+seperti "Sarana itu sebagian besar berdiri", pembuka formula ("Hasil pengawasan menunjukkan bahwa ...")
+paling banyak satu per benang dan wajib memuat klaim, "bahwa" paling banyak dua dalam satu kalimat,
+"tersebut" dan "dimaksud" boleh di dalam kalimat bila rujukannya tunggal, pasif resmi ("pengujian
+dilakukan terhadap ...") boleh pada kalimat lingkup, penilaian umum, batas, dan rekomendasi, dan
+penulisan jabatan, instansi, peraturan, tanggal, angka, serta satuan mengikuti EYD V. Pelonggaran
+itu tidak menghidupkan kata mubazir, "adapun", "dalam rangka untuk", atau "sehubungan dengan hal
+tersebut"; daftarnya pada tabel pelonggaran K1 sampai K10 dan daftar hitam di berkas itu.
 
 **Periksa juga rujukan antarparagraf.** Baca setiap paragraf dengan menutup paragraf sebelumnya, lalu
 tanyakan apakah pembaca dapat menyebut apa yang dibahas. Paragraf yang dibuka dengan "Ketiadaan itu",
@@ -299,6 +311,9 @@ Delapan aturan ini berasal dari kesalahan yang paling sering muncul pada naskah 
 - [prosa](references/prosa.md): gerbang register, alur AREL, kalimat deduktif, bahasa efektif dengan
 daftar tertutup kata mubazir, contoh prosa, tiga jenis transisi, tabel penempatan, prinsip
   menunjukkan bukan menyangkal.
+- [kedinasan](references/kedinasan.md): dasar yang mengikat (EYD V, UU 24/2009, Perpres 63/2019),
+  ciri kalimat kedinasan, tabel pelonggaran K1 sampai K10, formula per posisi, leksikon resmi,
+  penulisan permukaan EYD V.
 - [verba](references/verba.md): prinsip penggunaan verba, afiks dan peran subjek, ketransitifan,
   pasangan aktif-pasif, kelaziman bentuk, koreksi berlebihan.
 - [mesin benang](references/mesin-benang.md): inventaris pointer, pembentukan benang, urutan,
@@ -315,14 +330,14 @@ daftar tertutup kata mubazir, contoh prosa, tiga jenis transisi, tabel penempata
 
 ## Skrip
 
-- `scripts/uji-pola.py`: pemeriksa mekanis pola 29, 30, 31, 32, 33, dan 34. Pustaka standar Python 3.8 atau
-  lebih baru, tanpa paket luar.
+- `scripts/uji-pola.py`: pemeriksa mekanis pola 29, 30, 31, 32, 33, 34, 35, dan 36. Pustaka standar
+  Python 3.8 atau lebih baru, tanpa paket luar.
 
   ```bash
   python scripts/uji-pola.py naskah.md
   ```
 
-  Keluaran satu baris berisi tujuh angka, dan kode keluar 1 bila ada temuan. Opsi `--batas` mengubah
+  Keluaran satu baris berisi sembilan angka, dan kode keluar 1 bila ada temuan. Opsi `--batas` mengubah
   judul yang menandai awal rekomendasi, dan `--kecualikan REGEX` menambah pola yang tidak dihitung.
   Skrip ini memeriksa bentuk permukaan, bukan mutu argumen; tiga belas penyaring dan uji pembaca tetap
   dijalankan manual.

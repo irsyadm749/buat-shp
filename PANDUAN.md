@@ -76,6 +76,11 @@ Tiga hal, dan tidak lebih kecuali bahan tidak menjawabnya:
    dokumen rujukan kriteria atau argumen dan dokumen objek.
 7. **Tanda baca perekat.** Titik koma di badan argumen harus nol. Titik dua hanya untuk pemerincian
    daftar, label, atau kutipan, bukan untuk menyambung klaim dengan bukti.
+8. **Bunyi kedinasan.** Tiap kalimat lengkap dengan subjek dan predikat. Pembuka formula ("Hasil
+   pengawasan menunjukkan bahwa ...") paling banyak satu per benang, "bahwa" paling banyak dua per
+   kalimat, dan tidak ada basa-basi dari daftar hitam seperti "adapun" atau "pada saat ini".
+9. **Penulisan permukaan.** Jabatan, instansi, nama peraturan, tanggal, angka, dan satuan mengikuti
+   tabel EYD V pada `references/kedinasan.md` §6.
 
 ## Berkas
 
@@ -86,6 +91,8 @@ CHANGELOG.md                      riwayat versi
 references/
   prosa.md                        gerbang register, alur AREL, kalimat deduktif, bahasa efektif,
                                   transisi, penempatan, menunjukkan bukan menyangkal
+  kedinasan.md                    register kedinasan: dasar EYD V, pelonggaran K1–K10, formula posisi,
+                                  leksikon resmi, penulisan permukaan
   verba.md                        prinsip verba, afiks, ketransitifan, kelaziman bentuk
   mesin-benang.md                 inventaris pointer, pembentukan benang, urutan, aturan tabel
   bukti-dan-keyakinan.md          tingkat keyakinan, konflik sumber, referensi online
@@ -95,7 +102,7 @@ references/
   humanizer-id/                   lapisan penyuntingan prosa bahasa Indonesia (humanizer-id 1.0.0):
                                   humanizer-id.md, pola-ai.md, kaidah-eyd.md, kamus-frasa.md
 scripts/
-  uji-pola.py                     pemeriksa mekanis pola 29, 30, 31, 32, 33, dan 34
+  uji-pola.py                     pemeriksa mekanis pola 29 sampai 36
 ```
 
 ## Yang tidak dihasilkan

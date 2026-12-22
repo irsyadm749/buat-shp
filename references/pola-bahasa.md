@@ -1,4 +1,4 @@
-# Pola bahasa: analitis, bukan birokratis
+# Pola bahasa: analitis dalam register kedinasan
 
 Dipakai pada sapuan terakhir, dan hanya setelah [prosa](prosa.md) dijalankan. Tujuannya membuang
 kalimat yang tidak menambah fakta. Tujuannya bukan memendekkan naskah formal dan bukan membuat naskah
@@ -7,6 +7,36 @@ terdengar luwes.
 Baca gerbang register pada [prosa](prosa.md) lebih dahulu. Prosa analitis formal memang padat dan
 beranak kalimat; kepadatan itu disengaja dan dipertahankan.
 
+Yang dituju bukan prosa analitis yang berbunyi esai, melainkan prosa analitis yang berbunyi naskah
+dinas. Karena itu ada tiga lapis yang bekerja bersama: gerbang register analitis pada
+[prosa](prosa.md), lapis register kedinasan pada [kedinasan](kedinasan.md), lalu daftar pembersihan
+di berkas ini dan humanizer-id. Bila ketiganya berbeda, urutan prioritas pada bagian berikut yang
+menentukan.
+
+## Lapis register kedinasan
+
+Lapis ini mengembalikan bentuk kalimat resmi yang sebelumnya dihapus sebagai birokratis, sebanyak
+sepuluh butir, dan memberi batas untuk tiap butirnya. Rinciannya ada pada tabel pelonggaran K1 sampai
+K10 di [kedinasan](kedinasan.md). Yang perlu diingat di berkas ini:
+
+- Pembuka formula seperti "Hasil pengawasan menunjukkan bahwa ..." sah sebagai kalimat pertama benang,
+  satu per benang, asal kalimatnya memuat klaim. Pola 1 mengatur pembuka upacara tanpa isi, bukan
+  pembuka formula yang membawa klaim.
+- Dua "bahwa" dalam satu kalimat sah; tiga dilarang (pola 35).
+- "Tersebut" dan "dimaksud" sah di dalam kalimat bila rujukannya tunggal dan disebut di kalimat itu
+  atau kalimat sebelumnya. Pola 29 tetap melarang kata tunjuk pada awal paragraf.
+- Pasif impersonal sah pada kalimat lingkup, penilaian umum, batas, dan rekomendasi. `verba.md` §4
+  tetap melarang pasif yang menyembunyikan pelaku bernama.
+- "Oleh karena itu", "dengan demikian", "selain itu", "lebih lanjut", "dalam rangka" + nomina
+  kegiatan, "sehubungan dengan" + hal konkret, dan "dalam hal" + klausa syarat kembali sah, dengan
+  batas satu per benang.
+- "Berdasarkan uraian tersebut, dapat disimpulkan bahwa ..." sah sekali dalam naskah dan wajib
+  membawa vonis baru.
+- Basa-basi kedinasan tanpa isi tetap dilarang dan dihitung pola 36: "adapun", "perlu kami sampaikan",
+  "sehubungan dengan hal tersebut", "dalam hal ini", "pada saat ini", "adalah merupakan",
+  "dalam rangka untuk", "agar supaya", "seperti misalnya", "demikian disampaikan", "atas
+  perhatiannya".
+
 ## Lapisan humanizer-id dan aturan yang berlaku
 
 Mulai versi 1.3.0, pola tulisan AI berbahasa Indonesia diambil dari skill `humanizer-id` (folder
@@ -14,8 +44,8 @@ Mulai versi 1.3.0, pola tulisan AI berbahasa Indonesia diambil dari skill `human
 penuh ada di folder itu: `humanizer-id.md`, `pola-ai.md` (P-01 sampai P-40), `kaidah-eyd.md`, dan
 `kamus-frasa.md`. Isi kaidahnya tidak diubah; hanya jalur rujukannya yang disesuaikan.
 
-Lapisan ini diterapkan pada lintasan kedua, sesudah pola 1 sampai 34. Keduanya bekerja pada tingkat
-berbeda: pola 1–34 mengatur bentuk khas naskah pengawasan (rincian, arah sebab-akibat, nama pihak,
+Lapisan ini diterapkan pada lintasan kedua, sesudah pola 1 sampai 36. Keduanya bekerja pada tingkat
+berbeda: pola 1–36 mengatur bentuk khas naskah pengawasan (rincian, arah sebab-akibat, nama pihak,
 penilaian berkriteria), sedangkan humanizer-id mengatur ciri prosa mesin yang umum (kontras hiasan,
 penutup berulang, triad, ejaan).
 
@@ -23,12 +53,16 @@ penutup berulang, triad, ejaan).
 
 1. **Aturan isi dan bentuk baku SHP di `SKILL.md` mengikat lebih dahulu.** Angka, penyebut, nama,
    batas, AREL, dan empat unsur baku tidak boleh diubah oleh lapisan humanizer-id.
-2. **Sampel tulisan penulis, bila pengguna memberikannya, menang atas pola gaya humanizer.**
-3. **Kaidah EYD V dan KBBI pada `kaidah-eyd.md` (§27–§32) mengikat** untuk ejaan dan bentuk kata.
-4. **Gerbang register formal analitis (`prosa.md`) mengalahkan pola humanizer-id yang menurunkan
+2. **Sampel tulisan penulis, atau pedoman gaya selingkung instansi, menang atas lapis kedinasan dan
+   atas pola gaya humanizer.**
+3. **Kaidah EYD V dan KBBI pada `kaidah-eyd.md` (§27–§32) mengikat** untuk ejaan dan bentuk kata,
+   termasuk tabel penulisan permukaan pada `kedinasan.md` §6.
+4. **Lapis register kedinasan (`kedinasan.md`) berlaku sesudah EYD V dan sebelum gerbang register
+   analitis.** Pelonggaran K1 sampai K10 hanya berlaku sejauh dinyatakan di situ.
+5. **Gerbang register formal analitis (`prosa.md`) mengalahkan pola humanizer-id yang menurunkan
    formalitas.** Contoh: P-26 menyarankan "punya" untuk "memiliki"; pada SHP "punya" tidak dipakai.
-5. **Pola humanizer-id §1–§26 dan pola bahasa 1–34 berlaku bersama.** Bila keduanya berbeda, pakai
-   aturan yang lebih ketat; penyelesaian tiap titik ada pada tabel berikut.
+6. **Pola humanizer-id §1–§26 dan pola bahasa 1 sampai 36 berlaku bersama.** Bila keduanya berbeda,
+   pakai aturan yang lebih ketat; penyelesaian tiap titik ada pada tabel berikut.
 
 ### Penyelesaian pertentangan
 
@@ -45,6 +79,15 @@ penutup berulang, triad, ejaan).
 | Huruf tebal | P-27: buang tebal hiasan | Pola 8: larang label tebal di awal paragraf | Sama. Tebal pengelompokan aktor pada Rekomendasi Strategis adalah penanda struktur, bukan hiasan |
 | Istilah asing | §27: istilah asing dimiringkan | Pola 13: istilah teknis lazim tidak diterjemahkan | Istilah teknis yang lazim pada bahan ditulis apa adanya; istilah asing yang belum lazim dimiringkan sekali |
 | "pembaca yang salah" | §26 mengatur balasan chat | Badan SHP berdiri sendiri | §26 tidak berlaku pada badan naskah |
+| Pembuka formula | Pola 1 melarang pembuka yang mengumumkan | `kedinasan.md` K1 mengizinkan "Hasil pengawasan menunjukkan bahwa ..." | Satu per benang, wajib memuat klaim; kalimat tanpa isi tetap dilarang |
+| Pasif impersonal | `verba.md` §4 memperbaiki pasif tanpa pelaku | `kedinasan.md` K4 mengizinkan pada kalimat lingkup, penilaian umum, batas, rekomendasi | Pelaku bernama yang diketahui tetap tidak boleh disembunyikan |
+| "Bahwa" berlapis | Pola bahasa memecah kalimat bertingkat | `kedinasan.md` K2 mengizinkan dua "bahwa" | Tiga "bahwa" dalam satu kalimat dilarang (pola 35) |
+| "Tersebut", "dimaksud" | Pola 29 dan 30 melarang kata tunjuk | `kedinasan.md` K3 mengizinkan di dalam kalimat | Tetap dilarang membuka paragraf; rujukan wajib tunggal |
+| Nominalisasi | Dikurangi | `kedinasan.md` K5 mengizinkan sebagai subjek atau objek | Tidak berlapis; "melakukan penyusunan" tetap dilarang |
+| "Dalam rangka", "sehubungan dengan", "dalam hal" | Daftar mubazir | `kedinasan.md` K8 dan K9 mengizinkan dengan syarat | "Dalam rangka untuk" dan "sehubungan dengan hal tersebut" tetap dilarang (pola 36) |
+| "Oleh karena itu", "dengan demikian", "selain itu" | Kamus frasa menghapus bila berulang | `kedinasan.md` K6 mengizinkan bila hubungan logisnya nyata | Satu per benang, tidak dua berurutan |
+| Penutup simpulan | Pola 16 melarang penutup yang mengulang | `kedinasan.md` K7 mengizinkan sekali dalam naskah | Wajib membawa vonis baru |
+| "Kami" | Tidak diatur | `kedinasan.md` K10 mengizinkan pada pengantar rekomendasi | Tidak di badan temuan; "kita" dan "Anda" tidak dipakai |
 
 ## Yang dimaksud bahasa analitis
 
@@ -53,10 +96,11 @@ Enam ciri ini dapat diperiksa, bukan soal selera.
 **Klaim di depan.** Kalimat pertama paragraf menyatakan hal yang disimpulkan. Latar belakang
 menyusul hanya bila memang diperlukan untuk memahami klaim.
 
-> Birokratis: Adapun terkait dengan pelaksanaan pembinaan sarana, dapat disampaikan bahwa terdapat
-> beberapa hal yang perlu menjadi perhatian bersama.
+> Basa-basi birokratis: Adapun terkait dengan pelaksanaan pembinaan sarana, dapat disampaikan bahwa
+> terdapat beberapa hal yang perlu menjadi perhatian bersama.
 >
-> Analitis: Dari 1.102 kelompok pengelola yang dibentuk, 359 sudah tidak aktif pada akhir 2025.
+> Analitis dalam register kedinasan: Dari 1.102 kelompok pengelola yang dibentuk, 359 sudah tidak
+> aktif pada akhir 2025.
 
 **Angka membawa pembanding atau ambang.** Angka tanpa pembanding tidak memberi tahu apa pun.
 
@@ -94,6 +138,9 @@ umum tulisan mesin, diterjemahkan ke kebiasaan birokrasi Indonesia.
 **1. Pembuka upacara dan penanda panggung.** Dua register, satu fungsi: mengumumkan bahwa sesuatu akan
 disampaikan, bukan menyampaikannya. Tidak menambah fakta. Mulai dari kondisinya.
 
+Bukan keluarga ini: pembuka formula yang kalimatnya sendiri memuat klaim, seperti "Hasil pengawasan
+menunjukkan bahwa ...". Itu diatur lapis kedinasan K1 pada [kedinasan](kedinasan.md).
+
 Register formal: "Dalam rangka", "Adapun terkait dengan", "Sebagaimana kita ketahui", "Dalam
 konteks", "Sehubungan dengan hal tersebut di atas", "Perlu kiranya disampaikan bahwa".
 
@@ -110,7 +157,8 @@ langkah baru dari kalimat itu, dan diagnosis seharusnya masuk di titik penyimpan
 
 **2. Penutup yang mengulang.** "Dengan demikian dapat disimpulkan bahwa..." yang isinya
 mengulang kalimat sebelumnya dengan kata lain. Simpulan harus menambah tingkat abstraksi, bukan
-mengulang.
+mengulang. Bentuk resminya "Berdasarkan uraian tersebut, dapat disimpulkan bahwa ..." sah sekali dalam
+naskah asal membawa vonis baru (kedinasan K7).
 
 **3. Pembanding bukan-X-tetapi-Y.** "Bukan hanya soal anggaran, tetapi juga soal koordinasi."
 Sebutkan keduanya langsung, atau pilih yang benar-benar menjadi sebab.
@@ -597,13 +645,14 @@ Eksekutif.
 
 ## Pemeriksaan mekanis
 
-Sebelas hal ini di luar soal gaya, tetapi paling sering lolos dan paling mudah diperiksa.
+Empat belas hal ini di luar soal gaya, tetapi paling sering lolos dan paling mudah diperiksa.
 
-Enam di antaranya, yaitu pola 29 sampai pola 34, dapat diperiksa dengan mesin memakai
+Delapan di antaranya, yaitu pola 29 sampai pola 36, dapat diperiksa dengan mesin memakai
 `scripts/uji-pola.py`. Skrip itu menghitung paragraf yang dibuka kata tunjuk, sebutan umum yang
 menggantikan nama pihak, "karena itu" yang arahnya tidak terbaca, bentuk "disebabkan karena", verba
 atribusi "mencatat", rujukan ke dokumen bahan (LHP, notisi, kertas kerja, matriks temuan, nama
-berkas), serta titik koma dan titik dua perekat argumen.
+berkas), titik koma dan titik dua perekat argumen, kalimat dengan tiga "bahwa" atau lebih, serta
+basa-basi kedinasan dari daftar hitam.
 Skrip mengeluarkan kode keluar 1 bila ada temuan, sehingga dapat dipakai sebagai penjaga sebelum
 naskah diserahkan. Pemeriksaan butir lain tetap dijalankan manual.
 
@@ -634,6 +683,12 @@ naskah diserahkan. Pemeriksaan butir lain tetap dijalankan manual.
 11. **Tanda baca perekat.** Hitung titik koma di badan argumen, harus nol. Periksa setiap titik dua,
     apakah ia mengantar pemerincian daftar atau menyambung klaim dengan bukti (pola 34).
    Pemeriksaan ini wajib bila bahan berbentuk matriks temuan, karena bentuk bahan menular ke naskah.
+12. **"Bahwa" berlapis.** Hitung jumlah "bahwa" dalam satu kalimat; tiga atau lebih melanggar batas
+    K2 pada [kedinasan](kedinasan.md) dan dihitung pola 35.
+13. **Basa-basi kedinasan.** Hitung frasa daftar hitam pada [kedinasan](kedinasan.md) §5. Semua
+    kemunculan di badan naskah adalah temuan (pola 36).
+14. **Penulisan permukaan.** Periksa jabatan, instansi, peraturan, tanggal, angka, dan satuan terhadap
+    tabel EYD V pada [kedinasan](kedinasan.md) §6. Pemeriksaan ini manual.
 
 ## Periksa sebelum menyerahkan
 
@@ -689,6 +744,16 @@ naskah diserahkan. Pemeriksaan butir lain tetap dijalankan manual.
 29. Apakah ada titik koma di badan argumen, atau titik dua yang menyambung klaim dengan bukti?
     Titik koma harus nol, dan titik dua hanya untuk pemerincian daftar, label, atau kutipan
     (pola 34).
+30. Apakah setiap kalimat lengkap, dengan subjek dan predikat, tanpa fragmen seperti "Sarana itu
+    sebagian besar berdiri."? Register kedinasan menuntut kalimat lengkap.
+31. Apakah pembuka formula ("Hasil pengawasan menunjukkan bahwa ...") dipakai paling banyak satu per
+    benang, membawa klaim, dan tidak menyeragamkan semua benang (K1)?
+32. Apakah "bahwa" tidak lebih dari dua dalam satu kalimat, dan "tersebut" atau "dimaksud" hanya
+    dipakai di dalam kalimat dengan rujukan tunggal (K2, K3)?
+33. Apakah pasif impersonal hanya dipakai pada kalimat lingkup, penilaian umum, batas, dan
+    rekomendasi, bukan untuk menyembunyikan pelaku bernama (K4)?
+34. Apakah penulisan jabatan, instansi, peraturan, tanggal, angka, dan satuan sudah sesuai tabel EYD V
+    pada [kedinasan](kedinasan.md) §6?
 
 ## Audit contoh di dalam skill
 
@@ -706,8 +771,8 @@ Prosedur audit, dijalankan pada setiap contoh:
 2. Jalankan empat uji narasi mekanisme pada [prosa](prosa.md) bila contohnya berbentuk mekanisme.
 3. Jalankan uji "dapatkah kalimat ini dihapus tanpa kehilangan isi" pada setiap kalimat.
 4. Periksa apakah contoh memuat kata dari daftar tertutup kata mubazir.
-5. Periksa apakah register contoh sesuai gerbang register, yaitu analitis formal yang padat. Contoh
-yang terlalu santai sama salahnya dengan contoh yang terlalu kaku.
+5. Periksa apakah register contoh sesuai gerbang register, yaitu analitis formal yang padat dalam
+register kedinasan. Contoh yang terlalu santai sama salahnya dengan contoh yang terlalu kaku.
 
 Bila satu contoh gagal, perbaiki contohnya, jangan melonggarkan aturannya. Contoh yang gagal tetapi
 dibiarkan akan mengajarkan pelanggaran kepada setiap pembaca berikutnya.

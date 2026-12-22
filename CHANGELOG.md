@@ -1,5 +1,82 @@
 # Riwayat Versi
 
+## 1.6.0
+
+Lapis register kedinasan: kalimat resmi lembaga yang tetap baku dan tetap bernalar.
+
+### Temuan: naskah terdengar seperti esai, bukan naskah dinas
+
+Sampai 1.5.0 skill ini hanya punya dua lapis bahasa: gerbang register analitis pada `prosa.md` dan
+daftar larangan pada `pola-bahasa.md` beserta humanizer-id. Keduanya secara sadar menghapus bentuk
+resmi yang lazim pada naskah dinas: pembuka formula ("Hasil pengawasan menunjukkan bahwa ..."), pasif
+impersonal ("pengujian dilakukan terhadap ..."), kata tunjuk "tersebut", "bahwa" berlapis, dan
+penghubung resmi. Akibatnya naskah yang lolos semua aturan tetap terbaca sebagai karangan analitis:
+
+> Sarana itu sebagian besar berdiri. Yang tidak tercapai adalah layanan.
+
+Kalimat fragmen dan pembalikan cleft adalah bentuk kolom opini. Tidak ada satu pun aturan di skill yang
+mengatur register kedinasan, dan tidak ada rujukan resmi yang dipakai untuk itu.
+
+Telaah regulasi menunjukkan yang dibakukan negara hanya ejaan dan istilah (EYD Edisi V, KBBI, PUPI)
+serta bentuk naskah dinas (Permen PANRB 80/2012 dicabut Permen PANRB 15/2017; kini Permendagri 1/2023
+untuk pemda dan Permen PANRB 21/2021 untuk internal PANRB). Tidak ada peraturan yang membakukan gaya
+bahasa kedinasan, dan SHP bukan salah satu jenis naskah dinas. Karena itu lapis ini ditulis sebagai
+lapis gaya dengan batas, dan gaya selingkung instansi ditempatkan lebih tinggi.
+
+### Aturan baru
+
+- **`references/kedinasan.md`** memuat dasar yang mengikat, enam ciri kalimat kedinasan, tabel
+  pelonggaran K1 sampai K10, formula yang sah menurut posisi, leksikon resmi (daftar putih dan daftar
+  hitam), tabel penulisan permukaan menurut EYD V, contoh sebelum-sesudah, dan hal yang tidak
+  dilonggarkan.
+- **Pelonggaran K1-K10.** Pembuka formula satu per benang yang membawa klaim; dua "bahwa" per kalimat;
+  "tersebut" dan "dimaksud" di dalam kalimat dengan rujukan tunggal; pasif impersonal pada kalimat
+  lingkup, penilaian umum, batas, dan rekomendasi; nominalisasi sebagai subjek atau objek; penghubung
+  resmi satu per benang; "Berdasarkan uraian tersebut, dapat disimpulkan bahwa ..." sekali dalam
+  naskah; "dalam rangka" + nomina, "sehubungan dengan" + hal konkret, "dalam hal" + klausa syarat;
+  "kami" pada pengantar rekomendasi.
+- **Kalimat lengkap.** Fragmen, kalimat tanya, dan seruan tidak dipakai. Ini menutup celah yang
+  membuat contoh bernada esai.
+- **Daftar hitam kedinasan.** "Adapun", "perlu kami sampaikan", "sehubungan dengan hal tersebut",
+  "dalam hal ini", "pada saat ini", "adalah merupakan", "dalam rangka untuk", "agar supaya", "seperti
+  misalnya", "demikian disampaikan", dan "atas perhatiannya" tetap dilarang (pola 36).
+- **Pola 35 dan 36.** Kalimat dengan tiga "bahwa" atau lebih, dan basa-basi kedinasan dari daftar
+  hitam.
+- **Urutan prioritas diperbarui.** Aturan isi SHP, lalu sampel penulis atau gaya selingkung instansi,
+  lalu EYD V dan KBBI, lalu lapis kedinasan, lalu gerbang register analitis, lalu humanizer-id.
+
+### Perubahan pada berkas
+
+- `SKILL.md`: versi 1.6.0, rujukan register kedinasan pada langkah 8, butir "Periksa register
+  kedinasan", berkas rujukan baru, skrip menjadi sembilan angka dan pola 29 sampai 36.
+- `references/kedinasan.md`: berkas baru.
+- `references/pola-bahasa.md`: judul dan pembuka menjadi "analitis dalam register kedinasan", bagian
+  baru "Lapis register kedinasan", enam baris baru pada tabel penyelesaian pertentangan, empat butir
+  baru pada periksa sebelum menyerahkan, pemeriksaan mekanis menjadi empat belas butir.
+- `references/prosa.md`: gerbang register menyebut register kedinasan, empat entri daftar mubazir
+  diberi catatan pelonggaran.
+- `references/verba.md`: catatan K4 pada §4.
+- `references/humanizer-id/humanizer-id.md`: urutan prioritas menyebut lapis kedinasan.
+- `examples/shp-contoh.md`: ditulis ulang ke register kedinasan. Angka, penyebut, dan argumen tetap.
+  Fragmen dan pembalikan cleft dihapus, pembuka formula dipakai pada dua benang, kesalahan tulis
+  "saranganya" dan istilah "existing" diperbaiki, "antar perangkat" menjadi "antarperangkat".
+- `scripts/uji-pola.py`: menambah `pola35` (kalimat dengan tiga "bahwa" atau lebih) dan `pola36`
+  (basa-basi kedinasan). Keluaran menjadi sembilan angka.
+- `README.md`, `PANDUAN.md`, `CONTRIBUTING.md`: versi, daftar berkas, prinsip, butir pemeriksaan.
+
+### Pengujian
+
+- `uji-pola.py` pada `examples/shp-contoh.md`: `pola29=0 pola30=0 karena_itu=0 disebabkan_karena=0
+  pola32=0 pola33=0 pola34=0 pola35=0 pola36=0`, kode keluar 0.
+- Contoh baru diukur: rata-rata 20,8 kata per kalimat, kalimat di atas 25 kata 12,0 per 1000, di atas
+  35 kata 2,4 per 1000. Contoh lama 19,4; 11,9; 1,5 dengan pengukur yang sama.
+- Nisbah angka contoh lama dan baru dibandingkan: tidak ada angka yang hilang; tiga kemunculan
+  tambahan (penyebut 1.284 pada 877 sarana, tahun 2025 pada akhir periode, dan 32,1% aset desa pada
+  Ringkasan Eksekutif) semuanya sudah ada di badan contoh.
+- `pola35` dan `pola36` diuji pada kalimat buatan: satu kalimat dengan tiga "bahwa" menghasilkan
+  `pola35=1`, empat frasa daftar hitam menghasilkan `pola36=4`.
+
+
 ## 1.5.0
 
 Pola 34: titik dua dan titik koma bukan perekat argumen; titik koma nol di badan argumen.

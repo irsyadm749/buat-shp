@@ -91,6 +91,11 @@ Bentuk pasif tanpa pelaku tetap dapat dipakai bila pelakunya memang tidak diketa
 misalnya pada kalimat yang menyatakan keadaan umum. Yang dilarang adalah menyembunyikan pelaku yang
 sebenarnya diketahui.
 
+Lapis [kedinasan](kedinasan.md) K4 menambah satu batas yang sah: pasif impersonal dipakai pada kalimat
+lingkup atau metode ("Pengujian dilakukan terhadap 386 sarana"), penilaian umum ("Ketentuan itu belum
+ditetapkan"), batas ("perlu diuji lebih lanjut"), dan rekomendasi ("agar dilaksanakan"). Di luar
+empat jenis kalimat itu, aturan pada tabel di atas tetap berlaku penuh.
+
 ## 5. Pasangan afiks harus sepadan
 
 Bentuk pasif harus diturunkan dari bentuk aktif yang sepadan: **di-...-i** dari **me-...-i**, dan

@@ -7,13 +7,15 @@ membangun kalimat.
 
 ## Gerbang register
 
-Sebelum menyunting satu kalimat pun, tetapkan bahwa naskah ini adalah **prosa analitis formal**.
-Ciri yang disengaja dan harus dipertahankan:
+Sebelum menyunting satu kalimat pun, tetapkan bahwa naskah ini adalah **prosa analitis formal dalam
+register kedinasan**. Ciri yang disengaja dan harus dipertahankan:
 
-- Kalimat panjang dengan anak kalimat, karena satu kalimat sering memuat kondisi, sebab, dan akibat
+- Kalimat lengkap dengan anak kalimat, karena satu kalimat sering memuat kondisi, sebab, dan akibat
   sekaligus.
 - Kepadatan tinggi: satu halaman memuat beberapa temuan, angka, dan rujukan.
 - Istilah teknis dan normatif dipakai apa adanya, tanpa penjelasan berulang.
+- Bunyi resmi lembaga: kalimat lengkap tanpa fragmen, sebutan jabatan dan instansi lengkap, dan
+  formula posisi yang sah menurut [kedinasan](kedinasan.md).
 
 Kepadatan itu bukan kelalaian. Naskah SHP dibaca oleh pihak yang akan mempertanggungjawabkan isinya,
 dan memendekkan kalimat agar terdengar luwes akan menghilangkan syarat, cakupan, dan sebab yang justru
@@ -21,6 +23,11 @@ menjadi kekuatan naskah.
 
 Daftar pola pada `pola-bahasa.md` dipakai untuk **membuang kalimat yang tidak menambah fakta**, bukan
 untuk memendekkan naskah formal. Jangan mengubah register hanya agar terdengar lebih luwes.
+
+Sebaliknya, jangan takut pada bentuk resmi. Pembuka formula, pasif resmi, kata tunjuk "tersebut",
+dan penghubung resmi yang menyatakan hubungan nyata bukan kemubaziran; batasnya diatur pada tabel
+pelonggaran K1 sampai K10 di [kedinasan](kedinasan.md). Yang tetap dilarang adalah basa-basi tanpa
+isi, yaitu daftar hitam pada berkas itu.
 
 Bila satu kalimat terasa berat, periksa dua hal sebelum memendekkannya: apakah ada klausa yang tidak
 menambah fakta, atau apakah susunannya yang salah. Sering kali masalahnya yang kedua.
@@ -307,17 +314,17 @@ penghapusannya tidak mengubah makna, hapus.
 | mengenai | tentang, atau hapus |
 | berbagai | (hapus, atau sebutkan jumlahnya) |
 | sangat, cukup, cukup signifikan | (hapus, atau sebutkan angkanya) |
-| dalam rangka | untuk |
-| telah dilakukan | (sebut pelakunya, atau pakai kata kerja langsung) |
+| dalam rangka | untuk; "dalam rangka" + nomina kegiatan sah (kedinasan K8) |
+| telah dilakukan | (sebut pelakunya, atau pakai kata kerja langsung); pasif impersonal sah pada kalimat lingkup dan batas (kedinasan K4) |
 | sebagaimana mestinya | (hapus, atau sebutkan standarnya) |
 | secara (tanpa makna tambahan) | (hapus) |
 | merupakan | adalah, atau hapus |
 | bertujuan untuk | untuk |
 | diharapkan dapat | (hapus) |
 | perlu kiranya | (hapus) |
-| sehubungan dengan | (hapus, atau mulai dari kondisinya) |
+| sehubungan dengan | (hapus, atau mulai dari kondisinya); sah bila menyebut hal konkret (kedinasan K9) |
 | berkaitan dengan | (hapus, atau sebut hubungannya) |
-| dalam hal | bila, atau hapus |
+| dalam hal | bila, atau hapus; sah sebagai klausa syarat resmi (kedinasan K9) |
 | melakukan upaya | (sebut tindakannya) |
 | mengoptimalkan, memaksimalkan | (sebut angka atau tindakannya) |
 | sinergi, holistik, komprehensif | (sebut isinya) |

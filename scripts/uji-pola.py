@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Pemeriksa mekanis pola bahasa pada naskah sintesa.
 
-Menghitung enam hal yang paling sering lolos pada naskah sintesa, dan yang paling
+Menghitung delapan hal yang paling sering lolos pada naskah sintesa, dan yang paling
 mudah diperiksa dengan mesin:
 
 1. Paragraf yang dibuka kata tunjuk tanpa menyebut objeknya (pola 29).
@@ -12,12 +12,15 @@ mudah diperiksa dengan mesin:
    laporan hasil evaluasi/penilaian/pemeriksaan, dan nama berkas dokumen.
 6. Tanda baca perekat argumen (pola 34): titik koma di badan argumen dan titik dua yang diikuti
    klausa berpredikat, bukan pemerincian daftar.
+7. Kalimat dengan tiga "bahwa" atau lebih (pola 35). Batas lapis kedinasan dua "bahwa" per kalimat.
+8. Basa-basi kedinasan dari daftar hitam (pola 36), misalnya "adapun", "dalam rangka untuk",
+   "sehubungan dengan hal tersebut", dan "pada saat ini".
 
 Ketergantungan: pustaka standar Python 3.8 atau lebih baru. Tidak ada paket luar.
 
     python scripts/uji-pola.py naskah.md
 
-Keluaran berupa satu baris berisi tujuh angka. Skrip keluar dengan kode 1 bila ada
+Keluaran berupa satu baris berisi sembilan angka. Skrip keluar dengan kode 1 bila ada
 temuan, sehingga dapat dipakai pada pemeriksaan otomatis sebelum naskah diserahkan.
 
 Pilihan:
@@ -29,7 +32,7 @@ Pilihan:
                        memang memuat kata umum. Dapat diulang.
 
 Skrip ini memeriksa bentuk permukaan, bukan mutu argumen. Naskah yang bersih pada
-ketujuh angka ini belum tentu baik, tetapi naskah yang kotor pada salah satunya
+kesembilan angka ini belum tentu baik, tetapi naskah yang kotor pada salah satunya
 pasti perlu disunting. Penyaring mutu argumen dan uji pembaca tetap dijalankan
 secara manual.
 """
@@ -87,6 +90,21 @@ PEMISAH_KLAUSA = re.compile(r"(?<=[.!?;])[ \t]+")
 
 # Pola 32: verba atribusi yang menggeser pelaku penilaian.
 ATRIBUSI_GESER = re.compile(r"(?<![A-Za-z])(mencatat|mencatatkan)(?![A-Za-z])", re.IGNORECASE)
+
+# Pola 35: "bahwa" bertingkat. Lapis kedinasan mengizinkan paling banyak dua "bahwa" dalam satu
+# kalimat; tiga atau lebih keluar dari batas itu.
+BAHWA = re.compile(r"\bbahwa\b", re.IGNORECASE)
+PEMISAH_KALIMAT = re.compile(r"(?<=[.!?])[ \t]+")
+
+# Pola 36: basa-basi kedinasan yang tetap dilarang meskipun terdengar resmi. Daftar ini sama
+# dengan daftar hitam pada references/kedinasan.md.
+BASA_BIROKRATIS = re.compile(
+    r"\b(?:adapun|perlu kami sampaikan|bersama ini kami sampaikan|"
+    r"sehubungan dengan hal tersebut|dalam hal ini|pada saat ini|"
+    r"adalah merupakan|dalam rangka untuk|agar supaya|seperti misalnya|"
+    r"demikian disampaikan|atas perhatian\w*)\b",
+    re.IGNORECASE,
+)
 
 # Baris yang tidak diperiksa: judul, tabel, garis pemisah, dan penanda tebal.
 BUKAN_PROSA = ("#", "|", "---", "**")
@@ -176,6 +194,41 @@ def hitung_atribusi(badan: str) -> int:
     return jumlah
 
 
+def paragraf_prosa(badan: str) -> list[str]:
+    """Menyatukan baris terbungkus menjadi paragraf prosa."""
+    paragraf: list[str] = []
+    sedang: list[str] = []
+    for baris in badan.splitlines():
+        isi = baris.strip()
+        if not isi or isi.startswith(BUKAN_PROSA):
+            if sedang:
+                paragraf.append(" ".join(sedang))
+                sedang = []
+            continue
+        sedang.append(isi)
+    if sedang:
+        paragraf.append(" ".join(sedang))
+    return paragraf
+
+
+def hitung_bahwa_bertingkat(badan: str) -> int:
+    """Menghitung kalimat dengan tiga "bahwa" atau lebih (pola 35)."""
+    jumlah = 0
+    for p in paragraf_prosa(badan):
+        for kalimat in PEMISAH_KALIMAT.split(p):
+            if len(BAHWA.findall(kalimat)) >= 3:
+                jumlah += 1
+    return jumlah
+
+
+def hitung_basa_birokratis(badan: str) -> int:
+    """Menghitung basa-basi kedinasan dari daftar hitam (pola 36)."""
+    jumlah = 0
+    for p in paragraf_prosa(badan):
+        jumlah += len(BASA_BIROKRATIS.findall(p))
+    return jumlah
+
+
 def hitung_sebutan_umum(badan: str, kecuali: list[re.Pattern]) -> int:
     jumlah = 0
     for temuan in SEBUTAN_UMUM.finditer(badan):
@@ -189,7 +242,7 @@ def hitung_sebutan_umum(badan: str, kecuali: list[re.Pattern]) -> int:
 
 def main() -> int:
     parser = argparse.ArgumentParser(
-        description="Periksa pola 29, 30, 31, 32, 33, dan 34 pada naskah sintesa."
+        description="Periksa pola 29 sampai 36 pada naskah sintesa."
     )
     parser.add_argument("naskah", help="berkas Markdown yang diperiksa")
     parser.add_argument(
@@ -229,14 +282,20 @@ def main() -> int:
     atribusi = hitung_atribusi(badan)
     dokumen = hitung_dokumen_bahan(badan)
     perekat = hitung_tanda_perekat(badan)
+    bahwa_bertingkat = hitung_bahwa_bertingkat(badan)
+    basa_birokratis = hitung_basa_birokratis(badan)
 
     print(
         f"pola29={pembuka}  pola30={umum}  "
         f"karena_itu={arah}  disebabkan_karena={salah}  "
-        f"pola32={atribusi}  pola33={dokumen}  pola34={perekat}"
+        f"pola32={atribusi}  pola33={dokumen}  pola34={perekat}  "
+        f"pola35={bahwa_bertingkat}  pola36={basa_birokratis}"
     )
 
-    if pembuka or umum or arah or salah or atribusi or dokumen or perekat:
+    if (
+        pembuka or umum or arah or salah or atribusi or dokumen or perekat
+        or bahwa_bertingkat or basa_birokratis
+    ):
         print(
             "temuan: perbaiki sebelum menyerahkan. "
             "Aturan tiap pola pada references/pola-bahasa.md.",

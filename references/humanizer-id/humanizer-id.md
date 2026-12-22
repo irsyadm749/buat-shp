@@ -67,8 +67,9 @@ prioritasnya ditetapkan begini:
    baca, pembuka, dan kata penghubung mengikuti sampel, termasuk kalau sampel memakai tanda pisah.
 3. **Kaidah EYD V dan KBBI mengikat untuk ejaan dan bentuk kata.** Ini tidak boleh dilanggar.
    Rujukannya `kaidah-eyd.md`.
-4. **Gerbang register formal analitis SHP mengalahkan pola yang menurunkan formalitas.** Misalnya
-   "punya" untuk "memiliki" tidak dipakai pada naskah SHP.
+4. **Gerbang register formal analitis SHP dan lapis register kedinasan mengalahkan pola yang menurunkan
+   formalitas.** Misalnya "punya" untuk "memiliki" tidak dipakai pada naskah SHP. Pelonggaran yang
+   disengaja ada pada `../kedinasan.md` K1 sampai K10, bukan pada daftar pola ini.
 5. **Pola di §1 sampai §32 dipakai untuk sisanya.** Pola tidak pernah dipakai sebagai alasan
    untuk mengubah ejaan yang benar, dan ejaan yang benar tidak pernah dipakai sebagai alasan
    untuk menaikkan ragam bahasa.
