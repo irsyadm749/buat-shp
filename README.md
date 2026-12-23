@@ -1,6 +1,6 @@
 # buat-shp
 
-**Versi 1.7.0.** Riwayat perubahan dan hasil uji ada pada [CHANGELOG](CHANGELOG.md).
+**Versi 1.9.1.** Riwayat perubahan dan hasil uji ada pada [CHANGELOG](CHANGELOG.md).
 
 Skill untuk menyusun **Sintesa Hasil Pengawasan (SHP)** dari bahan pengawasan: LHP, matriks temuan,
 laporan evaluasi, atau data pendukung lain.
@@ -84,7 +84,8 @@ CHANGELOG.md                        riwayat versi, hasil uji, dan catatan cacat
 references/
   prosa.md                          gerbang register, alur AREL, kalimat deduktif,
                                     bahasa efektif, transisi, penempatan
-  verba.md                          prinsip verba: afiks, ketransitifan, kelaziman bentuk
+  verba.md                          prinsip verba: afiks, ketransitifan, kelaziman bentuk,
+                                    keserasian makna verba dengan objek
   mesin-benang.md                   inventaris pointer, pembentukan benang, urutan, aturan tabel
   bukti-dan-keyakinan.md            tingkat keyakinan, konflik sumber, referensi online
   mutu-argumen.md                   tiga belas penyaring dan contoh kegagalan
@@ -100,7 +101,7 @@ examples/
   bahan-contoh.md                   masukan contoh (karangan)
   shp-contoh.md                     keluaran dari masukan itu
 scripts/
-  uji-pola.py                       pemeriksa mekanis pola 29 sampai 45
+  uji-pola.py                       pemeriksa mekanis pola 29 sampai 45, 51 sampai 54
 ```
 
 ## Prinsip yang ditanam
@@ -164,8 +165,10 @@ Irama kalimat dibandingkan dua SHP acuan:
 | SHP acuan 2 | 19,5 | 13,2 | 7,9 |
 | Hasil skill | 20,3 | 13,0 | 3,7 |
 
-Yang belum diuji: bahan nyata, dan topik di luar sarana publik seperti pengadaan barang/jasa, dana
-desa, atau keuangan daerah.
+Yang belum diuji: topik di luar sarana publik dan BUMN seperti pengadaan barang/jasa, dana desa,
+atau keuangan daerah. Uji pada bahan nyata telah dilakukan pada tiga laporan penilaian maturitas
+manajemen risiko BUMN (2025) dengan versi 1.9.0; hasilnya melahirkan pola 51 sampai 54 pada versi
+1.9.1.
 
 ## Rujukan kaidah bahasa
 

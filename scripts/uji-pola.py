@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Pemeriksa mekanis pola bahasa pada naskah sintesa.
 
-Menghitung sembilan hal yang paling sering lolos pada naskah sintesa, dan yang paling
+Menghitung lima belas hal yang paling sering lolos pada naskah sintesa, dan yang paling
 mudah diperiksa dengan mesin:
 
 1. Paragraf yang dibuka kata tunjuk tanpa menyebut objeknya (pola 29).
@@ -377,7 +377,7 @@ def hitung_sebutan_umum(badan: str, kecuali: list[re.Pattern]) -> int:
 
 def main() -> int:
     parser = argparse.ArgumentParser(
-        description="Periksa pola 29 sampai 37 pada naskah sintesa."
+        description="Periksa pola 29 sampai 45 dan sebagian 46 sampai 54 pada naskah sintesa."
     )
     parser.add_argument("naskah", help="berkas Markdown yang diperiksa")
     parser.add_argument(

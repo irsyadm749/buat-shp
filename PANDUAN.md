@@ -96,7 +96,8 @@ references/
                                   transisi, penempatan, menunjukkan bukan menyangkal
   kedinasan.md                    register kedinasan: dasar EYD V, pelonggaran K1–K10, formula posisi,
                                   leksikon resmi, penulisan permukaan
-  verba.md                        prinsip verba, afiks, ketransitifan, kelaziman bentuk
+  verba.md                        prinsip verba, afiks, ketransitifan, kelaziman bentuk,
+                                  keserasian makna verba dengan objek
   mesin-benang.md                 inventaris pointer, pembentukan benang, urutan, aturan tabel
   bukti-dan-keyakinan.md          tingkat keyakinan, konflik sumber, referensi online
   mutu-argumen.md                 tiga belas penyaring dan contoh kegagalan
@@ -105,7 +106,7 @@ references/
   humanizer-id/                   lapisan penyuntingan prosa bahasa Indonesia (humanizer-id 1.0.0):
                                   humanizer-id.md, pola-ai.md, kaidah-eyd.md, kamus-frasa.md
 scripts/
-  uji-pola.py                     pemeriksa mekanis pola 29 sampai 45
+  uji-pola.py                     pemeriksa mekanis pola 29 sampai 45, 51 sampai 54
 ```
 
 ## Yang tidak dihasilkan

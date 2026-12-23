@@ -346,7 +346,7 @@ transisi, tabel penempatan, prinsip
 
 ## Skrip
 
-- `scripts/uji-pola.py`: pemeriksa mekanis pola 29 sampai 45 dan 46 (sebagian). Pustaka
+- `scripts/uji-pola.py`: pemeriksa mekanis pola 29 sampai 45 dan sebagian pola 46 sampai 54. Pustaka
   standar Python 3.8 atau lebih baru, tanpa paket luar.
 
   ```bash

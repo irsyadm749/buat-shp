@@ -6,7 +6,7 @@ hanya menghitung bentuk permukaan.
 ## Alur
 
 1. Ubah berkas yang perlu diubah.
-2. Jalankan `python scripts/uji-pola.py` pada berkas di `examples/`. Kesepuluh angka harus nol.
+2. Jalankan `python scripts/uji-pola.py` pada berkas di `examples/`. Kelima belas angka harus nol.
 3. Naikkan `version:` pada frontmatter `SKILL.md`.
 4. Catat perubahan pada `CHANGELOG.md`, termasuk **apa yang diuji dan bagaimana hasilnya**. Bedanya
    "ditambahkan" dan "diuji" penting bagi pembaca berikutnya.
@@ -49,7 +49,8 @@ pelanggaran kepada setiap pembaca berikutnya.
 
 - **Uji pada bahan nyata.** Skill baru diuji pada satu bahan karangan. Laporan tentang perilakunya pada
   LHP atau matriks temuan sungguhan adalah kontribusi yang paling berharga.
-- **Uji pada topik lain.** Pengadaan barang/jasa, dana desa, keuangan daerah, dan BUMN belum dicoba.
+- **Uji pada topik lain.** Pengadaan barang/jasa, dana desa, keuangan daerah, dan BUMN sudah dicoba
+  pada 1.9.1; pengujian lebih lanjut pada topik itu tetap terbuka.
 - **Koreksi kaidah bahasa.** Rujukan pada `references/verba.md` dan `references/prosa.md` dapat
   diperbaiki bila ada sumber yang lebih tepat, terutama dari Badan Bahasa atau KBBI.
 
