@@ -7,7 +7,7 @@ description: |
   menulis Ringkasan Eksekutif dan Rekomendasi Strategis. Pakai saat pengguna menyebut
   SHP, sintesa hasil pengawasan, sintesis temuan, atau meminta banyak temuan
   pengawasan digabung menjadi satu naskah sintesa.
-version: 1.8.0
+version: 1.9.0
 ---
 
 # Menyusun Sintesa Hasil Pengawasan
@@ -214,7 +214,7 @@ kalimat, lalu ulangi pada tingkat bagian: baca hanya kalimat pertama setiap bena
 lalu hanya kalimat terakhirnya. Rasa mekanis hampir selalu berasal dari lintasan kedua ini, bukan
 dari pilihan kata.
 
-Sesudah pola 1 sampai 45, jalankan lapisan [humanizer-id](references/humanizer-id/humanizer-id.md):
+Sesudah pola 1 sampai 50, jalankan lapisan [humanizer-id](references/humanizer-id/humanizer-id.md):
 katalog pola tulisan AI bahasa Indonesia P-01 sampai P-40, kaidah EYD V dan KBBI, serta kamus frasa.
 Urutan prioritasnya mengikat: aturan isi dan bentuk baku SHP lebih dahulu, lalu sampel tulisan
 pengguna atau gaya selingkung instansi, lalu kaidah EYD dan KBBI, lalu lapis register kedinasan, lalu
@@ -341,7 +341,7 @@ transisi, tabel penempatan, prinsip
 
 ## Skrip
 
-- `scripts/uji-pola.py`: pemeriksa mekanis pola 29 sampai 45. Pustaka
+- `scripts/uji-pola.py`: pemeriksa mekanis pola 29 sampai 45 dan 46 (sebagian). Pustaka
   standar Python 3.8 atau lebih baru, tanpa paket luar.
 
   ```bash

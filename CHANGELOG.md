@@ -1,5 +1,47 @@
 # Riwayat Versi
 
+## 1.9.0
+
+Pola 46 sampai 50: bukti disajikan sebagai sebab, akibat belum diuji ditulis sebagai fakta, personifikasi
+subjek abstrak, istilah baku dipendekkan, dan tahun konkret pada penyebutan pertama.
+
+### Temuan dari penyuntingan pengguna
+
+Pengguna menyesuaikan naskah SHP yang ditulis dengan versi 1.8.0. Dari sekitar 25 titik perubahan,
+lima kebiasaan penulis belum tertangkap skill: (1) "karena" dipakai untuk menyambung bukti, bukan
+sebab; (2) akibat yang belum diuji ditulis sebagai fakta ("keyakinan belum diberikan");
+(3) subjek abstrak dipersonifikasi ("tindak lanjut rekomendasi tidak memiliki pihak yang memantau");
+(4) istilah baku dipendekkan di sebagian kalimat ("dasar keputusan" di samping "pengambilan keputusan",
+"kejadian" di samping "kejadian risiko"); (5) "tahun penilaian" dipakai tanpa tahun konkret.
+Kiasan "berhenti pada" juga ditambahkan ke pola 38.
+
+### Aturan baru
+
+**46. Bukti disajikan sebagai sebab.** "Karena" tidak dipakai untuk menyambung klausa yang berisi
+bukti atau tempat keadaan terlihat. Pakai "tampak pada", "tercermin pada", "terlihat pada", atau
+"ditunjukkan oleh". Uji: bila klausa sesudahnya dihapus, apakah keadaan sebelumnya tetap terjadi?
+Bila ya, itu bukti, bukan sebab.
+
+**47. Akibat yang belum diuji ditulis sebagai fakta.** Untuk penilaian yang belum dilakukan, tulis
+"belum dapat dipastikan", "belum dapat dinilai", atau "belum dapat disimpulkan", bukan "belum
+diberikan".
+
+**48. Personifikasi subjek abstrak.** "Tindak lanjut rekomendasi tidak memiliki pihak yang memantau"
+diganti "tidak ada pemantauan atas tindak lanjut rekomendasi".
+
+**49. Istilah baku yang dipendekkan.** Pakai istilah utuh pada setiap kemunculan: "pengambilan
+keputusan", "kejadian risiko", "skor maturitas risiko", "peran lini pertama".
+
+**50. Tahun atau nomor konkret pada penyebutan pertama.** "Tahun penilaian" ditulis "tahun
+penilaian yaitu tahun 2025" pada penyebutan pertama, lalu boleh singkat sesudahnya.
+
+### Perubahan pada berkas
+
+- `SKILL.md`: versi 1.9.0, rujukan pola menjadi 1 sampai 50.
+- `references/pola-bahasa.md`: pola 46 sampai 50, kiasan "berhenti pada" pada pola 38, daftar periksa
+  44 sampai 48, rujukan rentang pola diperbarui.
+- `scripts/uji-pola.py`: belum ditambah pemeriksaan baru untuk pola 46 sampai 50.
+
 ## 1.8.0
 
 Pola 38 sampai 45: diksi kiasan, kata tunjuk "itu", kata tugas terpangkas, pelaku pasif di belakang,

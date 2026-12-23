@@ -44,8 +44,8 @@ Mulai versi 1.3.0, pola tulisan AI berbahasa Indonesia diambil dari skill `human
 penuh ada di folder itu: `humanizer-id.md`, `pola-ai.md` (P-01 sampai P-40), `kaidah-eyd.md`, dan
 `kamus-frasa.md`. Isi kaidahnya tidak diubah; hanya jalur rujukannya yang disesuaikan.
 
-Lapisan ini diterapkan pada lintasan kedua, sesudah pola 1 sampai 45. Keduanya bekerja pada tingkat
-berbeda: pola 1–45 mengatur bentuk khas naskah pengawasan (rincian, arah sebab-akibat, nama pihak,
+Lapisan ini diterapkan pada lintasan kedua, sesudah pola 1 sampai 50. Keduanya bekerja pada tingkat
+berbeda: pola 1–50 mengatur bentuk khas naskah pengawasan (rincian, arah sebab-akibat, nama pihak,
 penilaian berkriteria), sedangkan humanizer-id mengatur ciri prosa mesin yang umum (kontras hiasan,
 penutup berulang, triad, ejaan).
 
@@ -61,7 +61,7 @@ penutup berulang, triad, ejaan).
    analitis.** Pelonggaran K1 sampai K10 hanya berlaku sejauh dinyatakan di situ.
 5. **Gerbang register formal analitis (`prosa.md`) mengalahkan pola humanizer-id yang menurunkan
    formalitas.** Contoh: P-26 menyarankan "punya" untuk "memiliki"; pada SHP "punya" tidak dipakai.
-6. **Pola humanizer-id §1–§26 dan pola bahasa 1 sampai 45 berlaku bersama.** Bila keduanya berbeda,
+6. **Pola humanizer-id §1–§26 dan pola bahasa 1 sampai 50 berlaku bersama.** Bila keduanya berbeda,
    pakai aturan yang lebih ketat; penyelesaian tiap titik ada pada tabel berikut.
 
 ### Penyelesaian pertentangan
@@ -692,8 +692,9 @@ pengganti "tersebut" diatur pola 39.
 
 **38. Diksi kiasan yang menggantikan hubungan formal.** Kata seperti "berpijak", "berpijakan",
 "bertumpu", "melekat", "menjangkau", "diserap", "bergerak", "melahirkan", "menelan", "mengakar",
-"membumi", "mencerminkan", "menjadi jangkar", "pilar", dan "tonggak" dipakai sebagai kiasan untuk
-hubungan yang dapat dinyatakan lugas.
+"membumi", "mencerminkan", "menjadi jangkar", "pilar", "tonggak", dan "berhenti pada" (seperti
+"kebijakan berhenti pada pernyataan") dipakai sebagai kiasan untuk hubungan yang dapat dinyatakan
+lugas.
 
 > Kiasan: Pengawasan risiko belum berpijak pada kriteria yang dapat diuji.
 >
@@ -706,7 +707,8 @@ hubungan yang dapat dinyatakan lugas.
 Perlakuan: ganti dengan hubungan lugas yang sesuai. "Berpijak pada" menjadi "berdasarkan" atau
 "didasarkan pada"; "diserap ke dalam" menjadi "dikaitkan dengan" atau "dimasukkan ke dalam";
 "menjangkau" menjadi "mencakup"; "melekat pada" menjadi "menjadi bagian dari"; "bertumpu pada"
-menjadi "berdasarkan"; "bergerak" menjadi "berubah" atau "berkembang". Uji: ganti dengan hubungan
+menjadi "berdasarkan"; "bergerak" menjadi "berubah" atau "berkembang"; "berhenti pada" menjadi
+"hanya berupa" atau "terbatas pada". Uji: ganti dengan hubungan
 lugas, lalu tanya apakah maknanya berubah. Bila tidak, kiasan itu hiasan dan dibuang.
 
 **39. "Itu" sebagai kata tunjuk pengganti "tersebut".** Kata tunjuk "itu" dipakai berulang
@@ -802,6 +804,66 @@ miring: *stress test*, *roadmap*, *loss event database*, *risk register*, *risk 
 tidak dimiringkan: Badan Pengawasan Keuangan dan Pembangunan, PT Jakarta Propertindo (Perseroda),
 JIEP, RKAP. Penulisan miring ini berlaku pada setiap kemunculan, bukan hanya pada kemunculan pertama.
 
+**46. Bukti disajikan sebagai sebab.** Kata "karena" dipakai untuk menyambung klausa yang
+sesungguhnya berisi bukti atau tempat keadaan itu terlihat, bukan sebab yang menghasilkan keadaan
+tersebut.
+
+> Keliru: Penentuan prioritas belum konsisten dengan selera risiko karena pada Perumda Dharma Jaya
+> masih terdapat kesalahan klasifikasi tingkat prioritas akibat desain matriks risiko.
+>
+> Benar: Penentuan prioritas belum konsisten dengan selera risiko, yang tampak pada kesalahan
+> klasifikasi tingkat prioritas pada Perumda Dharma Jaya akibat desain matriks risiko.
+
+Perlakuan: bedakan sebab dari bukti. Bila klausa sesudahnya menunjukkan tempat atau tanda yang
+membuktikan klaim, pakai "terlihat pada", "tercermin pada", "tampak pada", atau "ditunjukkan oleh".
+"Karena" hanya dipakai bila klausa sesudahnya benar-benar menghasilkan klausa sebelumnya. Uji: bila
+klausa sesudahnya dihapus, apakah keadaan sebelumnya tetap terjadi? Bila tidak, itu sebab; bila ya,
+itu bukti. Perhatikan bahwa "tampak", bukan "nampak", adalah bentuk baku.
+
+**47. Akibat yang belum diuji ditulis sebagai fakta.** Keadaan yang belum dapat disimpulkan ditulis
+seolah sudah pasti, misalnya "keyakinan belum diberikan" untuk penilaian yang belum dilakukan.
+
+> Berlebih: Satuan pengawas internal belum melakukan evaluasi, sehingga keyakinan yang memadai belum
+> diberikan.
+>
+> Tepat: Satuan pengawas internal belum melakukan evaluasi, sehingga keyakinan yang memadai belum
+> dapat dipastikan.
+
+Perlakuan: bedakan pernyataan tentang yang belum terjadi dari pernyataan tentang yang belum dapat
+disimpulkan. Bila yang belum ada adalah pengujian atau penilaian, tulis "belum dapat dipastikan",
+"belum dapat dinilai", atau "belum dapat disimpulkan".
+
+**48. Personifikasi subjek abstrak.** Subjek abstrak diberi tindakan atau kepemilikan yang hanya
+melekat pada pelaku manusia atau lembaga: "tindak lanjut rekomendasi tidak memiliki pihak yang
+memantau".
+
+> Personifikasi: Tanpa lini ketiga yang independen, tindak lanjut rekomendasi tidak memiliki pihak
+> yang memantau secara sistematis.
+>
+> Langsung: Tanpa lini ketiga yang independen, tidak ada pemantauan atas tindak lanjut rekomendasi
+> secara sistematis.
+
+Perlakuan: ubah menjadi "tidak ada + nomina tindakan" atau sebut pelakunya. "Kebijakan memiliki
+sasaran" menjadi "kebijakan menetapkan sasaran" atau "sasaran ditetapkan dalam kebijakan".
+
+**49. Istilah baku yang dipendekkan.** Istilah baku pada bahan atau pada peraturan dipendekkan di
+sebagian kalimat, sehingga satu hal disebut dengan dua nama: "dasar keputusan" di samping "pengambilan
+keputusan", "kejadian" di samping "kejadian risiko", "skor" di samping "skor maturitas risiko",
+"peran tersebut" di samping "peran lini pertama".
+
+Perlakuan: pakai istilah baku yang utuh pada setiap kemunculan, lalu singkat hanya bila sudah
+disebut utuh pada kalimat sebelumnya. Jangan memendekkan istilah hanya agar kalimat lebih pendek.
+
+**50. Tahun atau nomor konkret yang tidak disebut pada penyebutan pertama.** "Tahun penilaian" atau
+"periode penilaian" dipakai berulang tanpa pernah disebut tahunnya.
+
+> Kurang: Pada tahun penilaian, kelima BUMD belum memiliki kriteria ...
+>
+> Lengkap: Pada tahun penilaian yaitu tahun 2025, kelima BUMD belum memiliki kriteria ...
+
+Perlakuan: sebut tahun, nomor, atau satuan konkret pada penyebutan pertama, lalu singkat pada
+penyebutan berikutnya. Penyebutan pertama yang membiarkan pembaca menebak tahunnya adalah temuan.
+
 ## Yang tidak boleh disentuh
 
 - Angka, satuan, periode, penyebut, cakupan. Jangan dibulatkan atau disederhanakan.
@@ -820,8 +882,7 @@ JIEP, RKAP. Penulisan miring ini berlaku pada setiap kemunculan, bukan hanya pad
 
 Lima belas hal ini di luar soal gaya, tetapi paling sering lolos dan paling mudah diperiksa.
 
-Tiga belas di antaranya, yaitu pola 29 sampai pola 37 dan pola 38 sampai 45, dapat diperiksa dengan
-mesin memakai
+Pola 29 sampai 45 dan sebagian pola 46 sampai 50 dapat diperiksa dengan mesin memakai
 `scripts/uji-pola.py`. Skrip itu menghitung paragraf yang dibuka kata tunjuk, kalimat di dalam paragraf
 yang dibuka kata tunjuk dan "itu" yang berdiri sendiri sebagai pengganti klausa sebelumnya (pola 37),
 sebutan umum yang menggantikan nama pihak, "karena itu" yang arahnya tidak terbaca, bentuk "disebabkan
@@ -956,6 +1017,16 @@ naskah diserahkan. Pemeriksaan butir lain tetap dijalankan manual.
     pedoman"? Ganti dengan "pada"; "di" tetap untuk tempat fisik dan wilayah.
 43. Apakah istilah asing yang dipakai eksplisit sudah dimiringkan pada setiap kemunculan (pola 45),
     sedang nama lembaga, nama resmi dokumen, dan singkatan resmi tidak dimiringkan?
+44. Apakah "karena" dipakai untuk menyambung bukti, bukan sebab (pola 46)? Pakai "tampak pada",
+    "tercermin pada", atau "ditunjukkan oleh" bila klausa sesudahnya hanya menunjukkan bukti.
+45. Apakah akibat yang belum diuji ditulis sebagai fakta (pola 47): "keyakinan belum diberikan"
+    padahal evaluasi belum dilakukan? Tulis "belum dapat dipastikan".
+46. Apakah subjek abstrak dipersonifikasi (pola 48): "tindak lanjut rekomendasi tidak memiliki
+    pihak yang memantau"? Ubah menjadi "tidak ada pemantauan atas ...".
+47. Apakah istilah baku dipendekkan di sebagian kalimat (pola 49): "dasar keputusan" di samping
+    "pengambilan keputusan", "kejadian" di samping "kejadian risiko"? Pakai istilah utuh.
+48. Apakah "tahun penilaian" disebut tanpa tahunnya pada penyebutan pertama (pola 50)? Sebut
+    tahunnya, lalu singkat pada penyebutan berikutnya.
 
 ## Audit contoh di dalam skill
 
