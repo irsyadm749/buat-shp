@@ -100,7 +100,7 @@ examples/
   bahan-contoh.md                   masukan contoh (karangan)
   shp-contoh.md                     keluaran dari masukan itu
 scripts/
-  uji-pola.py                       pemeriksa mekanis pola 29 sampai 37
+  uji-pola.py                       pemeriksa mekanis pola 29 sampai 45
 ```
 
 ## Prinsip yang ditanam
@@ -142,7 +142,7 @@ untuk pemerincian daftar, label, atau kutipan. Hubungan klaim, bukti, dan akibat
 kata penghubung atau anak kalimat, atau dipecah menjadi kalimat utuh.
 
 **Lapisan humanizer-id.** Pola tulisan AI berbahasa Indonesia (`humanizer-id`) dipakai pada lintasan
-kedua, sesudah pola bahasa 1–37. Urutan prioritasnya: aturan isi dan bentuk baku SHP lebih dahulu,
+kedua, sesudah pola bahasa 1–54. Urutan prioritasnya: aturan isi dan bentuk baku SHP lebih dahulu,
 lalu sampel penulis atau gaya selingkung instansi, lalu kaidah EYD V dan KBBI, lalu lapis register
 kedinasan, lalu gerbang register formal analitis, baru pola humanizer-id. Titik pertentangan
 diselesaikan pada tabel di `references/pola-bahasa.md`.

@@ -23,6 +23,8 @@ mudah diperiksa dengan mesin:
 12. Pelaku pasif di belakang kalimat sebagai keterangan tempat (pola 41), misalnya "belum disajikan
     di JIEP".
 13. Preposisi "di" untuk pihak atau objek (pola 44), misalnya "di JIEP", "di perusahaan".
+14. Deiksis "seperti ini" yang menggantikan objek bernama (pola 53).
+15. "Ambang pemicu" yang memendekkan "ambang batas pemicu" (pola 54).
 
 Ketergantungan: pustaka standar Python 3.8 atau lebih baru. Tidak ada paket luar.
 
@@ -68,6 +70,12 @@ PEMBUKA_TUNJUK_KALIMAT = re.compile(
     r"^(Itu|Ini|Hal ini|Hal itu|Hal tersebut|Keadaan itu|Kondisi itu|Keadaan tersebut|"
     r"Kondisi tersebut|Penyebabnya|Akibatnya|Selisihnya|Hasilnya|Dampaknya|Keduanya|Ketiganya|"
     r"Seluruhnya|Semuanya)\b",
+    re.IGNORECASE,
+)
+# Pengecualian pola 37: "Hal ini ditunjukkan oleh ..." sah karena penyebut bukti menurut
+# pola 46, selama "hal ini" menunjuk satu keadaan bernama pada kalimat sebelumnya.
+HAL_INI_DITUNJUKKAN = re.compile(
+    r"^Hal\s+ini\s+(?:ditunjukkan|terlihat|tampak|tercermin)\b",
     re.IGNORECASE,
 )
 ITU_LEPAS = re.compile(
@@ -141,6 +149,12 @@ KIASAN = re.compile(
 # Pola 39: "itu" sebagai kata tunjuk pengganti "tersebut".
 ITU_TUNJUK = re.compile(r"\b[A-Za-z][\w-]*\s+itu\b", re.IGNORECASE)
 
+# Pola 53: deiksis "seperti ini" yang menggantikan objek bernama.
+SEPERTI_INI = re.compile(r"\bseperti\s+(?:ini|tersebut)\b", re.IGNORECASE)
+
+# Pola 54: "ambang pemicu" yang memendekkan "ambang batas pemicu".
+AMBANG_PENDEK = re.compile(r"\bambang\s+pemicu\b", re.IGNORECASE)
+
 # Pola 41: pasif dengan pelaku di ujung kalimat sebagai keterangan tempat.
 PASIF_DI_PELAKU = re.compile(
     r"\b(dilakukan|ditetapkan|disajikan|disusun|ditetapkan|dilaporkan|dikelola|diterapkan|"
@@ -210,8 +224,32 @@ def hitung_rujukan_pendek(badan: str) -> int:
         kalimat = PEMISAH_KALIMAT.split(p)
         for k in kalimat[1:]:
             if PEMBUKA_TUNJUK_KALIMAT.match(k.strip()):
+                if HAL_INI_DITUNJUKKAN.match(k.strip()):
+                    continue
                 jumlah += 1
         jumlah += len(ITU_LEPAS.findall(p))
+    return jumlah
+
+
+def hitung_seperti_ini(badan: str) -> int:
+    """Menghitung deiksis 'seperti ini' yang menggantikan objek bernama (pola 53)."""
+    jumlah = 0
+    for baris in badan.splitlines():
+        isi = baris.strip()
+        if not isi or isi.startswith(BUKAN_PROSA):
+            continue
+        jumlah += len(SEPERTI_INI.findall(isi))
+    return jumlah
+
+
+def hitung_ambang_pendek(badan: str) -> int:
+    """Menghitung 'ambang pemicu' yang memendekkan 'ambang batas pemicu' (pola 54)."""
+    jumlah = 0
+    for baris in badan.splitlines():
+        isi = baris.strip()
+        if not isi or isi.startswith(BUKAN_PROSA):
+            continue
+        jumlah += len(AMBANG_PENDEK.findall(isi))
     return jumlah
 
 
@@ -386,19 +424,22 @@ def main() -> int:
     itu_tunjuk = hitung_itu_tunjuk(badan)
     pasif_di_pelaku = hitung_pasif_di_pelaku(badan)
     di_pihak = hitung_di_pihak(badan)
+    seperti_ini = hitung_seperti_ini(badan)
+    ambang_pendek = hitung_ambang_pendek(badan)
 
     print(
         f"pola29={pembuka}  pola37={rujukan}  pola30={umum}  "
         f"karena_itu={arah}  disebabkan_karena={salah}  "
         f"pola32={atribusi}  pola33={dokumen}  pola34={perekat}  "
         f"pola35={bahwa_bertingkat}  pola36={basa_birokratis}  "
-        f"pola38={kiasan}  pola39={itu_tunjuk}  pola41={pasif_di_pelaku}  pola44={di_pihak}"
+        f"pola38={kiasan}  pola39={itu_tunjuk}  pola41={pasif_di_pelaku}  pola44={di_pihak}  "
+        f"pola53={seperti_ini}  pola54={ambang_pendek}"
     )
 
     if (
         pembuka or rujukan or umum or arah or salah or atribusi or dokumen or perekat
         or bahwa_bertingkat or basa_birokratis or kiasan or itu_tunjuk or pasif_di_pelaku
-        or di_pihak
+        or di_pihak or seperti_ini or ambang_pendek
     ):
         print(
             "temuan: perbaiki sebelum menyerahkan. "

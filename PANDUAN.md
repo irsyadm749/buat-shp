@@ -105,7 +105,7 @@ references/
   humanizer-id/                   lapisan penyuntingan prosa bahasa Indonesia (humanizer-id 1.0.0):
                                   humanizer-id.md, pola-ai.md, kaidah-eyd.md, kamus-frasa.md
 scripts/
-  uji-pola.py                     pemeriksa mekanis pola 29 sampai 37
+  uji-pola.py                     pemeriksa mekanis pola 29 sampai 45
 ```
 
 ## Yang tidak dihasilkan

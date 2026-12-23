@@ -1,5 +1,52 @@
 # Riwayat Versi
 
+## 1.9.1
+
+Pola 51 sampai 54 dan tiga penajaman dari penyuntingan pengguna atas naskah SHP lintas BUMN:
+kalimat topik Ringkasan Eksekutif tanpa aktor, uraian kewenangan pada pengantar rekomendasi, deiksis
+"seperti ini", dan istilah "ambang batas" yang dipendekkan.
+
+### Temuan dari penyuntingan pengguna
+
+Pengguna menyesuaikan naskah SHP yang ditulis dengan versi 1.9.0 (SHP maturitas manajemen risiko
+tiga BUMN). Dari sekitar 30 titik perubahan, kebiasaan penulis yang belum tertangkap skill:
+(1) paragraf Ringkasan Eksekutif dibuka kalimat topik pendek tanpa aktor dan tanpa angka
+("Kerangka risiko belum operasional."); (2) pengantar rekomendasi memuat uraian kewenangan aktor yang
+panjang; (3) "seperti ini" dipakai menggantikan objek bernama; (4) "ambang pemicu" dipakai
+bergantian dengan "ambang batas"; (5) klausa "ketika ..." dipakai untuk menyatakan sebab-akibat
+tanpa arah; (6) istilah bahan "ditindaklanjuti" diganti "dijalankan", sehingga satu hal punya dua
+nama. Penulis juga menambahkan "yang dilakukan penilaian" pada "lintas BUMN" dan mengganti
+"memperkuat" menjadi "memperburuk" untuk keadaan yang memburuk; keduanya dianggap pilihan diksi,
+bukan aturan baru.
+
+### Aturan baru
+
+**51. Kalimat topik tanpa aktor dan tanpa bukti di Ringkasan Eksekutif.** Paragraf Ringkasan dibuka
+kalimat pendek yang hanya menamai aspek, lalu buktinya menyusul. Hapus kalimat itu, mulai langsung
+dari keadaan yang menyebut aktor, angka, atau nama objek. Kalimat topik yang memuat klaim sekaligus
+aktor atau angka tetap dipakai.
+
+**52. Uraian kewenangan pada pengantar rekomendasi.** Pengantar rekomendasi cukup menyebut aktor
+penerima beserta singkatannya, lalu "agar:". Uraian kewenangan yang panjang dipindahkan ke butir yang
+memerlukannya, atau dihapus karena sudah terbaca dari nama jabatan dan bunyi butir.
+
+**53. Deiksis "seperti ini" yang menggantikan objek bernama.** "Seperti ini" diganti nama objeknya
+atau "objek tersebut"; sejalan dengan pola 37.
+
+**54. Istilah "ambang batas" dipendekkan menjadi "ambang pemicu".** Pakai "ambang batas" utuh, dan
+"ambang batas pemicu" bila yang dimaksud nilai pemicu.
+
+### Perubahan pada berkas
+
+- `SKILL.md`: versi 1.9.1, rujukan pola menjadi 1 sampai 54, Langkah 6 menambah aturan pengantar
+  rekomendasi tanpa uraian kewenangan.
+- `references/pola-bahasa.md`: pola 51 sampai 54, klausa "ketika" dan istilah "ditindaklanjuti" pada
+  bagian pola 31, daftar periksa 49 sampai 52, rentang pola diperbarui.
+- `references/kedinasan.md`: tabel formula pengantar rekomendasi menambah bentuk "... kepada [aktor],
+  agar:" dan larangan uraian kewenangan panjang.
+- `scripts/uji-pola.py`: pola 53 dan 54 ditambahkan; pengecualian "Hal ini ditunjukkan oleh ..."
+  pada pola 37 agar tidak tertangkap sebagai rujukan pendek (pola 46).
+
 ## 1.9.0
 
 Pola 46 sampai 50: bukti disajikan sebagai sebab, akibat belum diuji ditulis sebagai fakta, personifikasi

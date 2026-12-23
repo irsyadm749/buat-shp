@@ -44,8 +44,8 @@ Mulai versi 1.3.0, pola tulisan AI berbahasa Indonesia diambil dari skill `human
 penuh ada di folder itu: `humanizer-id.md`, `pola-ai.md` (P-01 sampai P-40), `kaidah-eyd.md`, dan
 `kamus-frasa.md`. Isi kaidahnya tidak diubah; hanya jalur rujukannya yang disesuaikan.
 
-Lapisan ini diterapkan pada lintasan kedua, sesudah pola 1 sampai 50. Keduanya bekerja pada tingkat
-berbeda: pola 1–50 mengatur bentuk khas naskah pengawasan (rincian, arah sebab-akibat, nama pihak,
+Lapisan ini diterapkan pada lintasan kedua, sesudah pola 1 sampai 54. Keduanya bekerja pada tingkat
+berbeda: pola 1–54 mengatur bentuk khas naskah pengawasan (rincian, arah sebab-akibat, nama pihak,
 penilaian berkriteria), sedangkan humanizer-id mengatur ciri prosa mesin yang umum (kontras hiasan,
 penutup berulang, triad, ejaan).
 
@@ -61,7 +61,7 @@ penutup berulang, triad, ejaan).
    analitis.** Pelonggaran K1 sampai K10 hanya berlaku sejauh dinyatakan di situ.
 5. **Gerbang register formal analitis (`prosa.md`) mengalahkan pola humanizer-id yang menurunkan
    formalitas.** Contoh: P-26 menyarankan "punya" untuk "memiliki"; pada SHP "punya" tidak dipakai.
-6. **Pola humanizer-id §1–§26 dan pola bahasa 1 sampai 50 berlaku bersama.** Bila keduanya berbeda,
+6. **Pola humanizer-id §1–§26 dan pola bahasa 1 sampai 54 berlaku bersama.** Bila keduanya berbeda,
    pakai aturan yang lebih ketat; penyelesaian tiap titik ada pada tabel berikut.
 
 ### Penyelesaian pertentangan
@@ -547,6 +547,16 @@ Batas pola ini: penggantian menambah kata, dan itu disengaja. Satu kalimat yang 
 akibatnya secara terpisah lebih panjang daripada satu kalimat yang menyelipkan keduanya, dan
 panjangnya itu yang membuat arahnya terbaca.
 
+**Klausa "ketika" tidak menyatakan arah sebab-akibat.** "Ketika Lini Kedua tidak menyerahkan risiko
+utama, kesenjangan peran tidak terdeteksi" menyatakan dua keadaan berdampingan tanpa menyebut mana
+yang menyebabkan mana. Tulis arahnya dengan "hal ini menyebabkan", "akibatnya", atau "sehingga":
+"Lini Kedua tidak menyerahkan risiko utama, hal ini menyebabkan kesenjangan peran tidak terdeteksi".
+"Hal ini" di sini sah karena menunjuk satu keadaan yang disebut namanya pada kalimat yang sama.
+
+**Istilah bahan untuk tindak lanjut.** Bila bahan memakai "ditindaklanjuti" untuk rekomendasi yang
+belum diselesaikan, pakai istilah itu, bukan "dijalankan": "rekomendasi perbaikan belum
+ditindaklanjuti manajemen". Satu istilah untuk satu hal sepanjang naskah (pola 49).
+
 **32. Verba atribusi yang menggeser pelaku penilaian.** "Mencatat" dan "mencatatkan" dipakai untuk
 mengatribusikan angka dan Fase temuan kepada entitas objek, seolah entitas itu yang mencatat
 penilaiannya sendiri. Pada naskah pengawasan, penilai adalah BPKP, sedangkan
@@ -674,7 +684,8 @@ Perlakuan:
   namanya.
 - **Sebab dan akibat** mengikuti pola 31 dan aturan ini sekaligus: "Hal ini menyebabkan ..." hanya sah
   bila "hal ini" menunjuk satu keadaan bernama pada kalimat sebelumnya; bila yang dirujuk rangkaian
-  argumen, sebut keadaannya.
+  argumen, sebut keadaannya. "Hal ini ditunjukkan oleh ..." sah dengan syarat yang sama, karena
+  penyebut bukti itu diatur pola 46.
 
 Pengulangan objek, angka, atau inti argumen yang menggantikan kata tunjuk **bukan kemubaziran**. Yang
 diukur sebagai kemubaziran adalah daftar tertutup pada [prosa](prosa.md), dan daftar itu tidak memuat
@@ -864,6 +875,62 @@ disebut utuh pada kalimat sebelumnya. Jangan memendekkan istilah hanya agar kali
 Perlakuan: sebut tahun, nomor, atau satuan konkret pada penyebutan pertama, lalu singkat pada
 penyebutan berikutnya. Penyebutan pertama yang membiarkan pembaca menebak tahunnya adalah temuan.
 
+**51. Kalimat topik tanpa aktor dan tanpa bukti di Ringkasan Eksekutif.** Paragraf Ringkasan
+Eksekutif dibuka dengan kalimat pendek yang hanya menamai aspek, misalnya "Kerangka risiko belum
+operasional." atau "Data dan teknologi risiko belum menghasilkan peringatan dini.", lalu buktinya
+menyusul. Pada Ringkasan, aspek yang belum disebut aktornya dan belum membawa angka tidak memberi
+pembaca apa pun yang dapat dipegang.
+
+> Tanpa pegang: Kerangka risiko belum operasional. Pada KCI dan PT Railink, kapasitas risiko belum
+> menjadi dasar penetapan selera risiko, ...
+>
+> Langsung: Pada KCI dan PT Railink, kapasitas risiko belum menjadi dasar penetapan selera risiko,
+> sedangkan pada KBN selera risiko belum diterapkan secara efektif ...
+
+Perlakuan: hapus kalimat topik itu dan mulai paragraf langsung dari keadaan yang menyebut aktor,
+angka, atau nama objeknya. Kalimat topik yang memuat klaim sekaligus nama aktor atau angka tidak
+termasuk dan tetap dipakai. Penilaian umum tanpa bukti di badan benang diatur pola 26.
+
+**52. Uraian kewenangan pada pengantar rekomendasi.** Pengantar rekomendasi menjelaskan panjang
+kewenangan aktor, misalnya "sesuai kewenangannya untuk menetapkan kebijakan tata kelola BUMN dan
+mengawasi penyelenggaraan kebijakan pengelolaan BUMN". Kewenangan yang sudah terbaca dari nama
+jabatan dan dari bunyi butirnya tidak perlu diulang.
+
+> Bertele-tele: Berdasarkan uraian tersebut, kami merekomendasikan kepada Kepala Badan Pengaturan
+> BUMN, sesuai kewenangannya untuk menetapkan kebijakan tata kelola BUMN dan mengawasi
+> penyelenggaraan kebijakan pengelolaan BUMN, agar:
+>
+> Langsung: Berdasarkan uraian tersebut, kami merekomendasikan kepada Kepala Badan Pengaturan BUMN
+> (BP BUMN), agar:
+
+Perlakuan: sebut aktor penerima rekomendasi beserta singkatannya, lalu "agar:". Dasar kewenangan yang
+memang diperlukan pembaca cukup diletakkan sekali sebagai anak kalimat pada butir yang memerlukannya,
+bukan pada pengantar.
+
+**53. Deiksis "seperti ini" yang menggantikan objek bernama.** "Seperti ini", "seperti tersebut",
+dan "hal seperti ini" dipakai menggantikan objek, keadaan, atau struktur yang baru disebut, padahal
+namanya ada dan dapat ditulis ulang.
+
+> Samar: Dengan struktur kepemilikan seperti ini, hasil penilaian risiko belum menjadi dasar ...
+>
+> Jelas: Dengan struktur kepemilikan risiko tersebut, hasil penilaian risiko belum menjadi dasar ...
+
+Perlakuan: ganti dengan objek yang namanya disebut, atau "struktur kepemilikan risiko tersebut".
+Aturannya sejalan dengan pola 37: pengulangan nama objek yang memulihkan konteks bukan kemubaziran.
+
+**54. Istilah "ambang batas" dipendekkan menjadi "ambang pemicu".** "Ambang pemicu" dan "ambang
+batas" dipakai berganti-ganti untuk hal yang sama, sehingga pembaca mengira ada dua ukuran.
+
+> Tidak konsisten: KRI belum dirancang sebagai sistem peringatan dini dengan ambang pemicu, padahal
+> indikator risiko utama menuntut ambang batas yang ditetapkan lebih dahulu.
+>
+> Konsisten: KRI belum dirancang sebagai sistem peringatan dini dengan ambang batas pemicu, padahal
+> indikator risiko utama menuntut ambang batas yang ditetapkan lebih dahulu.
+
+Perlakuan: pilih satu istilah dan pakai pada setiap kemunculan, yaitu "ambang batas" atau "ambang
+batas pemicu" bila yang dimaksud nilai pemicu. Ini perluasan pola 49 untuk istilah risiko yang lazim
+dipendekkan.
+
 ## Yang tidak boleh disentuh
 
 - Angka, satuan, periode, penyebut, cakupan. Jangan dibulatkan atau disederhanakan.
@@ -882,13 +949,14 @@ penyebutan berikutnya. Penyebutan pertama yang membiarkan pembaca menebak tahunn
 
 Lima belas hal ini di luar soal gaya, tetapi paling sering lolos dan paling mudah diperiksa.
 
-Pola 29 sampai 45 dan sebagian pola 46 sampai 50 dapat diperiksa dengan mesin memakai
+Pola 29 sampai 45 dan sebagian pola 46 sampai 54 dapat diperiksa dengan mesin memakai
 `scripts/uji-pola.py`. Skrip itu menghitung paragraf yang dibuka kata tunjuk, kalimat di dalam paragraf
 yang dibuka kata tunjuk dan "itu" yang berdiri sendiri sebagai pengganti klausa sebelumnya (pola 37),
 sebutan umum yang menggantikan nama pihak, "karena itu" yang arahnya tidak terbaca, bentuk "disebabkan
 karena", verba atribusi "mencatat", rujukan ke dokumen bahan (LHP, notisi, kertas kerja, matriks
 temuan, nama berkas), titik koma dan titik dua perekat argumen, kalimat dengan tiga "bahwa" atau lebih,
-serta basa-basi kedinasan dari daftar hitam.
+basa-basi kedinasan dari daftar hitam, deiksis "seperti ini" (pola 53), dan "ambang pemicu" yang
+memendekkan "ambang batas pemicu" (pola 54).
 Skrip mengeluarkan kode keluar 1 bila ada temuan, sehingga dapat dipakai sebagai penjaga sebelum
 naskah diserahkan. Pemeriksaan butir lain tetap dijalankan manual.
 
@@ -1027,6 +1095,14 @@ naskah diserahkan. Pemeriksaan butir lain tetap dijalankan manual.
     "pengambilan keputusan", "kejadian" di samping "kejadian risiko"? Pakai istilah utuh.
 48. Apakah "tahun penilaian" disebut tanpa tahunnya pada penyebutan pertama (pola 50)? Sebut
     tahunnya, lalu singkat pada penyebutan berikutnya.
+49. Apakah paragraf Ringkasan Eksekutif dibuka dengan kalimat topik pendek tanpa aktor dan tanpa
+    angka (pola 51)? Hapus kalimat itu, mulai dari keadaan yang menyebut aktor atau angkanya.
+50. Apakah pengantar rekomendasi memuat uraian kewenangan yang panjang (pola 52)? Cukup sebut aktor
+    penerima rekomendasi beserta singkatannya, lalu "agar:".
+51. Apakah "seperti ini" dipakai menggantikan objek bernama (pola 53)? Ganti dengan nama objeknya
+    atau "objek tersebut".
+52. Apakah "ambang batas" dipendekkan menjadi "ambang" atau "ambang pemicu" (pola 54)? Pakai
+    "ambang batas" utuh, dan "ambang batas pemicu" bila yang dimaksud nilai pemicu.
 
 ## Audit contoh di dalam skill
 

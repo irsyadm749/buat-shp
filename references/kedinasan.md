@@ -85,7 +85,7 @@ berlaku penuh.
 | Pembuka benang | "Hasil pengawasan menunjukkan bahwa ..."; "Berdasarkan hasil pengawasan, ..."; "Pengawasan atas ... menunjukkan bahwa ..."; "Sesuai dengan ketentuan Pasal ...", lalu klausa pokoknya | Satu per benang, membawa klaim (K1) |
 | Penyambung di dalam benang | "Oleh karena itu, ..."; "Dengan demikian, ..."; "Selain itu, ..."; "Lebih lanjut, ..."; "Sehubungan dengan ..., ..."; "Kondisi tersebut menunjukkan bahwa ..." | Satu per benang untuk tiap bentuk, tidak dua berurutan (K6) |
 | Penutup benang | "Berdasarkan uraian tersebut, dapat disimpulkan bahwa ..."; "Kondisi tersebut menunjukkan bahwa ..." | Simpulan pertama sekali dalam naskah (K7); yang kedua sekali per benang |
-| Pengantar rekomendasi | "Berdasarkan uraian tersebut, direkomendasikan:"; "Terhadap permasalahan tersebut, kami merekomendasikan:" | Sekali (K10) |
+| Pengantar rekomendasi | "Berdasarkan uraian tersebut, direkomendasikan:"; "Terhadap permasalahan tersebut, kami merekomendasikan:"; "Berdasarkan uraian tersebut, kami merekomendasikan kepada [aktor], agar:" | Sekali (K10). Sebut aktor penerima beserta singkatannya; uraian kewenangan yang panjang tidak dimuat (pola 52) |
 | Pemberi rekomendasi | "**a. Menteri Dalam Negeri, agar:**" lalu butir tindakan | Bentuk yang sudah dipakai contoh |
 | Penutup naskah | Tidak ada | Tidak ada "Demikian disampaikan ...", tidak ada blok tanda tangan |
 
