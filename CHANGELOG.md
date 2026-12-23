@@ -15,9 +15,9 @@ tiga BUMN). Dari sekitar 30 titik perubahan, kebiasaan penulis yang belum tertan
 panjang; (3) "seperti ini" dipakai menggantikan objek bernama; (4) "ambang pemicu" dipakai
 bergantian dengan "ambang batas"; (5) klausa "ketika ..." dipakai untuk menyatakan sebab-akibat
 tanpa arah; (6) istilah bahan "ditindaklanjuti" diganti "dijalankan", sehingga satu hal punya dua
-nama. Penulis juga menambahkan "yang dilakukan penilaian" pada "lintas BUMN" dan mengganti
-"memperkuat" menjadi "memperburuk" untuk keadaan yang memburuk; keduanya dianggap pilihan diksi,
-bukan aturan baru.
+nama. Penulis juga menambahkan "yang dilakukan penilaian" pada "lintas BUMN" sebagai pilihan diksi,
+dan mengganti "memperkuat" menjadi "memperburuk" untuk keadaan yang memburuk; penggantian verba
+terakhir itu dijadikan aturan keserasian makna verba (bagian 11 `verba.md`).
 
 ### Aturan baru
 
@@ -44,6 +44,8 @@ atau "objek tersebut"; sejalan dengan pola 37.
   bagian pola 31, daftar periksa 49 sampai 52, rentang pola diperbarui.
 - `references/kedinasan.md`: tabel formula pengantar rekomendasi menambah bentuk "... kepada [aktor],
   agar:" dan larangan uraian kewenangan panjang.
+- `references/verba.md`: bagian 11 keserasian makna verba dengan objek dan arah keadaan (memperkuat,
+  memperburuk, meningkatkan, menurunkan); "Yang tidak boleh diubah" menjadi bagian 12.
 - `scripts/uji-pola.py`: pola 53 dan 54 ditambahkan; pengecualian "Hal ini ditunjukkan oleh ..."
   pada pola 37 agar tidak tertangkap sebagai rujukan pendek (pola 46).
 

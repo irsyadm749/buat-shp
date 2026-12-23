@@ -1103,6 +1103,9 @@ naskah diserahkan. Pemeriksaan butir lain tetap dijalankan manual.
     atau "objek tersebut".
 52. Apakah "ambang batas" dipendekkan menjadi "ambang" atau "ambang pemicu" (pola 54)? Pakai
     "ambang batas" utuh, dan "ambang batas pemicu" bila yang dimaksud nilai pemicu.
+53. Apakah verba arah perubahan serasi dengan objeknya (bagian 11 pada [verba](verba.md)): "memperkuat
+    keadaan" untuk keadaan yang memburuk seharusnya "memperburuk keadaan", "memperburuk simpulan"
+    seharusnya "memperkuat simpulan"?
 
 ## Audit contoh di dalam skill
 

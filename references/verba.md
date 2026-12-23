@@ -202,7 +202,28 @@ Yang tetap sah: "mencatat" sebagai tindakan nyata entitas (mencatat transaksi, m
 ke surel atau melaporkan top risk setiap bulan. Aturannya pada pola 32 di
 [pola bahasa](pola-bahasa.md).
 
-## 11. Yang tidak boleh diubah
+## 11. Keserasian makna verba dengan objek dan arah keadaan
+
+Verba yang sah secara kaidah belum tentu serasi dengan objeknya. Kesalahan ini paling sering muncul
+pada verba yang menyatakan arah perubahan, seperti memperkuat, memperburuk, meningkatkan, menurunkan,
+menambah, dan mengurangi, sehingga kalimatnya benar tetapi maknanya berlawanan dengan yang dimaksud.
+
+| Tidak serasi | Sebab | Serasi |
+|---|---|---|
+| Ketiadaan KPI risiko **memperkuat** keadaan tersebut | keadaan yang dimaksud adalah kekurangan, sehingga arah perubahan yang tepat adalah memburuk | Ketiadaan KPI risiko **memperburuk** keadaan tersebut |
+| Tekanan anggaran **memperkuat** kinerja layanan | objeknya kinerja, arah yang dimaksud naik | Tekanan anggaran **menurunkan** kinerja layanan |
+| Temuan itu **memperburuk** simpulan pengawasan | objeknya simpulan, arah yang dimaksud menguatkan | Temuan itu **memperkuat** simpulan pengawasan |
+
+Perlakuan: tentukan lebih dahulu keadaan objeknya (kekurangan atau kelebihan) dan arah yang hendak
+dinyatakan (memburuk atau membaik), lalu pilih verba yang arahnya sama. "Memperkuat" hanya dipakai
+untuk objek yang memang menguat, seperti simpulan, argumen, bukti, posisi, atau peran; untuk keadaan
+yang memburuk dipakai "memperburuk" atau "memperparah". Jangan menukar verba semata-mata agar kalimat
+terdengar resmi.
+
+Uji: ganti verba itu dengan antonimnya, lalu tanya apakah kalimatnya menjadi berlawanan dengan maksud
+penulis. Bila ya, verbanya membawa arah makna dan harus cocok dengan objeknya, bukan sekadar sinonim.
+
+## 12. Yang tidak boleh diubah
 
 Nama lembaga, jabatan, dan istilah resmi yang sudah ditetapkan peraturan tidak diperbaiki meski tampak
 tidak lazim. Periksa status kebakuannya sebelum mengubah, dan bila ragu, biarkan.

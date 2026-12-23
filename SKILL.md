@@ -259,9 +259,11 @@ sebab, atau akibat di badan argumen. Hubungan itu dinyatakan dengan konjungsi at
 dipecah menjadi dua kalimat. Titik dua hanya untuk pemerincian daftar, label, atau kutipan; titik koma
 hanya untuk daftar bertingkat. Titik koma di badan argumen harus nol. Aturannya pada pola 34.
 
-Pada lintasan kedua ini, periksa juga verba dengan [verba](references/verba.md). Empat hal yang paling
+Pada lintasan kedua ini, periksa juga verba dengan [verba](references/verba.md). Lima hal yang paling
 sering lolos: bentuk pasif pada subjek abstrak, pasangan afiks yang tidak sepadan, bentuk yang
-sah secara kaidah tetapi tidak lazim dipakai, dan verba atribusi yang menggeser pelaku penilaian.
+sah secara kaidah tetapi tidak lazim dipakai, verba atribusi yang menggeser pelaku penilaian, dan
+verba yang arah maknanya tidak serasi dengan objeknya (misalnya "memperkuat keadaan" untuk keadaan
+yang memburuk sehingga seharusnya "memperburuk keadaan").
 
 Periksa juga apakah prosa terpotong, dengan ambang pada [prosa](references/prosa.md). Pemeriksaan ini
 wajib bila bahan berbentuk matriks temuan: pernyataan pendek satu klausa pada matriks menular ke
@@ -328,7 +330,7 @@ transisi, tabel penempatan, prinsip
   ciri kalimat kedinasan, tabel pelonggaran K1 sampai K10, formula per posisi, leksikon resmi,
   penulisan permukaan EYD V.
 - [verba](references/verba.md): prinsip penggunaan verba, afiks dan peran subjek, ketransitifan,
-  pasangan aktif-pasif, kelaziman bentuk, koreksi berlebihan.
+  pasangan aktif-pasif, kelaziman bentuk, koreksi berlebihan, keserasian makna verba dengan objeknya.
 - [mesin benang](references/mesin-benang.md): inventaris pointer, pembentukan benang, urutan,
   bahan isi benang, variasi bentuk, aturan tabel.
 - [bukti dan keyakinan](references/bukti-dan-keyakinan.md): tingkat keyakinan, penanganan
