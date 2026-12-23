@@ -1,5 +1,65 @@
 # Riwayat Versi
 
+## 1.8.0
+
+Pola 38 sampai 45: diksi kiasan, kata tunjuk "itu", kata tugas terpangkas, pelaku pasif di belakang,
+deret tanpa penyambung, penanda contoh, "di" untuk pihak, dan pimiringan istilah asing. Batas dan
+simpulan benang tidak lagi wajib di setiap akhir benang.
+
+### Temuan dari penggunaan nyata
+
+Naskah SHP yang disusun dengan versi 1.7.0 memperlihatkan delapan kebiasaan yang belum tertangkap
+skill: diksi kiasan ("berpijak", "diserap", "menjangkau", "bertumpu") menggantikan hubungan lugas;
+"itu" dipakai lebih sering daripada "tersebut"; kata tugas dipangkas sehingga frasa bertumpuk tanpa
+hubungan; nama pihak diletakkan di ujung kalimat pasif sebagai keterangan tempat; deret kasus tanpa
+penyambung pembanding; contoh tanpa penanda; "di" untuk pihak; dan istilah asing tanpa pemiringan.
+Selain itu batas dan simpulan ditulis seragam di setiap akhir benang sebagai formula.
+
+### Aturan baru
+
+**38.** Diksi kiasan yang menggantikan hubungan formal: "berpijak", "berpijakan", "bertumpu",
+"melekat", "menjangkau", "diserap", "bergerak", "melahirkan", "menelan", "mengakar", "membumi",
+"mencerminkan", "pilar", dan "tonggak" diganti hubungan lugas: berdasarkan, didasarkan pada,
+mencakup, dikaitkan dengan, menjadi bagian dari.
+
+**39.** "Itu" sebagai kata tunjuk pengganti "tersebut". Kata tunjuk yang mengikat ke objek yang
+sudah disebut memakai "tersebut", bukan "itu". Bila rujukannya lebih dari satu kalimat sebelumnya atau
+berupa argumen, sebut ulang nama objeknya (pola 37). Jangan menukar semua "itu" secara mekanis.
+
+**40.** Pemadatan dengan menghilangkan kata tugas. Kata tugas seperti "dengan", "oleh", "pada",
+"kepada", "bagi", "dalam", "terhadap", "untuk", dan "serta" dipasangkan kembali bila kalimat
+menuntutnya: "didukung oleh", "disampaikan kepada", "terdiri atas", "mengacu pada".
+
+**41.** Pelaku pasif di belakang kalimat sebagai keterangan tempat. "Batas kuantitatif selera risiko
+belum disajikan terpisah di JIEP" diganti "JIEP belum menyajikan batas kuantitatif selera risiko
+secara terpisah". Nama pihak menjadi subjek kalimat aktif; "di [nama pihak]" tidak dipakai untuk
+menyebut pelaku.
+
+**42.** Deret kasus tanpa penyambung pembanding. "Pada X, ... Pada Y, ..." dibuka dengan penyambung
+pembanding: "sedangkan", "sementara itu", "berbeda dengan", "sebaliknya", "di sisi lain".
+
+**43.** Penanda contoh yang dihilangkan. Biasakan memakai "misalnya", "contohnya", "antara lain",
+atau "seperti" sebelum contoh, paling banyak satu penanda per benang, dan tidak pada daftar yang
+memang lengkap.
+
+**44.** "Di" untuk pihak atau objek. Pakai "pada" untuk pihak, objek, dokumen, waktu, bagian,
+parameter, dan instrumen; "di" tetap untuk tempat fisik dan wilayah.
+
+**45.** Istilah asing tanpa pemiringan. Kata atau frasa asing yang dipakai eksplisit ditulis miring
+pada setiap kemunculan; nama lembaga, nama dokumen resmi, dan singkatan resmi tidak dimiringkan.
+
+### Perubahan pada berkas
+
+- `SKILL.md`: versi 1.8.0, batas dan simpulan benang tidak lagi wajib di setiap akhir benang, rujukan
+  pola menjadi 1 sampai 45.
+- `references/prosa.md`: batas simpulan menjadi opsional dan diletakkan sebagai anak kalimat.
+- `references/mesin-benang.md`: pengecualian dan batas menjadi "bila ada" dan "bila perlu"; peringatan
+  baru tentang batas mekanis di akhir setiap benang.
+- `references/pola-bahasa.md`: pola 38 sampai 45, daftar periksa 36 sampai 43, dan rujukan rentang
+  pola diperbarui.
+- `scripts/uji-pola.py`: pemeriksaan mekanis pola 38, 39, 41, dan 44; keluaran menjadi empat belas
+  angka.
+
 ## 1.7.0
 
 Pola 37: rujukan pendek ke argumen; pengulangan yang memulihkan konteks bukan kemubaziran.

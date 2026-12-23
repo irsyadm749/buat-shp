@@ -43,11 +43,13 @@ Setiap satuan argumen wajib memuat empat unsur ini, dengan nama AREL dipakai apa
 | **E**vidence | angka, dokumen, kasus, dengan penyebut dan periode | apa dasarnya |
 | **L**ink | kaitan ke asersi berikutnya atau ke tesis benang | lalu apa |
 
-Dua kewajiban tambahan menyertai AREL. Keduanya berasal dari model Toulmin, dan tanpa keduanya
-argumen pengawasan cacat:
+Dua kewajiban tambahan menyertai AREL. Keduanya berasal dari model Toulmin:
 
 - **Pengecualian.** Kasus yang bertentangan dengan klaim, ditulis apa adanya.
-- **Batas.** Apa yang tidak dapat disimpulkan dari bukti itu.
+- **Batas.** Apa yang tidak dapat disimpulkan dari bukti itu, ditulis hanya bila aspek yang tidak
+dinilai atau cakupan yang terbatas memang perlu dinyatakan pembaca. Batas tidak perlu ditulis di
+setiap akhir benang dan tidak menjadi paragraf tersendiri; letakkan sebagai anak kalimat pada
+kalimat yang menyebut angkanya. Benang tidak harus ditutup dengan simpulan.
 
 ### Reasoning wajib ada
 
@@ -458,11 +460,11 @@ atau paragraf sendiri, tetapkan tempatnya.
 |---|---|---|
 | Reasoning | paragraf "Analisis" | tepat setelah asersi, sebelum atau sesudah bukti |
 | Cakupan pengujian | subjudul "Metodologi" | anak kalimat pada kalimat yang menyebut angkanya |
-| Batas simpulan | paragraf "Keterbatasan" | akhir paragraf terakhir benang, satu anak kalimat |
+| Batas simpulan | paragraf "Keterbatasan" | anak kalimat pada kalimat yang menyebut angkanya, hanya bila perlu |
 | Kasus pembalik | kotak atau catatan kaki | di dalam paragraf bukti, sebagai perbandingan |
 | Dasar hukum | subjudul "Dasar Hukum" | anak kalimat pada kalimat yang menyatakan kewenangan |
 | Angka rinci | paragraf berderet | tabel, bila memenuhi syarat tabel |
-| Link | paragraf penutup tersendiri | akhir paragraf terakhir, menunjuk ke depan |
+| Link | paragraf penutup tersendiri | akhir paragraf terakhir, menunjuk ke depan, tidak wajib ada |
 
 ## Menunjukkan, bukan menyangkal
 

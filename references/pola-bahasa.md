@@ -44,8 +44,8 @@ Mulai versi 1.3.0, pola tulisan AI berbahasa Indonesia diambil dari skill `human
 penuh ada di folder itu: `humanizer-id.md`, `pola-ai.md` (P-01 sampai P-40), `kaidah-eyd.md`, dan
 `kamus-frasa.md`. Isi kaidahnya tidak diubah; hanya jalur rujukannya yang disesuaikan.
 
-Lapisan ini diterapkan pada lintasan kedua, sesudah pola 1 sampai 37. Keduanya bekerja pada tingkat
-berbeda: pola 1–37 mengatur bentuk khas naskah pengawasan (rincian, arah sebab-akibat, nama pihak,
+Lapisan ini diterapkan pada lintasan kedua, sesudah pola 1 sampai 45. Keduanya bekerja pada tingkat
+berbeda: pola 1–45 mengatur bentuk khas naskah pengawasan (rincian, arah sebab-akibat, nama pihak,
 penilaian berkriteria), sedangkan humanizer-id mengatur ciri prosa mesin yang umum (kontras hiasan,
 penutup berulang, triad, ejaan).
 
@@ -61,7 +61,7 @@ penutup berulang, triad, ejaan).
    analitis.** Pelonggaran K1 sampai K10 hanya berlaku sejauh dinyatakan di situ.
 5. **Gerbang register formal analitis (`prosa.md`) mengalahkan pola humanizer-id yang menurunkan
    formalitas.** Contoh: P-26 menyarankan "punya" untuk "memiliki"; pada SHP "punya" tidak dipakai.
-6. **Pola humanizer-id §1–§26 dan pola bahasa 1 sampai 37 berlaku bersama.** Bila keduanya berbeda,
+6. **Pola humanizer-id §1–§26 dan pola bahasa 1 sampai 45 berlaku bersama.** Bila keduanya berbeda,
    pakai aturan yang lebih ketat; penyelesaian tiap titik ada pada tabel berikut.
 
 ### Penyelesaian pertentangan
@@ -685,8 +685,122 @@ Uji: **tutup semua kalimat sebelumnya, lalu baca kalimat ini sendiri.** Bila pem
 menyebut apa yang dibahas, rujukannya terlalu pendek. Uji ini berbeda dari uji pola 29: pola 29 menguji
 pembukaan paragraf, pola 37 menguji setiap kalimat, karena pembaca dapat berhenti di tengah paragraf.
 
-Batas pola ini: "itu" sebagai penunjuk benda yang namanya disebut dalam kalimat yang sama ("prosedur itu
-tidak memuat ...") tetap sah, dan "karena itu" yang arahnya jelas tetap diatur pola 31.
+Batas pola ini: "karena itu" yang arahnya jelas tetap diatur pola 31. Kata tunjuk "itu" sebagai
+pengganti "tersebut" diatur pola 39.
+
+## Pola diksi dan keformalan
+
+**38. Diksi kiasan yang menggantikan hubungan formal.** Kata seperti "berpijak", "berpijakan",
+"bertumpu", "melekat", "menjangkau", "diserap", "bergerak", "melahirkan", "menelan", "mengakar",
+"membumi", "mencerminkan", "menjadi jangkar", "pilar", dan "tonggak" dipakai sebagai kiasan untuk
+hubungan yang dapat dinyatakan lugas.
+
+> Kiasan: Pengawasan risiko belum berpijak pada kriteria yang dapat diuji.
+>
+> Lugas: Pengawasan risiko belum didasarkan pada kriteria yang dapat diuji.
+
+> Kiasan: Sanksi belum diserap ke dalam kebijakan.
+>
+> Lugas: Sanksi belum dikaitkan dengan kebijakan.
+
+Perlakuan: ganti dengan hubungan lugas yang sesuai. "Berpijak pada" menjadi "berdasarkan" atau
+"didasarkan pada"; "diserap ke dalam" menjadi "dikaitkan dengan" atau "dimasukkan ke dalam";
+"menjangkau" menjadi "mencakup"; "melekat pada" menjadi "menjadi bagian dari"; "bertumpu pada"
+menjadi "berdasarkan"; "bergerak" menjadi "berubah" atau "berkembang". Uji: ganti dengan hubungan
+lugas, lalu tanya apakah maknanya berubah. Bila tidak, kiasan itu hiasan dan dibuang.
+
+**39. "Itu" sebagai kata tunjuk pengganti "tersebut".** Kata tunjuk "itu" dipakai berulang
+sebagai padanan "tersebut": "ambang itu", "susunan itu", "peran itu", "ketidaksesuaian itu".
+Dalam naskah kedinasan, kata tunjuk yang mengikat kalimat ke objek yang sudah disebut memakai
+"tersebut", bukan "itu".
+
+> Kurang formal: Ambang itu membuat Dewan tidak memiliki pemicu.
+>
+> Formal: Ambang tersebut membuat Dewan tidak memiliki pemicu.
+
+Perlakuan: ganti "itu" dengan "tersebut" bila kata tunjuknya mengikat objek yang namanya disebut pada
+kalimat itu atau kalimat sebelumnya. Bila objeknya lebih dari satu kalimat sebelumnya, atau yang dirujuk
+adalah argumen, sebut ulang nama objeknya (pola 37). Jangan menukar semua "itu" menjadi "tersebut"
+secara mekanis: "tersebut" berulang pada satu paragraf kembali terbaca kaku, dan pada titik itu ulangi
+nama objeknya. "Itu" dalam "karena itu" yang arahnya jelas tetap diatur pola 31.
+
+**40. Pemadatan dengan menghilangkan kata tugas.** Kata tugas seperti "dengan", "oleh", "pada",
+"kepada", "bagi", "dalam", "terhadap", "untuk", dan "serta" dihilangkan agar kalimat lebih pendek,
+sehingga dua frasa bertumpuk tanpa hubungan yang dinyatakan.
+
+> Terpangkas: Kuantifikasi risiko belum didukung basis data kejadian dan kerugian.
+>
+> Utuh: Kuantifikasi risiko belum didukung oleh basis data kejadian dan kerugian.
+
+> Terpangkas: Laporan disampaikan Direksi dan Dewan Komisaris.
+>
+> Utuh: Laporan disampaikan kepada Direksi dan Dewan Komisaris.
+
+Perlakuan: pasangkan kembali kata tugas yang dituntut verba atau hubungan antarfrasa. Bentuk yang
+paling sering terpangkas: "didukung" dan "diikuti" tanpa "oleh"; "terdiri" tanpa "atas"; "mengacu"
+serta "merujuk" tanpa "pada"; "menyampaikan" tanpa "kepada"; "tergabung" tanpa "dalam". Ringkas
+bukan berarti memotong kata tugas; kata tugas yang memindahkan hubungan ke pembaca justru mubazir
+dihilangkan.
+
+**41. Pelaku pasif di belakang kalimat sebagai keterangan tempat.** Nama pihak diletakkan di ujung
+kalimat sebagai keterangan "di [nama]", sedangkan kalimatnya berbentuk pasif: "Batas kuantitatif
+selera risiko belum disajikan terpisah di JIEP". Bentuk itu sah menurut kaidah, tetapi menempatkan
+pelaku di belakang dan tidak lazim pada struktur kalimat kedinasan.
+
+> Tidak lazim: Batas kuantitatif selera risiko belum disajikan terpisah di JIEP.
+>
+> Lazim: JIEP belum menyajikan batas kuantitatif selera risiko secara terpisah.
+
+Perlakuan: jadikan nama pihak subjek kalimat aktif. Bila pelakunya memang tidak perlu disebut, hapus
+keterangan pelakunya dan sisakan pasif resmi yang sah (kedinasan K4): "Batas kuantitatif selera risiko
+belum disajikan secara terpisah". "Di [nama pihak]" tidak dipakai sebagai cara menyebut pelaku;
+untuk pihak dipakai "pada" (pola 44).
+
+**42. Deret kasus tanpa penyambung pembanding.** Dua kasus atau lebih ditulis berturut-turut dengan
+pola yang sama dan tanpa penyambung: "Pada JIEP, hal ini terjadi. Pada PAM Jaya, hal ini terjadi."
+Deret seperti itu terdengar kaku dan menyamakan kasus yang mungkin berbeda.
+
+> Kaku: Pada JIEP, sistem belum terintegrasi. Pada PAM Jaya, sistem belum terintegrasi.
+>
+> Bersambung: Pada JIEP, sistem belum terintegrasi. Sedangkan pada PAM Jaya, sistem belum
+tersambung dengan data unit bisnis.
+
+Perlakuan: kalimat kedua dan seterusnya dibuka penyambung pembanding yang menyatakan hubungan
+sesungguhnya: "sedangkan", "sementara itu", "berbeda dengan", "sebaliknya", "di sisi lain". Pilih
+penyambung yang sesuai dengan hubungannya; "adapun" tetap dilarang (pola 36). Bila kasusnya tidak
+dibandingkan, satukan ke dalam satu kalimat atau satu pola, misalnya "Pada JIEP dan PAM Jaya, ...".
+
+**43. Penanda contoh yang dihilangkan.** Contoh ditempelkan langsung setelah pernyataan umum tanpa
+penanda, sehingga pembaca membacanya sebagai daftar lengkap: "Abstrak dicatat pada beberapa publikasi,
+*Working Paper* Bank Indonesia Nomor 4, *Policy Paper* Kementerian Keuangan Tahun 2025."
+
+> Tanpa penanda: Kelemahan tampak pada laporan tahunan, laporan triwulanan, dan berita acara rapat.
+>
+> Berpenanda: Kelemahan tampak antara lain pada laporan tahunan, laporan triwulanan, dan berita
+> acara rapat.
+
+Perlakuan: sebut penandanya, yaitu "misalnya", "contohnya", "antara lain", atau "seperti". Pilih
+satu dan pakai konsisten dalam satu benang. Penanda contoh tidak dipakai pada daftar yang memang
+lengkap, dan tidak diulang pada setiap rincian; paling banyak satu penanda per benang kecuali daftar
+memang terpisah-pisah. "Seperti misalnya" tetap dilarang (pola 36).
+
+**44. "Di" untuk pihak atau objek.** Preposisi "di" dipakai untuk pihak, objek, dokumen, atau
+bagian, misalnya "di JIEP", "di perusahaan", "di pedoman", sedangkan "di" semestinya untuk tempat
+fisik.
+
+> Salah: Pemutakhiran daftar risiko di aplikasi PARIS baru mencapai 25%.
+>
+> Benar: Pemutakhiran daftar risiko pada aplikasi PARIS baru mencapai 25%.
+
+Perlakuan: pakai "pada" untuk pihak, objek, dokumen, waktu, bagian, parameter, dan instrumen:
+"pada JIEP", "pada PAM Jaya", "pada Pedoman Manajemen Risiko", "pada tahun 2025", "pada lini pertama".
+"Di" tetap dipakai untuk tempat fisik dan wilayah: "di Jakarta", "di kawasan industri", "di kantor pusat".
+
+**45. Istilah asing tanpa pemiringan.** Kata atau frasa bahasa asing yang dipakai eksplisit ditulis
+miring: *stress test*, *roadmap*, *loss event database*, *risk register*, *risk appetite*, *dashboard*,
+*good practice*, *self-assessment*. Nama lembaga, nama resmi dokumen, nama jabatan, dan singkatan resmi
+tidak dimiringkan: Badan Pengawasan Keuangan dan Pembangunan, PT Jakarta Propertindo (Perseroda),
+JIEP, RKAP. Penulisan miring ini berlaku pada setiap kemunculan, bukan hanya pada kemunculan pertama.
 
 ## Yang tidak boleh disentuh
 
@@ -706,7 +820,8 @@ tidak memuat ...") tetap sah, dan "karena itu" yang arahnya jelas tetap diatur p
 
 Lima belas hal ini di luar soal gaya, tetapi paling sering lolos dan paling mudah diperiksa.
 
-Sembilan di antaranya, yaitu pola 29 sampai pola 37, dapat diperiksa dengan mesin memakai
+Tiga belas di antaranya, yaitu pola 29 sampai pola 37 dan pola 38 sampai 45, dapat diperiksa dengan
+mesin memakai
 `scripts/uji-pola.py`. Skrip itu menghitung paragraf yang dibuka kata tunjuk, kalimat di dalam paragraf
 yang dibuka kata tunjuk dan "itu" yang berdiri sendiri sebagai pengganti klausa sebelumnya (pola 37),
 sebutan umum yang menggantikan nama pihak, "karena itu" yang arahnya tidak terbaca, bentuk "disebabkan
@@ -821,6 +936,26 @@ naskah diserahkan. Pemeriksaan butir lain tetap dijalankan manual.
 35. Apakah ada kalimat yang merujuk argumen hanya dengan "itu", "hal itu", "penyebabnya", "keduanya",
     atau "selisihnya" (pola 37)? Sebut ulang objek atau inti argumennya; pengulangan itu bukan
     kemubaziran.
+36. Apakah ada diksi kiasan yang menggantikan hubungan lugas (pola 38): berpijak, bertumpu, melekat,
+    menjangkau, diserap, melahirkan, menelan, mengakar, membumi, pilar, tonggak? Ganti dengan
+    berdasarkan, didasarkan pada, menjadi bagian dari, mencakup, dikaitkan dengan.
+37. Apakah "itu" dipakai sebagai kata tunjuk pengganti "tersebut" (pola 39): ambang itu, susunan itu,
+    peran itu? Ganti dengan "tersebut" bila rujukannya tunggal, atau ulangi nama objeknya; jangan
+    menukar semua "itu" secara mekanis.
+38. Apakah ada kata tugas yang dipangkas sehingga frasa bertumpuk tanpa hubungan (pola 40): "didukung
+    basis data" tanpa "oleh", "disampaikan Direksi" tanpa "kepada", "terdiri tiga" tanpa "atas"?
+39. Apakah nama pihak diletakkan di ujung kalimat sebagai keterangan "di [nama]" pada kalimat pasif
+    (pola 41): "belum disajikan terpisah di JIEP"? Jadikan nama pihak subjek kalimat aktif.
+40. Apakah dua kasus atau lebih ditulis berturut-turut tanpa penyambung pembanding (pola 42): "Pada
+    X, ... Pada Y, ..."? Buka kalimat berikutnya dengan "sedangkan", "sementara itu", "berbeda
+    dengan", atau "di sisi lain", sesuai hubungannya.
+41. Apakah contoh ditempelkan tanpa penanda (pola 43): "tampak pada laporan tahunan, laporan
+    triwulanan, dan berita acara"? Tambahkan "misalnya", "contohnya", "antara lain", atau "seperti",
+    paling banyak satu penanda per benang.
+42. Apakah "di" dipakai untuk pihak, objek, atau dokumen (pola 44): "di JIEP", "di perusahaan", "di
+    pedoman"? Ganti dengan "pada"; "di" tetap untuk tempat fisik dan wilayah.
+43. Apakah istilah asing yang dipakai eksplisit sudah dimiringkan pada setiap kemunculan (pola 45),
+    sedang nama lembaga, nama resmi dokumen, dan singkatan resmi tidak dimiringkan?
 
 ## Audit contoh di dalam skill
 

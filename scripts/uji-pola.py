@@ -17,12 +17,18 @@ mudah diperiksa dengan mesin:
 8. Kalimat dengan tiga "bahwa" atau lebih (pola 35). Batas lapis kedinasan dua "bahwa" per kalimat.
 9. Basa-basi kedinasan dari daftar hitam (pola 36), misalnya "adapun", "dalam rangka untuk",
    "sehubungan dengan hal tersebut", dan "pada saat ini".
+10. Diksi kiasan yang menggantikan hubungan lugas (pola 38), misalnya "berpijak", "bertumpu",
+    "melekat", "menjangkau", dan "diserap".
+11. "Itu" sebagai kata tunjuk pengganti "tersebut" (pola 39), misalnya "ambang itu".
+12. Pelaku pasif di belakang kalimat sebagai keterangan tempat (pola 41), misalnya "belum disajikan
+    di JIEP".
+13. Preposisi "di" untuk pihak atau objek (pola 44), misalnya "di JIEP", "di perusahaan".
 
 Ketergantungan: pustaka standar Python 3.8 atau lebih baru. Tidak ada paket luar.
 
     python scripts/uji-pola.py naskah.md
 
-Keluaran berupa satu baris berisi sepuluh angka. Skrip keluar dengan kode 1 bila ada
+Keluaran berupa satu baris berisi angka tiap pola. Skrip keluar dengan kode 1 bila ada
 temuan, sehingga dapat dipakai pada pemeriksaan otomatis sebelum naskah diserahkan.
 
 Pilihan:
@@ -34,7 +40,7 @@ Pilihan:
                        memang memuat kata umum. Dapat diulang.
 
 Skrip ini memeriksa bentuk permukaan, bukan mutu argumen. Naskah yang bersih pada
-kesepuluh angka ini belum tentu baik, tetapi naskah yang kotor pada salah satunya
+semua angka ini belum tentu baik, tetapi naskah yang kotor pada salah satunya
 pasti perlu disunting. Penyaring mutu argumen dan uji pembaca tetap dijalankan
 secara manual.
 """
@@ -123,6 +129,28 @@ BASA_BIROKRATIS = re.compile(
     r"adalah merupakan|dalam rangka untuk|agar supaya|seperti misalnya|"
     r"demikian disampaikan|atas perhatian\w*)\b",
     re.IGNORECASE,
+)
+
+# Pola 38: diksi kiasan yang menggantikan hubungan lugas.
+KIASAN = re.compile(
+    r"\b(berpijak|berpijakan|bertumpu|melekat|menjangkau|diserap|melahirkan|menelan|"
+    r"mengakar|membumi|menjadi jangkar|pilar|tonggak)\b",
+    re.IGNORECASE,
+)
+
+# Pola 39: "itu" sebagai kata tunjuk pengganti "tersebut".
+ITU_TUNJUK = re.compile(r"\b[A-Za-z][\w-]*\s+itu\b", re.IGNORECASE)
+
+# Pola 41: pasif dengan pelaku di ujung kalimat sebagai keterangan tempat.
+PASIF_DI_PELAKU = re.compile(
+    r"\b(dilakukan|ditetapkan|disajikan|disusun|ditetapkan|dilaporkan|dikelola|diterapkan|"
+    r"disampaikan|diatur|dipantau|dinilai|ditetapkan)\b[^.]*\bdi\s+(PT|Perumda|Perusa?da?\b)[^.]*",
+    re.IGNORECASE,
+)
+
+# Pola 44: "di" untuk pihak, objek, atau dokumen.
+DI_PIHAK = re.compile(
+    r"\bdi\s+(PT|Perumda|Perusahaan|JIEP|JAKPRO|PAM Jaya|Sarana Jaya|Dharma Jaya)\b"
 )
 
 # Baris yang tidak diperiksa: judul, tabel, garis pemisah, dan penanda tebal.
@@ -260,6 +288,44 @@ def hitung_basa_birokratis(badan: str) -> int:
     return jumlah
 
 
+def hitung_kiasan(badan: str) -> int:
+    """Menghitung diksi kiasan yang menggantikan hubungan lugas (pola 38)."""
+    jumlah = 0
+    for baris in badan.splitlines():
+        isi = baris.strip()
+        if not isi or isi.startswith(BUKAN_PROSA):
+            continue
+        jumlah += len(KIASAN.findall(isi))
+    return jumlah
+
+
+def hitung_itu_tunjuk(badan: str) -> int:
+    """Menghitung "itu" sebagai kata tunjuk pengganti "tersebut" (pola 39)."""
+    jumlah = 0
+    for p in paragraf_prosa(badan):
+        for m in ITU_TUNJUK.finditer(p):
+            if "karena itu" in m.group(0).lower():
+                continue
+            jumlah += 1
+    return jumlah
+
+
+def hitung_pasif_di_pelaku(badan: str) -> int:
+    """Menghitung pasif dengan pelaku di ujung kalimat sebagai keterangan tempat (pola 41)."""
+    jumlah = 0
+    for p in paragraf_prosa(badan):
+        jumlah += len(PASIF_DI_PELAKU.findall(p))
+    return jumlah
+
+
+def hitung_di_pihak(badan: str) -> int:
+    """Menghitung preposisi "di" untuk pihak atau objek (pola 44)."""
+    jumlah = 0
+    for p in paragraf_prosa(badan):
+        jumlah += len(DI_PIHAK.findall(p))
+    return jumlah
+
+
 def hitung_sebutan_umum(badan: str, kecuali: list[re.Pattern]) -> int:
     jumlah = 0
     for temuan in SEBUTAN_UMUM.finditer(badan):
@@ -316,17 +382,23 @@ def main() -> int:
     perekat = hitung_tanda_perekat(badan)
     bahwa_bertingkat = hitung_bahwa_bertingkat(badan)
     basa_birokratis = hitung_basa_birokratis(badan)
+    kiasan = hitung_kiasan(badan)
+    itu_tunjuk = hitung_itu_tunjuk(badan)
+    pasif_di_pelaku = hitung_pasif_di_pelaku(badan)
+    di_pihak = hitung_di_pihak(badan)
 
     print(
         f"pola29={pembuka}  pola37={rujukan}  pola30={umum}  "
         f"karena_itu={arah}  disebabkan_karena={salah}  "
         f"pola32={atribusi}  pola33={dokumen}  pola34={perekat}  "
-        f"pola35={bahwa_bertingkat}  pola36={basa_birokratis}"
+        f"pola35={bahwa_bertingkat}  pola36={basa_birokratis}  "
+        f"pola38={kiasan}  pola39={itu_tunjuk}  pola41={pasif_di_pelaku}  pola44={di_pihak}"
     )
 
     if (
         pembuka or rujukan or umum or arah or salah or atribusi or dokumen or perekat
-        or bahwa_bertingkat or basa_birokratis
+        or bahwa_bertingkat or basa_birokratis or kiasan or itu_tunjuk or pasif_di_pelaku
+        or di_pihak
     ):
         print(
             "temuan: perbaiki sebelum menyerahkan. "

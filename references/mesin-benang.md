@@ -136,8 +136,8 @@ ada pada [prosa](prosa.md).
 | **R**easoning | mengapa bukti membuktikan klaim |
 | **E**vidence | angka dengan penyebut, periode, cakupan, sumber |
 | **L**ink | kaitan ke asersi berikutnya atau ke tesis benang |
-| Pengecualian | kasus yang bertentangan dengan klaim |
-| Batas | apa yang tidak dapat disimpulkan |
+| Pengecualian | kasus yang bertentangan dengan klaim, bila ada |
+| Batas | apa yang tidak dapat disimpulkan, bila perlu |
 
 Ini pembeda antara argumen dan template. Benang yang menyusun keenam unsur ini dengan urutan dan
 bentuk paragraf yang sama untuk kelima benangnya akan terbaca mekanis, sekuat apa pun isinya.
@@ -182,7 +182,9 @@ sedangkan kaitan ke depan memaksa paragraf menunjuk ke luar dirinya.
 paragraf bukti, tidak harus paragraf sendiri.
 
 **Batas.** Apa yang tidak dapat disimpulkan dari bukti ini. Cakupan sampel, periode yang belum
-berjalan, aspek yang tidak diperiksa. Cukup satu anak kalimat bila memang singkat.
+berjalan, aspek yang tidak diperiksa. Cukup satu anak kalimat bila memang singkat, dan tidak perlu
+ditulis di akhir setiap benang. Bila tidak ada batas yang perlu disampaikan, atau batas sudah jelas
+dari angka yang disebut, bagian ini dilewati.
 
 ### Mekanisme bukan unsur AREL
 
@@ -265,5 +267,7 @@ berbeda.
 
 **Klaim inti diletakkan di akhir.** Pembaca yang berhenti di tengah tidak mendapat apa pun.
 
-**Batas tidak ditulis karena dianggap melemahkan.** Justru sebaliknya. Batas yang ditulis
-memindahkan beban keraguan dari pembaca ke penulis, dan pembaca menerima itu.
+**Batas ditulis mekanis di akhir setiap benang.** Batas yang perlu disampaikan tetap ditulis, tetapi
+bukan sebagai formula tetap di ujung setiap benang. Benang yang semuanya berakhir dengan kalimat
+"Batas benang ini adalah ..." terbaca sebagai cetakan. Tulis batas hanya bila aspek yang tidak dinilai
+memang perlu diketahui pembaca, dan satukan dengan kalimat yang menyebut angkanya.

@@ -7,7 +7,7 @@ description: |
   menulis Ringkasan Eksekutif dan Rekomendasi Strategis. Pakai saat pengguna menyebut
   SHP, sintesa hasil pengawasan, sintesis temuan, atau meminta banyak temuan
   pengawasan digabung menjadi satu naskah sintesa.
-version: 1.7.0
+version: 1.8.0
 ---
 
 # Menyusun Sintesa Hasil Pengawasan
@@ -155,9 +155,14 @@ Judul harus dapat dibantah. Kalau tidak ada bukti yang dapat membantahnya, itu b
 ### Langkah 4. Tulis isi benang
 
 Setiap benang memuat alur AREL, yaitu klaim, reasoning, bukti, dan kaitan ke depan, ditambah
-pengecualian dan batas. Semua unsur itu adalah kewajiban isi, bukan urutan paragraf, dan reasoning
+pengecualian bila ada. Semua unsur itu adalah kewajiban isi, bukan urutan paragraf, dan reasoning
 wajib ada tanpa kecuali. Tempat masing-masing unsur, bila tidak menjadi paragraf sendiri, diatur pada
 [prosa](references/prosa.md).
+
+Batas simpulan tidak perlu dituliskan secara eksplisit di akhir setiap benang. Tulis batas hanya bila
+aspek yang tidak dinilai atau cakupan yang terbatas memang perlu dinyatakan pembaca, dan letakkan
+sebagai anak kalimat pada kalimat yang menyebut angkanya, bukan paragraf tersendiri. Benang juga tidak
+harus ditutup dengan simpulan; benang boleh berakhir pada bukti atau akibat yang ditimbulkan.
 
 Beri tahu pembaca lebih dahulu apa yang akan disimpulkan, lalu tunjukkan buktinya dan mengapa bukti
 itu membuktikan klaim. Jangan menyuruh pembaca menebak arah argumen sampai paragraf terakhir.
@@ -209,7 +214,7 @@ kalimat, lalu ulangi pada tingkat bagian: baca hanya kalimat pertama setiap bena
 lalu hanya kalimat terakhirnya. Rasa mekanis hampir selalu berasal dari lintasan kedua ini, bukan
 dari pilihan kata.
 
-Sesudah pola 1 sampai 37, jalankan lapisan [humanizer-id](references/humanizer-id/humanizer-id.md):
+Sesudah pola 1 sampai 45, jalankan lapisan [humanizer-id](references/humanizer-id/humanizer-id.md):
 katalog pola tulisan AI bahasa Indonesia P-01 sampai P-40, kaidah EYD V dan KBBI, serta kamus frasa.
 Urutan prioritasnya mengikat: aturan isi dan bentuk baku SHP lebih dahulu, lalu sampel tulisan
 pengguna atau gaya selingkung instansi, lalu kaidah EYD dan KBBI, lalu lapis register kedinasan, lalu
@@ -336,14 +341,14 @@ transisi, tabel penempatan, prinsip
 
 ## Skrip
 
-- `scripts/uji-pola.py`: pemeriksa mekanis pola 29, 30, 31, 32, 33, 34, 35, 36, dan 37. Pustaka
+- `scripts/uji-pola.py`: pemeriksa mekanis pola 29 sampai 45. Pustaka
   standar Python 3.8 atau lebih baru, tanpa paket luar.
 
   ```bash
   python scripts/uji-pola.py naskah.md
   ```
 
-  Keluaran satu baris berisi sepuluh angka, dan kode keluar 1 bila ada temuan. Opsi `--batas` mengubah
+  Keluaran satu baris berisi angka tiap pola, dan kode keluar 1 bila ada temuan. Opsi `--batas` mengubah
   judul yang menandai awal rekomendasi, dan `--kecualikan REGEX` menambah pola yang tidak dihitung.
   Skrip ini memeriksa bentuk permukaan, bukan mutu argumen; tiga belas penyaring dan uji pembaca tetap
   dijalankan manual.
